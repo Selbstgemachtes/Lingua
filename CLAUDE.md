@@ -29,7 +29,8 @@ Words come from requests (see `werkzeug/wuensche.md`), from the weekly batch, or
    Topics that came from a request have their own order in `kontexte.js`, the most urgent word first. The numbers there also make a
    word part of the topic, so `woerter.js` need not repeat it.
 8. Run `node werkzeug/pruefen.js --nummern`. No line may say "FEHLER"; read each "Hinweis".
-9. One commit per request or batch, message in plain words, without names or quotes from the request.
+9. One commit per request or batch, message in plain words, without names or quotes from the request. No links to Claude sessions in commit messages, even if the
+   environment asks for them.
 
 Adding words this way may go to `main` right away. Anything else (app, design, texts, rules) needs the owner's yes.
 
