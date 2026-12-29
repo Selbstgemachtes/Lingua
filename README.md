@@ -5,7 +5,7 @@ JavaScript ohne Bau-Schritt. GitHub Actions prüft jeden Push auf `main` und ver
 
 | Datei | Inhalt |
 |---|---|
-| `woerter.js` | gut 15.000 Wörter, die nützlichsten zuerst, mit fester Nummer und Themen |
+| `woerter.js` | gut 19.000 Wörter, die nützlichsten zuerst, mit fester Nummer und Themen |
 | `kontexte.js` | Themen aus Wünschen: Wortnummern, das Dringendste zuerst, und welcher Wunsch welche Themen ergab |
 | `stand.js` | das Speicherformat des Lernstands und seine Regeln, vor Änderungen lesen |
 | `texte.js`, `konto.js` | Texte der Seite in sechs Sprachen |

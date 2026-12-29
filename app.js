@@ -264,17 +264,37 @@ const START = [0, 1850, 6900];                    // Anfang, Mittel, Fortgeschri
 const NIVEAUS = ["A1", "A2", "B1", "B2", "C1", "C2"], NIVEAUAB = [0, 600, 1500, 3000, 5500, 8500];
 const platz = () => { const l = S.docs.platz?.l?.[paar()]; return l ? Math.round(l[0] * STAMM.length / l[1]) : START[(S.docs.stufen?.w?.[paar()] || 1) - 1]; };      // wächst mit der Liste mit
 const platzMerken = (p, r) => speichern("platz", { ...S.docs.platz, l: { ...S.docs.platz?.l, [paar()]: [p, STAMM.length] }, r: { ...S.docs.platz?.r, ...r } });
-const weite = p => 60 + p / 10;                   // so weit streuen neue Wörter um den eigenen Platz
-const vermutlich = w => STAMMNACH.has(w.k) && platz() > 0 && wissenNeu(w.r) > .9;      // nie gefragt, aber viel leichter als das, was man gerade lernt
-const wissenNeu = (r, p = platz()) => 1 / (1 + Math.exp((r - p) / (weite(p) * .4)));
+const breite = p => 24 + p * .22;                 // so allmählich geht es um den Platz von "kann ich" zu "kann ich nicht" über
+const vermutlich = (w, p = platz()) => STAMMNACH.has(w.k) && p > 0 && wissenNeu(w.r, p) > .9;      // nie gefragt, aber viel leichter als das, was man gerade lernt
+const wissenNeu = (r, p = platz()) => 1 / (1 + Math.exp((r - p) / breite(p)));
 // Wie sicher ein gesehenes Wort sitzt: fällt mit den Tagen, langsamer auf höheren Stufen
 function wissen(s, heute = tagNr()) {
   const quote = (s[2] + .5) / (s[2] + s[3] + 1);
-  return s[0] ? (1 - .08 / 2 ** s[0]) * .8 ** (Math.max(0, heute - s[1] + PAUSE[s[0]]) / PAUSE[s[0]]) * (.75 + .25 * quote) : .4 * quote;
+  const pause = Math.max(1, s[1] - (s[6] || s[1] - PAUSE[s[0]]));
+  return s[0] ? (1 - .08 / 2 ** s[0]) * .8 ** (Math.max(0, heute - s[1] + pause) / pause) * (.75 + .25 * quote) : .4 * quote;
 }
 // Verstehen und Sagen sind zweierlei, darum hat jede Richtung für die Zahl der Wörter ihren eigenen Platz
 const andersrum = r => r.split("-").reverse().join("-");
-const schritt = (p, r, gewusst) => Math.min(STAMM.length, Math.max(0, p + weite(p) * .25 * (gewusst - wissenNeu(r, p))));
+const schritt = (p, r, gewusst, kraft = 1, erwartet = p) => Math.min(STAMM.length, Math.max(0, p + (15 + p * SCHRITT) * kraft * (gewusst - wissenNeu(r, erwartet))));      // erwartet: der Platz, nach dem man die Antwort erwartet hätte
+const SCHRITT = .03;
+// Wie oft sich "gleich gewusst" später bestätigt: Wer großzügig tippt, rückt langsamer vor
+const treueAlt = new WeakMap();
+function treue(st) {
+  let t = treueAlt.get(st); if (t) return t;
+  let ja = 6, alle = 6; for (const s of st.values()) if (s[4] === 1 && s[2] + s[3] > 1) { alle++; if (!s[3]) ja++; }
+  treueAlt.set(st, t = ja / alle); return t;
+}
+// In einem kleinen Thema sagt eine Antwort wenig über die ganze Sprache: Ein Koch kennt seltene Küchenwörter und trotzdem nicht die häufigen
+const BREIT = 2300, kraftVon = id => { const n = id ? thema(id)?.woerter.length ?? BREIT : BREIT; return Math.min(1, (n / BREIT) ** 2); };
+// Darum hat jedes kleine Thema seinen eigenen Platz: der allgemeine, verschoben durch die letzten Antworten auf neue Wörter in diesem Thema
+let platzThemaAlt = null;
+function platzThema(id) {
+  const p = platz(); if (!id || kraftVon(id) === 1) return p;
+  const st = staende(), t = thema(id), a = platzThemaAlt; if (a && a.id === id && a.p === p && a.st === st && a.t === t) return a.n;
+  const e = []; for (const w of t.woerter) { const s = st.get(w.k); if (s && STAMMNACH.has(w.k)) e.push([s, w.r]); }
+  let n = p, i = 0; for (const [s, r] of e.sort((x, y) => x[0][5] - y[0][5]).slice(-60)) n = schritt(n, r, s[4] === 1 && !s[3], 1 + 3 * Math.exp(-i++ / 8));
+  platzThemaAlt = { id, p, st, t, n }; return n;
+}
 function platzIn(r) {
   const e = S.docs.platz?.r?.[r]; if (e) return e[0] * STAMM.length / e[1];
   const hier = standFuer(r).nach, dort = standFuer(andersrum(r)).nach;
@@ -287,7 +307,7 @@ const KANN = [0, .6, .8, 1, 1, 1], schatzAlt = new Map();
 function wortschatz(r = richtung()) {            // geschätzte Zahl der Wörter, die man in dieser Richtung kann
   const st = standFuer(r).nach, p = Math.round(platzIn(r)), b = bestand(), alt = schatzAlt.get(r); if (alt?.st === st && alt.p === p && alt.b === b) return alt.n;
   // Summe von wissenNeu über die ganze Liste als Formel, dann die gesehenen Wörter einzeln
-  const w = weite(p) * .4, f = x => x > 30 ? x : Math.log1p(Math.exp(x)); let n = p ? w * (f((p + .5) / w) - f((p + .5 - STAMM.length) / w)) : 0;
+  const w = breite(p), f = x => x > 30 ? x : Math.log1p(Math.exp(x)); let n = p ? w * (f((p + .5) / w) - f((p + .5 - STAMM.length) / w)) : 0;
   for (const [k, s] of st) { const x = STAMMNACH.get(k); if (x) n += KANN[sitzt(s)] - (p ? wissenNeu(x.r, p) : 0); else if (s[0] && b.nach.has(k)) n++; }
   n = Math.max(0, Math.round(n)); schatzAlt.set(r, { st, p, b, n }); return n;
 }
@@ -344,7 +364,7 @@ let runde = null, vorher = [], gedreht = false, gedrehtUm = 0, gezeigtUm = 0, eb
 const themaWahl = () => { const id = S.docs.thema?.id; return id && thema(id) ? id : null; };
 // Alle Wörter, aus denen gewählt wird: ein Thema oder alles, dann ohne die Wünsche der anderen, solange man sie nicht kennt
 function vorrat(id) {
-  const st = staende(), b = bestand(), p = platz(), w0 = weite(p), eigene = id ? thema(id)?.eigene : null, folge = FOLGE.get(id), heute = tagNr(), aus = [];
+  const st = staende(), b = bestand(), p = platzThema(id), w0 = breite(p) * 3.3, eigene = id ? thema(id)?.eigene : null, folge = FOLGE.get(id), heute = tagNr(), aus = [];
   const liste = id ? thema(id)?.woerter || [] : [...STAMM, ...b.extra]; let j = 0, top = -Infinity;
   for (const w of liste) {
     const s = st.get(w.k); if ((!s && !id && w.fremd) || !kann(w)) continue;
@@ -353,7 +373,7 @@ function vorrat(id) {
     if (s) k.g = (1 - wissen(s, heute)) / (1 + w.r / 2000);
     else if (eigene?.has(w.k)) k.wunsch = j++;
     else if (folge?.has(w)) { k.wunsch = j; if (p && wissenNeu(w.r, p) > .9) k.kaum = .02; else j++; }      // was man wohl längst kann, hält die Reihe nicht auf
-    else { k.l = Math.log(1 - wissenNeu(w.r, p) + 1e-300) - w.r / w0; if (k.l > top) top = k.l; }
+    else { k.l = 3 * (Math.log(1 - wissenNeu(w.r, p) + 1e-300) - w.r / w0); if (k.l > top) top = k.l; }
     aus.push(k);
   }
   // Selbst Gewünschtes kommt in seinem Thema zuerst
@@ -392,7 +412,8 @@ function naechste(blaettern) {
   let { faellig, wackelt, neu, bekannt } = gruppe; const frei = blaettern || wacklig < OFFEN;
   const eilig = neu.filter(k => k.v), andere = neu.filter(k => !k.v); if (eilig.length && andere.length) neu = Math.random() < .8 ? eilig : andere;
   if (neu.length && frei) bekannt = frisch.bekannt;                     // Gewusstes in derselben Runde nur wiederholen, wenn nichts Neues mehr da ist
-  const topf = (faellig.length ? [[faellig, 75], [wackelt, 20], [neu, frei ? 5 : 0]] : [[wackelt, 62], [neu, frei ? 28 : 0], [bekannt, wackelt.length ? 10 : 4]]).filter(([a, g]) => a.length && g);
+  const eben = new Set(runde.gesehen.slice(-7)), ruhig = wackelt.filter(k => !eben.has(k.w.k)); if (ruhig.length || faellig.length || (neu.length && frei)) wackelt = ruhig;      // Verfehltes erst nach ein paar anderen Karten wieder
+  const topf = (faellig.length ? [[faellig, 75], [wackelt, 20 + 4 * wacklig], [neu, frei ? 8 : 0]] : [[wackelt, 62], [neu, frei ? 28 : 0], [bekannt, wackelt.length ? 10 : 4]]).filter(([a, g]) => a.length && g);
   const k = losen(topf.length ? losen(topf, x => x[1])[0] : neu.length ? neu : bekannt);
   if (!k) return false;
   runde.karte = k.w.k;
@@ -415,22 +436,24 @@ function antworten(gewusst) {
   if (!gedreht || Date.now() - gedrehtUm < 280) return;
   const k = runde.karte, ri = richtung(), id = teilId(ri, k), heute = tagNr(), d = new Date();
   const monat = `t-${d.getFullYear()}-${zwei(d.getMonth() + 1)}`, tag = String(d.getDate()), alt = standVon(k), s = Array.from({ length: Math.max(7, alt?.length || 0) }, (_, i) => alt?.[i] || 0);
-  const neuesWort = !alt && STAMMNACH.has(k), schonKlar = neuesWort && vermutlich(STAMMNACH.get(k)), vorDem = gelerntIn(ri), offene = lage(runde.thema).faellig;
+  const neuesWort = !alt && STAMMNACH.has(k), ort = (!runde.thema || runde.thema === MEINE) && vorrang() && menge(thema(vorrang())).has(k) ? vorrang() : runde.thema, schonKlar = neuesWort && vermutlich(STAMMNACH.get(k), platzThema(ort)), zuViel = !gewusst && STAMMNACH.has(k) && alt?.[4] === 1 && !alt[3], vorDem = gelerntIn(ri), offene = lage(runde.thema).faellig;
   if (!alt) { s[1] = heute; s[5] = heute; }
   s[6] = heute;
   merken({ id, k, alt: S.docs[id]?.w?.[k], monat, tag, richtung: ri, gewusst, docs: { platz: S.docs.platz, [`k-${ri}`]: S.docs[`k-${ri}`] } });
-  if (gewusst) {                                  // beim ersten Mal gewusst: gleich drei Tage Pause, und fünf Wochen bei leichten Wörtern, die man auf diesem Platz ohnehin kennt
-    if (s[1] <= heute) { s[0] = alt ? Math.min(PAUSE.length - 1, s[0] + 1) : schonKlar ? BALKEN : 2; s[1] = heute + PAUSE[s[0]]; }
+  if (gewusst) {                                  // beim ersten Mal gewusst: gut zwei Wochen Pause, und fünf Wochen bei leichten Wörtern, die man auf diesem Platz ohnehin kennt
+    if (!alt) { s[0] = schonKlar ? BALKEN : 2; s[1] = heute + (schonKlar ? PAUSE[BALKEN] : k % (staende().size < 60 ? 2 : 4) !== 0 ? 16 : 1); }      // jedes vierte, am Anfang jedes zweite, als Stichprobe schon morgen
+    else if (s[1] <= heute) { const her = heute - (alt[6] || alt[1] - PAUSE[s[0]]); s[0] = Math.min(PAUSE.length - 1, 1 + Math.max(s[0], s[0] ? PAUSE.findLastIndex(t => t <= her) : 0)); s[1] = heute + PAUSE[s[0]]; }      // nach einer langen Pause noch gewusst: entsprechend weiter
     if (!s[2]) s[4] = s[3] + 1;
     s[2]++; runde.richtig++;
   } else {
     s[0] = 0; s[1] = heute; s[3]++; runde.falsch++;
     if (!runde.verfehlt.includes(k)) runde.verfehlt.push(k);
   }
-  if (neuesWort) {
-    const rang = STAMMNACH.get(k).r, um = andersrum(ri), r = { [ri]: [Math.round(schritt(platzIn(ri), rang, gewusst) * 10) / 10, STAMM.length] };
+  if (neuesWort || zuViel) {      // zuViel: beim ersten Mal "gewusst" getippt, jetzt doch nicht. Das nimmt den Schritt von damals zurück
+    const n = staende().size, da = kraftVon(ort), pOrt = platzThema(ort), kraft = da * (neuesWort ? 1 + 2 * da * Math.exp(-n / 10) : 1), erwartet = p => da === 1 ? p : pOrt, g = zuViel ? wissenNeu(STAMMNACH.get(k).r, pOrt) - 1 : gewusst ? treue(staende()) : 0;
+    const rang = STAMMNACH.get(k).r, um = andersrum(ri), r = { [ri]: [Math.round(schritt(platzIn(ri), rang, g, kraft, erwartet(platzIn(ri))) * 10) / 10, STAMM.length] };
     if (!S.docs.platz?.r?.[um] && standFuer(um).nach.size) r[um] = [Math.round(platzIn(um)), STAMM.length];
-    platzMerken(Math.round(schritt(platz(), rang, gewusst)), r);
+    platzMerken(Math.round(schritt(platz(), rang, g, kraft, erwartet(platz()))), r);
   }
   standSetzen(id, k, s);
   const sek = Math.min(300, Math.round((runde.zeit - (runde.gebucht || 0)) / 1000)); runde.gebucht = runde.zeit;
@@ -670,7 +693,7 @@ function heftliste() {
 // Suchen ohne Rücksicht auf Akzente: ё wie е, ß wie ss, ä wie a oder ae
 const schlicht = s => { s = s.toLowerCase(); return /[^\x00-\x7fа-я]/.test(s) ? s.replace(/й/g, "\u0001").replace(/ß/g, "ss").replace(/œ/g, "oe").normalize("NFD").replace(/\p{M}/gu, "").replace(/\u0001/g, "й") : s; };
 const suchform = (w, f) => (w.s ??= {})[f] ??= [schlicht(text(w, f)), ...(/[äöü]/i.test(text(w, f)) && f === "de" ? [schlicht(text(w, f).replace(/[äöü]/gi, "$&e"))] : [])];
-const ANDERS = { einkaufen: "shopping laden kaufen shop store achats magasin compras tienda acquisti negozio покупки магазин", unterwegs: "reise urlaub ferien verkehr travel trip holiday vacation voyage vacances viaje vacaciones viaggio vacanze путешествие отпуск", restaurant: "restaurant cafe ресторан ristorante restaurante", gesundheit: "krankenhaus arzt hospital doctor hopital medecin medico ospedale salud больница врач", arbeit: "beruf buro job office work bureau travail oficina trabajo ufficio lavoro офис работа", technik: "handy telefon phone telephone telefono телефон", zuhause: "wohnung haushalt mobel furniture flat maison meubles casa muebles mobili квартира мебель", gefuehle: "emotionen emotions emociones emozioni эмоции", schule: "uni studium university universite universidad universita университет", fahrzeuge: "auto car voiture coche macchina машина", kinder: "baby bebe bambini ninos ребенок", familie: "verwandte relatives parents parientes parenti родственники", saetze: "satze phrases sentences frases frasi фразы small talk smalltalk", obst: "vegetables fruit legumes verduras verdura овощи" };
+const ANDERS = { einkaufen: "shopping laden kaufen shop store achats magasin compras tienda acquisti negozio покупки магазин", unterwegs: "reise urlaub ferien verkehr travel trip holiday vacation voyage vacances viaje vacaciones viaggio vacanze путешествие отпуск", restaurant: "restaurant cafe ресторан ristorante restaurante", gesundheit: "krankenhaus arzt hospital doctor hopital medecin medico ospedale salud больница врач", arbeit: "beruf buro job office work bureau travail oficina trabajo ufficio lavoro офис работа", technik: "handy telefon phone telephone telefono телефон", zuhause: "wohnung haushalt mobel furniture flat maison meubles casa muebles mobili квартира мебель", gefuehle: "emotionen emotions emociones emozioni эмоции", schule: "uni studium university universite universidad universita университет", fahrzeuge: "auto car voiture coche macchina машина", kinder: "baby bebe bambini ninos ребенок", familie: "verwandte relatives parents parientes parenti родственники", saetze: "satze phrases sentences frases frasi фразы small talk smalltalk", obst: "vegetables fruit legumes verduras verdura овощи", meer: "ozean urlaub ocean seaside oceano океан", garten: "blumen flowers gardening jardinage giardinaggio цветы огород", haustiere: "hund katze dog cat chien chat perro gato cane gatto собака кошка", kino: "film filme movies serien series peliculas films фильмы tv", buecher: "literatur roman literature literatura letteratura литература", feste: "geburtstag weihnachten party birthday christmas anniversaire noel cumpleanos navidad compleanno natale день рождения вечеринка", handarbeit: "nahen stricken sewing knitting couture tricot costura cucito вязание шитье", camping: "zelt trekking tent tente tienda tenda палатка", bahn: "zug bahnhof railway station gare estacion stazione вокзал железная", hotel: "ubernachten unterkunft accommodation alojamiento hebergement alloggio отель", auto: "werkstatt fahren führerschein garage driving taller officina машина", miete: "umzug vermieter moving landlord demenagement mudanza trasloco квартира переезд", haushalt: "reinigung cleaning limpieza pulizie nettoyage чистка", bauen: "handwerk heimwerken baustelle construction diy bricolage construccion cantiere строительство", bewerbung: "lebenslauf job interview cv curriculum entretien entrevista colloquio собеседование резюме", aemter: "behorde formular visum authorities forms administration administracion burocrazia visto виза анкета", arzt: "praxis krank zahnarzt doctor dentist dentiste dentista medico стоматолог врач", notfall: "unfall polizei feuerwehr accident police urgencias incidente авария полиция", pflege: "krankenhaus altenheim krankenschwester nurse hospital infirmiere enfermera infermiera медсестра больница", baby: "geburt schwanger birth pregnant enceinte embarazada incinta ребенок роды", charakter: "eigenschaften personlichkeit traits qualites cualidades qualita качества", smalltalk: "kennenlernen gesprach chat conversation conversacion conversazione знакомство разговор", redewendungen: "sprichworter proverbs refranes proverbes proverbi пословицы поговорки", backen: "kuchen cake gateau pastel torta пирог торт", fitness: "gym training sport gimnasio palestra musculation тренировка", internet: "online web social media soziale reseaux redes сеть", formen: "grosse gewicht mass size weight taille tamano peso вес" };
 function themenliste() {
   const x = T(), suche = schlicht((ansicht.suche || "").trim()), da = new Set(karten()), alle = [...bestand().themen.values()].map(t => ({ t, name: themenname(t.id) }));
   let liste;
@@ -698,7 +721,7 @@ const bogen = (teil, ab, art) => teil > 0 ? `<circle class="${art}" cx="50" cy="
 const ring = (teil, innen, dazu = 0) => `<span class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45"/>${bogen(dazu, teil, "p")}${bogen(teil, 0, "an")}</svg>${innen}</span>`;
 const stand = l => T().stand(l.gelernt, l.lernen);
 const kopf = (titel, ziel = "start", rechts = "") => `<header class="kopf">${knopf(ziel, "zurueck", T().zurueck)}<h1>${titel}</h1>${rechts || "<i></i>"}</header>`;
-const zaehler = (a, ziel, mitte) => `<div class="zaehler">${knopf(ziel, "haus", T().beenden)}<b class="f" aria-label="${a.falsch} ${T().nichtGewusst}">${ICON.nein}${a.falsch}</b><div>${mitte}</div><b class="r" aria-label="${a.richtig} ${T().gewusst}">${a.richtig}${ICON.ja}</b></div>`;
+const zaehler = (a, ziel, mitte) => `<div class="zaehler">${knopf(ziel, "haus", T().beenden)}<b class="f" aria-label="${T().nichtGewusst}: ${a.falsch}">${ICON.nein}${a.falsch}</b><div>${mitte}</div><b class="r" aria-label="${T().gewusst}: ${a.richtig}">${a.richtig}${ICON.ja}</b></div>`;
 const verfehlte = (a, titel = T().uebenNoch) => a.length ? `<section class="blatt lose"><h2>${titel}</h2><ul class="woerter">${a.map(wortVon).filter(Boolean).map(w => heftzeile(w, standVon(w.k))).join("")}</ul></section>` : "";
 const auswahl = (tu, an, liste) => `<div class="auswahl">${liste.map(([id, inhalt, name]) => `<button data-tu="${tu}" data-id="${id}" aria-pressed="${id === an}"${name ? ` aria-label="${name}" title="${name}"` : ""}>${inhalt}</button>`).join("")}</div>`;
 // Vorder- und Rückseite, auf der Startseite und beim Lernen dieselbe Karte
