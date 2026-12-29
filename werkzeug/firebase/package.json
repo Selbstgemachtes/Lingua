@@ -1,0 +1,1 @@
+{ "private": true, "scripts": { "firebase": "esbuild fb.js --bundle --minify --format=iife --global-name=FIREBASE --target=es2020 --legal-comments=none --outfile=../../firebase.js" }, "devDependencies": { "esbuild": "*", "firebase": "13.5.1" } }

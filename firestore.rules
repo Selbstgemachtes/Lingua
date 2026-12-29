@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function ich(uid) { return request.auth != null && request.auth.uid == uid; }
+    function eingeladen() { return request.auth != null && exists(/databases/$(db)/documents/mitglieder/$(request.auth.uid)); }
+    // Verwaltung: das eine Konto, dessen Kennung in intern/verwaltung (Feld "uid") steht. Ohne dieses Dokument gibt es keine.
+    function verwaltung() { return request.auth != null && get(/databases/$(db)/documents/intern/verwaltung).data.uid == request.auth.uid; }
+
+    // Wer den Einladungscode kennt, wird Mitglied. Der Code steht in intern/zugang (Feld "code") und ist für niemanden lesbar.
+    // Weitere kurze Angaben sind erlaubt, die Adresse nur so, wie sie im Konto steht.
+    match /mitglieder/{uid} {
+      function angaben() { return request.resource.data.size() <= 12
+        && request.resource.data.get('adresse', request.auth.token.email) == request.auth.token.email; }
+      allow get, delete: if ich(uid) || verwaltung();
+      allow list: if verwaltung();
+      allow create: if ich(uid) && angaben()
+        && request.resource.data.code is string && request.resource.data.code.size() >= 8
+        && request.resource.data.code == get(/databases/$(db)/documents/intern/zugang).data.code
+        && !exists(/databases/$(db)/documents/gesperrt/$(uid));
+      allow update: if ich(uid) && angaben() && request.resource.data.code == resource.data.code;
+    }
+    // Entfernte Konten kommen auch mit dem Einladungscode nicht wieder hinein
+    match /gesperrt/{uid} { allow read, write: if verwaltung(); }
+    // Der Lernstand gehört nur dem eigenen Konto. Welche Dokumente es gibt, steht in stand.js, neue dürfen dazukommen.
+    match /stand/{uid}/docs/{id} {
+      allow read, delete: if ich(uid) || verwaltung();
+      allow create, update: if ich(uid) && eingeladen() && id.size() < 80 && request.resource.data.size() <= 20;
+    }
+    // Adresse des Wunschformulars (Feld "url"), nur für Mitglieder
+    match /intern/wunsch { allow get: if eingeladen(); }
+  }
+}
