@@ -234,3 +234,8 @@ summary { padding: 1rem 0; border-top: 1px solid var(--linie); font-size: 1.1rem
 .gefragt strong, .gefragt small, .karte .unten > * { flex: none; }
 .karte strong.satz { font-size: clamp(1.25rem, 6vw, 1.8rem); }
 @media (max-height: 30rem) and (orientation: landscape) { .karte > span { padding: 0; } .gefragt { padding-top: .5rem; padding-bottom: .5rem; gap: .2rem; } .gefragt .scheibe { flex-basis: 5rem; padding: .5rem; margin: 0; } .karte .unten { padding-block: .3rem; } .karte strong { font-size: 1.8rem; } .karte strong.lang { font-size: 1.4rem; } .karte strong.satz { font-size: 1.15rem; } }
+
+/* Die zwei Bereiche: Wörter und Grammatik */
+.bereiche { display: flex; justify-content: center; gap: 1.6rem; } .bereiche button { min-height: 2.75rem; padding: 0 .3rem; background: none; border-radius: .5rem; font-size: 1.1rem; font-weight: 600; opacity: .7; }
+.bereiche [aria-current] { opacity: 1; font-weight: 800; text-decoration: underline; text-decoration-thickness: .2rem; text-underline-offset: .45rem; text-decoration-color: var(--play); }
+#app.grammatik { max-width: none; padding: 0; } #app.grammatik > .bereiche { padding-top: calc(.5rem + env(safe-area-inset-top)); } #app.grammatik > .mitte { margin: 0; } #app.grammatik .fehler { max-width: 30rem; margin: 2rem auto; }

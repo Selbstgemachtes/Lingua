@@ -8,9 +8,10 @@
    platz               Platz auf der Wortliste: { l: { "de-ru": [Platz, Länge der Liste damals] }, r: { "ru-de": ebenso } }. l gilt für das Sprachpaar und lenkt die Auswahl neuer Wörter, r je Richtung für die Zahl der Wörter
    stufen, karten, wahl, seite, modus, umfang, thema   Einstellungen, z = geändert um (ms)
    challenge           { b: { "<von>-<nach>-<Sekunden>": Bestwert } }
-   neustart            { z: { "<Paar>" oder "alles": ms } }, wann der Fortschritt zurückgesetzt wurde
+   neustart            { z: { "<Paar>", "g-<Sprache>" oder "alles": ms } }, wann der Fortschritt zurückgesetzt wurde
    vorrang             { t: Thema oder null }, dessen neue Wörter überall zuerst kommen, z = geändert um (ms)
    bitten              { l: { "<zufällige Kennung>": { z: abgeschickt um (ms), t: "<Themen>" sobald erfüllt } } }, eigene Wortwünsche, siehe kontexte.js
+   g-<Sprache>         Grammatik: { f: { "<Station>": Tag, an dem sie zum ersten Mal geschafft war } }. Die Kennung einer Station bleibt für immer dieselbe.
    format              { v: Format, alt: { "<altes Dokument>": Zahl der Antworten, die daraus schon übernommen sind } }
 
    Regeln, damit nie jemand Fortschritt verliert:
@@ -48,11 +49,12 @@ function umziehen(docs, nummer, laenge) {
   return neu;
 }
 
-// Alles ohne den Lernstand eines Sprachpaars ("de-ru", beide Richtungen) oder, ohne Angabe, ganz ohne Lernstand
+// Alles ohne den Lernstand eines Sprachpaars ("de-ru", beide Richtungen), ohne die Grammatik einer Sprache ("g-ru") oder, ohne Angabe, ganz ohne Lernstand
 function ohneStand(docs, p) {
+  if (/^g-/.test(p)) { const { [p]: _, ...rest } = docs; return rest; }
   const r = {}, weg = k => !p || k.slice(0, 5).split("-").sort().join("-") === p, nur = (o, w = weg) => Object.fromEntries(Object.entries(o || {}).filter(([k]) => !w(k))), leer = o => !Object.keys(o).length;
   for (const [id, d] of Object.entries(docs)) {
-    if (/^[psk]-\w\w-\w\w(-|$)/.test(id) ? weg(id.slice(2)) : /^[mt]-\d/.test(id) && !p) continue;
+    if (/^[psk]-\w\w-\w\w(-|$)/.test(id) ? weg(id.slice(2)) : /^([mt]-\d|g-)/.test(id) && !p) continue;
     if (/^t-\d/.test(id)) {
       const tage = {}; for (const [tag, g] of Object.entries(d?.d || {})) { const o = {}; for (const [geraet, x] of Object.entries(g)) { const y = nur(x, k => k !== "-" && weg(k)); if (!leer(y)) o[geraet] = y; } if (!leer(o)) tage[tag] = o; }
       if (!leer(tage)) r[id] = { ...d, d: tage };
@@ -76,6 +78,7 @@ function zusammen(id, hier, dort, hierGilt, geraet) {
   if (/^m-\d/.test(id)) return { ...beide, d: je(hier.d, dort.d, max) };
   if (/^t-\d/.test(id)) return { ...beide, d: je(hier.d, dort.d, (a, b) => je(a, b, (x, y, g) => g === geraet ? x : je(x, y, max))) };
   if (/^k-/.test(id)) return { ...beide, d: je(hier.d, dort.d, (a, b) => max(a, b).map((x, i) => i === 1 ? Math.min(a[1], b[1]) : x)) };
+  if (/^g-/.test(id)) return { ...beide, f: je(hier.f, dort.f, Math.min) };
   if (id === "neustart") return { ...beide, z: je(hier.z, dort.z, Math.max) };
   if (id === "bitten") return { ...beide, l: je(hier.l, dort.l, (a, b) => ({ ...a, ...b })) };
   if (id === "challenge") return { ...beide, b: je(hier.b, dort.b, Math.max) };
@@ -111,6 +114,7 @@ function sauber(docs, sprachen) {
     else if (/^m-/.test(id)) { if (/^m-\d{4}-\d\d$/.test(id)) r[id] = { d: nur(d.d, e => reihe(e, 2, 2)) }; }
     else if (/^k-/.test(id)) { if (/^k-\w\w-\w\w$/.test(id)) r[id] = { d: nur(d.d, e => reihe(e, 2, 20)) }; }
     else if (/^t-/.test(id)) { if (/^t-\d{4}-\d\d$/.test(id)) r[id] = { d: je(d.d, g => je(g, x => nur(x, e => reihe(e, 2, 20)))) }; }
+    else if (/^g-/.test(id)) { if (/^g-\w\w$/.test(id)) r[id] = { f: nur(d.f, zahl) }; }
     else if (id === "challenge") r[id] = { b: nur(d.b, zahl) };
     else if (id === "stufen") r[id] = { ...z, w: nur(d.w, s => [1, 2, 3].includes(s)), l: nur(d.l, p => zahl(p) && p < 1e5), ...(d.latein === undefined ? {} : { latein: !!d.latein }) };
     else if (id === "platz") r[id] = { ...z, l: nur(d.l, e => reihe(e, 2, 20) && e[1] > 0), ...(d.r ? { r: nur(d.r, e => reihe(e, 2, 20) && e[1] > 0) } : {}) };

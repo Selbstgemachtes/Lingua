@@ -83,7 +83,8 @@ function zuruecksetzen(p) {
   const neu = window.STAND.ohneStand(S.docs, p);
   for (const id of Object.keys(S.docs)) if (!(id in neu)) loeschen(id); else if (neu[id] !== S.docs[id] && JSON.stringify(neu[id]) !== JSON.stringify(S.docs[id])) speichern(id, neu[id]);
   // Zuletzt der Zeitpunkt: Daran erkennen andere Geräte des Kontos, dass ihr alter Stand nicht mehr gilt
-  if (KONTO) speichern("neustart", { z: { ...S.docs.neustart?.z, [p || "alles"]: Date.now() } });
+  const g = p && `g-${lernsprache()}`, jetzt = Date.now(); if (g in S.docs) loeschen(g);
+  if (KONTO) speichern("neustart", { z: { ...S.docs.neustart?.z, [p || "alles"]: jetzt, ...(p ? { [g]: jetzt } : {}) } });
   runde = null; vorher = []; lauf = null;
 }
 let KONTO = null;                                // nur in der öffentlichen Fassung, siehe konto.js
@@ -660,6 +661,38 @@ function willkommen() {
     ${[1, 2, 3].map(s => `<button class="stufe" data-tu="stufeWaehlen" data-id="${s}">${ICON["stufe" + s]}<span><strong>${x.stufenText[s - 1]}</strong><small lang="${lernsprache()}">${esc(probe(s))}</small></span></button>`).join("")}
     <button class="text" data-tu="andereSprache">${x.andereSprache}</button>${KONTO?.anmelden() || ""}</div>`;
 }
+
+/* ---------- Grammatik: ein eigener Bereich. Motor und Inhalte liegen in grammatik/ und werden erst beim Öffnen geladen ---------- */
+const GRAMMATIKDA = { ru: ["de", "en"], en: ["de"], es: ["de", "en"], fr: ["de", "en"] };      // je Sprache: worin sie erklärt wird
+const erklaert = () => { const l = GRAMMATIKDA[lernsprache()] || []; return l.includes(seite()) ? seite() : l.includes("en") ? "en" : null; };
+const bereiche = an => erklaert() ? `<nav class="bereiche">${[["start", "woerter"], ["grammatik", "grammatik"]].map(([tu, id]) => `<button data-tu="${tu}"${id === an ? ' aria-current="page"' : ""}>${T().bereich[id]}</button>`).join("")}</nav>${an === "grammatik" && erklaert() !== seite() ? `<p class="leise mitte">${T().erklaertAuf}</p>` : ""}` : "";
+const geladen = {}, laden = datei => geladen[datei] ??= new Promise((ja, nein) => { const s = document.createElement("script"); s.src = `grammatik/${datei}.js`; s.onload = ja; s.onerror = () => { delete geladen[datei]; s.remove(); nein(); }; document.head.append(s); });
+let gramAlt = "", gram = null;                                 // die geöffnete Grammatik
+const gramStand = ziel => ({ fertig: Object.keys(S.docs[`g-${ziel}`]?.f || {}), latein: S.docs.stufen?.latein ?? true });
+async function grammatikZeigen() {
+  const ziel = lernsprache(), erkl = erklaert(), hier = $("#grammatik"), dran = () => hier.isConnected;
+  try {
+    await laden("motor");                        // die Inhalte brauchen ihn schon beim Laden
+    await Promise.all([laden(ziel), ...(erkl === "de" ? [] : [laden(`motor-${erkl}`)])]);
+    if (window.GRAMMATIK[ziel].quelle !== erkl) await laden(`${ziel}-${erkl}`);
+  } catch { if (dran()) { hier.innerHTML = `<p class="fehler">${T().grammatikFehlt}</p>`; } return; }
+  if (!dran()) return;
+  hier.innerHTML = ""; gram?.zu(); gramAlt = JSON.stringify(gramStand(ziel));
+  gram = window.GRAMMATIK_MOTOR(hier, { ziel, erkl, ...gramStand(ziel), ort: ansicht.ort || "weg", css: "grammatik/grammatik.css", heim: TU.start, gehe: grammatikGehe,
+    merken({ fertig, latein }) {
+      const f = S.docs[`g-${ziel}`]?.f || {}, neu = fertig.filter(id => !f[id]);
+      if (neu.length) speichern(`g-${ziel}`, { ...S.docs[`g-${ziel}`], f: { ...f, ...Object.fromEntries(neu.map(id => [id, tagNr()])) } });
+      if (ziel === "ru" && latein !== (S.docs.stufen?.latein ?? true)) speichern("stufen", { ...S.docs.stufen, latein });
+      gramAlt = JSON.stringify(gramStand(ziel));
+    } });
+  grammatikRahmen();
+  // erst mit den Farben und Größen zeigen, dann steht auch die nächste Station im Bild
+  hier.style.visibility = "hidden";
+  const css = hier.shadowRoot.querySelector("link"), fertig = () => { hier.style.visibility = ""; if (!dran()) return; const d = hier.shadowRoot.querySelector(".dran"); scrollTo(0, 0); if (d && gram.ort() === "weg" && d.getBoundingClientRect().bottom > innerHeight * .8) d.scrollIntoView({ block: "center" }); };
+  if (css.sheet) fertig(); else css.onload = css.onerror = fertig;
+}
+const grammatikRahmen = () => { for (const x of app.children) if (x.id !== "grammatik") x.hidden = !["weg", "uebersicht"].includes(gram?.ort() || "weg"); };
+function grammatikGehe(ort) { ansicht.ort = ort; gram.zeigen(ort); grammatikRahmen(); verlauf(); }
 const ANSICHT = {
   start() {
     if (!gewaehlt() || !stufe()) return willkommen();
@@ -668,11 +701,13 @@ const ANSICHT = {
     const eine = (id, name, l, innen, dazu) => `<li data-id="${esc(id)}"><button class="bildkarte" data-tu="waehlen" data-id="${esc(id)}" aria-label="${esc(name)}${dazu ? `, ${stand(l)}` : l ? `, ${stand(l)}` : ""}"><span class="scheibe">${innen}</span>${dazu && karten().length ? "" : `<strong${lang(name)}>${esc(name)}</strong>`}<span class="unten">${dazu || (l ? zahlen(l, id === vorrang()) : "")}</span></button>${id && l ? `<button class="ecke" data-tu="thema" data-id="${esc(id)}" aria-label="${esc(name)}: ${x.ansehen}" title="${x.ansehen}">${ICON.liste}</button><button class="ecke fort" data-tu="karteWeg" data-id="${esc(id)}" aria-label="${esc(name)}: ${x.karteWeg}" title="${x.karteWeg}">${ICON.nein}</button>` : ""}${dazu && karten().length ? `<div class="umfang" role="group">${[[1, x.meineThemen], [0, x.alleThemen]].map(([m, n]) => `<button data-tu="umfang" data-id="${m}" aria-pressed="${!!m === !!erste()}">${n}</button>`).join("")}</div>` : ""}</li>`;
     const z = zufallskarte(), reihe = [["", erste() ? x.meineThemen : x.alleThemen, lage(erste()), bild("alle"), `<span class="menge">${koennen().genug ? `<b>${NIVEAUS[niveau()]}</b>` : ""}${zahlen(lage(erste()))}</span>`], ...karten().map(id => [id, themenname(id), lage(id), bild(id)]), ...(z ? [[z, themenname(z), lage(z), bild(z)]] : []), [WUNSCH, x.dazu, null, ICON.plus]];
     return `<header class="kopf">${ICON.logo}<h1 class="unsichtbar">${x.titel}</h1><div>${knopf("statistik", "statistik", x.erfolge)}<button class="paar" data-tu="tausch" aria-label="${sprachname(wahl().von)} → ${sprachname(wahl().nach)}. ${x.umkehren}" title="${x.umkehren}">${wahl().von.toUpperCase()}<i>→</i>${wahl().nach.toUpperCase()}</button>${knopf("einstellungen", "regler", x.einstellungen)}</div></header>
+    ${bereiche("woerter")}
     ${S.lokal && !KONTO ? `<p class="fehler">${x.lokal}</p>` : ""}
     <ul class="reihe">${reihe.map(z => eine(...z)).join("")}</ul>
     <div class="punkte">${reihe.map(([id]) => `${id === WUNSCH ? "" : "<i></i>"}`).join("")}<button data-tu="dazu" aria-label="${x.dazu}" title="${x.dazu}"></button><button class="wuerfel" data-tu="wuerfeln" aria-label="${x.wuerfel}" title="${x.wuerfel}">${ICON.wuerfel}</button></div>
     <nav class="los"><button data-tu="challengeWahl"><span>${ICON.uhr}</span>${x.challenge}</button><button class="play" data-tu="play"><span></span><b></b></button><button data-tu="heft"><span>${ICON.heft}</span>${x.heftKurz}</button></nav>`;
   },
+  grammatik() { return `${bereiche("grammatik")}<div id="grammatik"><p class="laden" role="status">…</p></div>`; },
   lernen() {
     const x = T(), w = wahl();
     return `${zaehler(runde, "beenden", `<span class="zeit" title="${x.zeit}">${dauer(runde.zeit)}</span>`)}
@@ -801,6 +836,7 @@ function einsZurueck() {
   if (ansicht.name === "lernen") TU.beenden();
   else if (["challenge", "ergebnis"].includes(ansicht.name)) TU.challengeWahl();
   else if (ansicht.name === "wunsch") TU.wunschZurueck();
+  else if (ansicht.name === "grammatik" && gram?.ueber(gram.ort())) grammatikGehe(gram.ueber(gram.ort()));
   else if (ansicht.name === "konto" && gewaehlt() && stufe()) TU.einstellungen();
   else zeigen({ name: "start" });
 }
@@ -811,14 +847,16 @@ function zeigen(neu) {
   verlauf();
   WURZEL.lang = seite(); document.title = T().titel;
   if (S.docs.modus?.m) WURZEL.dataset.modus = modus(); else delete WURZEL.dataset.modus;
+  if (gram) { gram.zu(); gram = null; }
   app.innerHTML = ANSICHT[ansicht.name]();
-  app.className = $(".buehne, .frage, .reihe") ? "voll" : "";
+  app.className = $(".buehne, .frage, .reihe") ? "voll" : ansicht.name === "grammatik" ? "grammatik" : "";
+  if (ansicht.name === "grammatik") grammatikZeigen();
   if (ansicht.name === "lernen") { kartenknoepfe(); if (gedreht) $(".karte").classList.add("um"); ebenWeg(); if (neu) { ansage.textContent = ""; $(".karte").focus({ preventScroll: true }); } }
   if (ansicht.name === "start" && $(".reihe")) { if (neu) vorne = themaWahl() || ""; hinrollen(vorne, "instant"); hervorheben(); $(".reihe").addEventListener("scroll", () => { gerollt = Date.now(); hervorheben(); }, { passive: true }); }
   if (neu) scrollTo(0, 0);
 }
 // Neue Daten vom Server: Übersichten auffrischen, aber nie eine Karte oder ein Eingabefeld unter den Fingern austauschen
-function neuZeichnen() { if (bereit && Date.now() - gerollt > 600 && ["start", "thema", "statistik", "heft"].includes(ansicht.name) && !ansicht.bis && !["SELECT", "INPUT"].includes(document.activeElement?.tagName)) zeigen(); }
+function neuZeichnen() { if (gram) { const ziel = lernsprache(), n = gramStand(ziel), da = S.docs[`g-${ziel}`]?.f; if (JSON.stringify(n) !== gramAlt) { gramAlt = JSON.stringify(n); if (da) gram.stand(n); } return; } if (bereit && Date.now() - gerollt > 600 && ["start", "thema", "statistik", "heft"].includes(ansicht.name) && !ansicht.bis && !["SELECT", "INPUT"].includes(document.activeElement?.tagName)) zeigen(); }
 let uhr; function melden(t, name, tat) {
   const m = $("#meldung"); m.textContent = t; m.hidden = false; clearTimeout(uhr); uhr = setTimeout(() => { m.hidden = true; }, tat ? 8000 : 4500);
   if (tat) { const b = document.createElement("button"); b.textContent = name; b.onclick = () => { m.hidden = true; tat(); }; m.append(" ", b); }
@@ -827,7 +865,7 @@ $("#meldung").addEventListener("click", e => { if (e.target.id === "meldung") e.
 
 const woher = () => ["dazu", "thema"].includes(ansicht.name) ? ansicht : null;
 const TU = {
-  start: () => zeigen({ name: "start" }), statistik: () => zeigen({ name: "statistik" }), wunsch: () => { if (!wunsch.laeuft) Object.assign(wunsch, { stufe: 0, thema: null }); zeigen({ name: "wunsch", von: woher() }); },
+  start: () => zeigen({ name: "start" }), grammatik: () => { if (ansicht.name === "start") themaMerken(mitte() === WUNSCH ? "" : mitte()); if (ansicht.name !== "grammatik") zeigen({ name: "grammatik" }); }, statistik: () => zeigen({ name: "statistik" }), wunsch: () => { if (!wunsch.laeuft) Object.assign(wunsch, { stufe: 0, thema: null }); zeigen({ name: "wunsch", von: woher() }); },
   wunschZurueck: () => zeigen(ansicht.von || { name: "start" }),
   einstellungen: () => zeigen({ name: "einstellungen" }), 
   // Entspricht die Wahl wieder dem Gerät, folgt die Seite ihm auch künftig
