@@ -16,7 +16,7 @@ window.WOERTER.trim().split("\n").forEach((z, i) => {
   if (!/^[1-9]\d*$/.test(nr)) return fehler.push(`Nummer fehlt (--nummern vergibt sie), ${wo}`);
   if (nummern.has(nr)) fehler.push(`Nummer doppelt, ${wo}`); if (+nr >= window.NAECHSTE) fehler.push(`Nummer ist nicht unter NAECHSTE, ${wo}`); nummern.set(nr, w);
   if (w.length !== 7 || w.some(x => !x || x !== x.trim() || x.length > 90)) return fehler.push(`Spalten falsch, ${wo}`);
-  if (/[а-яё]/i.test(w[0] + w[1] + w[2] + w[4] + w[5]) || /[a-z]/i.test(w[3].replace("DVD", ""))) fehler.push(`Schrift falsch, ${wo}`);
+  if (/[а-яё]/i.test(w[0] + w[1] + w[2] + w[4] + w[5]) || /[a-z]/i.test(w[3].replace(/DVD|USB|push/, ""))) fehler.push(`Schrift falsch, ${wo}`);
   if (/[\/<>\\]/.test(z)) fehler.push(`Schrägstrich oder spitze Klammer, ${wo}`);
   for (const t of w[6].split(" ")) themen.set(t, (themen.get(t) || 0) + 1);
 });
