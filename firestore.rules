@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function isOwner(uid) { return request.auth != null && request.auth.uid == uid; }
+    function isMember() { return request.auth != null && exists(/databases/$(db)/documents/members/$(request.auth.uid)); }
+    // The one account whose id is in config/admin (field "uid"). Without this document there is no admin.
+    function isAdmin() { return request.auth != null && get(/databases/$(db)/documents/config/admin).data.uid == request.auth.uid; }
+
+    // Whoever knows the invitation code becomes a member. The code is in config/access (field "code"), nobody can read it.
+    // A few more short details are allowed, the email only as it stands in the account.
+    match /members/{uid} {
+      function validDetails() { return request.resource.data.size() <= 12
+        && request.resource.data.get('email', request.auth.token.email) == request.auth.token.email; }
+      allow get, delete: if isOwner(uid) || isAdmin();
+      allow list: if isAdmin();
+      allow create: if isOwner(uid) && validDetails()
+        && request.resource.data.code is string && request.resource.data.code.size() >= 8
+        && request.resource.data.code == get(/databases/$(db)/documents/config/access).data.code
+        && !exists(/databases/$(db)/documents/blocked/$(uid));
+      allow update: if isOwner(uid) && validDetails() && request.resource.data.code == resource.data.code;
+    }
+    // Removed accounts cannot come back, not even with the invitation code
+    match /blocked/{uid} { allow read, write: if isAdmin(); }
+    // Progress belongs to its own account only. storage.js describes the documents, new ones may be added.
+    match /progress/{uid}/docs/{id} {
+      allow read, delete: if isOwner(uid) || isAdmin();
+      allow create, update: if isOwner(uid) && isMember() && id.size() < 80 && request.resource.data.size() <= 20;
+    }
+    // Address of the request form (field "url"), for members only
+    match /config/requestForm { allow get: if isMember(); }
+  }
+}
