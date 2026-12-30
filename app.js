@@ -6,7 +6,7 @@
   const INTERVALS = [0, 1, 3, 7, 16, 35, 90, 180, 365]; // days until the next repetition, per level: what is known well comes back ever less often
   const BARS = 5; // a word that is known well (level 5 and up) has this many bars
   const LEARNED = 3; // from this level on a word counts as learned
-  const MAX_SHAKY = 15; // at most this many words that are not known yet at the same time
+  const SET_SIZES = [5, 10, 20]; // so many words are learned at a time, people choose. A new one only comes once another one is known
   const CHALLENGE_TIMES = [30, 60, 120]; // seconds
 
   const $ = s => document.querySelector(s),
@@ -76,7 +76,7 @@
   const S = { docs: {}, outdated: false };
   const STORE_KEY = "lingua";
 
-  const SETTINGS = new Set(["levels", "position", "cards", "direction", "siteLanguage", "themeMode", "scope", "topic", "priority"]); // carry the time of the last change, the newer one wins across devices
+  const SETTINGS = new Set(["levels", "position", "cards", "direction", "siteLanguage", "themeMode", "scope", "topic", "priority", "setSize"]); // carry the time of the last change, the newer one wins across devices
   function store(id, data) {
     const before = S.docs[id];
     if (readStore()) data = joinLate(id, data, before); // another tab has saved something since "data" was put together
@@ -134,6 +134,7 @@
       now = Date.now();
     if (g in S.docs) erase(g);
     if (ACCOUNT) store("reset", { at: { ...S.docs.reset?.at, [p || "all"]: now, ...(p ? { [g]: now } : {}) } });
+    forgetMet();
     round = null;
     lastAnswer = null;
     run = null;
@@ -336,7 +337,10 @@
   const progressOf = k => currentProgress().get(k);
   // The five bars: how well a word is known. Only a wrong answer takes bars away, never time
   const barsOf = s => Math.min(BARS, s?.[0] || 0);
-  const isDue = (s, today = dayNumber()) => s && (s[0] ? s[1] <= today : s[1] < today);
+  // Part of the set that is being learned: missed, and since then not yet known twice in a row. After the first time it stays due on the day of that answer
+  const inSet = s => !s[0] || s[1] <= (s[6] || 0);
+  // Due from earlier days
+  const isDue = (s, today = dayNumber()) => s && (inSet(s) ? s[1] < today : s[1] <= today);
   // Counts for a topic (or for everything): only what has been seen, because the list itself keeps growing
   function counts(id) {
     const progressText = progressFor(directionId()),
@@ -419,7 +423,7 @@
     const e = [];
     for (const w of t.words) {
       const s = st.get(w.k);
-      if (s && WORD_BY_KEY.has(w.k)) e.push([s, w.r]);
+      if (s && WORD_BY_KEY.has(w.k) && (s[3] || s[4] < 2)) e.push([s, w.r]);
     }
     let n = p,
       i = 0;
@@ -556,6 +560,7 @@
     place = 0, // where in it
     lastAnswer = null, // for the Undo button
     flipped = false,
+    turned = false, // the answer of this card has been visible
     flippedAt = 0,
     shownAt = 0,
     answeredAt = 0;
@@ -616,60 +621,101 @@
         k.v = true;
       }
   }
+  /* ---------- The set: the few words being learned right now ---------- */
+  const setSize = () => (SET_SIZES.includes(S.docs.setSize?.size) ? S.docs.setSize.size : 10);
+  // New words that were shown but not answered yet hold a place in the set too. Per direction: { word number: 1 = its answer has been seen, otherwise 0 }.
+  // Kept on this device only. It is no progress, and without it the set simply starts with other words
+  const SET_KEY = "lingua-set";
+  let met = {};
+  try {
+    const stored = JSON.parse(localStorage.getItem(SET_KEY));
+    if (stored && typeof stored === "object") met = stored;
+  } catch {}
+  function keepMet() {
+    try {
+      localStorage.setItem(SET_KEY, JSON.stringify(met));
+    } catch {}
+  }
+  function forgetMet() {
+    met = {};
+    keepMet();
+  }
+  const metHere = () => met[directionId()] || {};
+  function meet(k, answerSeen) {
+    if (progressOf(k) || metHere()[k] >= +answerSeen) return;
+    met[directionId()] = { ...Object.fromEntries(Object.entries(metHere()).filter(([m]) => !progressOf(m))), [k]: +answerSeen };
+    keepMet();
+  }
+  // On to another card without an answer
+  function leaveCard() {
+    if (turned && round) meet(round.card, true);
+    turned = false;
+  }
+
   const newOnes = all => all.filter(k => !k.s).sort((a, b) => !!b.v - !!a.v || b.g - a.g);
   function draw(cards, weight = k => k.g) {
     let z = Math.random() * cards.reduce((n, k) => n + weight(k), 0);
     return cards.find(k => (z -= weight(k)) <= 0) || cards.at(-1);
   }
-  // The next card: first what is due from earlier days. Then today's misses and new words, rarely something familiar. Nothing is ever gone completely.
-  // Within each group the draw goes by (1 - knowledge) x usefulness.
-  // After an answer, new words pause while MAX_SHAKY words are shaky. Never when browsing: then there is always something this round has not shown yet.
-  function nextCard(browsing) {
+  // One new word. Those of the topic with priority come first, four times out of five
+  function drawNew(fresh) {
+    const urgent = fresh.filter(k => k.v),
+      others = fresh.filter(k => !k.v);
+    return draw(urgent.length && others.length ? (Math.random() < 0.8 ? urgent : others) : fresh);
+  }
+  const PAUSE = 7; // so many other cards come before a word of the set returns
+  // The next card, after an answer and after a swipe: first what is due from earlier days, in between the words of the set, and a new word only while the set has a free place.
+  // What is known already only fills the gaps when nothing else is left.
+  function nextCard() {
     const today = dayNumber(),
+      size = setSize(),
       all = candidates(round.topic),
       gap = Math.min(3, all.length - 1),
-      recent = gap > 0 ? round.latest.slice(-gap) : [];
-    const groups = { due: [], shaky: [], fresh: [], familiar: [] };
-    let shakyCount = 0;
+      recent = gap > 0 ? round.latest.slice(-gap) : [],
+      waiting = metHere();
+    const due = [],
+      fresh = [],
+      familiar = [],
+      open = new Map(); // the words of the set, apart from those that are due
+    let taken = 0;
     round.finished = true;
     for (const k of all) {
       if (!k.s || k.s[1] <= today) round.finished = false; // something new or due is left
-      if (k.s && !k.s[0]) shakyCount++;
-      if (recent.includes(k.w.k)) continue;
-      groups[!k.s ? "fresh" : isDue(k.s, today) ? "due" : k.s[1] <= today ? "shaky" : "familiar"].push(k);
+      const member = k.s ? inSet(k.s) : k.w.k in waiting;
+      if (member) taken++;
+      if (isDue(k.s, today)) due.push(k);
+      else if (member) open.set(k.w.k, k);
+      else (k.s ? familiar : fresh).push(k);
     }
-    // Nothing shown again right away. Once everything has been seen it starts over
     const seen = new Set(round.seen),
-      unseen = {};
-    for (const g in groups) unseen[g] = groups[g].filter(k => !seen.has(k.w.k));
-    if (browsing) {
-      if (Object.values(unseen).some(a => a.length)) Object.assign(groups, unseen);
-      else round.seen = [];
-    } else for (const g of ["fresh", "familiar"]) if (unseen[g].length) groups[g] = unseen[g];
-    let { due, shaky, fresh, familiar } = groups;
-    const free = browsing || shakyCount < MAX_SHAKY;
-    const urgent = fresh.filter(k => k.v),
-      others = fresh.filter(k => !k.v);
-    if (urgent.length && others.length) fresh = Math.random() < 0.8 ? urgent : others;
-    if (fresh.length && free) familiar = unseen.familiar; // repeat known words in the same round only when nothing new is left
-    const justNow = new Set(round.seen.slice(-7)),
-      calm = shaky.filter(k => !justNow.has(k.w.k));
-    if (calm.length || due.length || (fresh.length && free)) shaky = calm; // misses come back only after a few other cards
+      notRecent = list => list.filter(k => !recent.includes(k.w.k)),
+      unseenFirst = list => {
+        const unseen = list.filter(k => !seen.has(k.w.k));
+        return unseen.length ? unseen : notRecent(list);
+      };
+    // More words are open than fit in the set, for example after many misses: the others wait for a place, the oldest first
+    const since = k => (seen.has(k) ? round.seen.length - round.seen.lastIndexOf(k) : round.seen.length + PAUSE + 1);
+    round.set = [...round.set.filter(k => open.has(k)), ...[...open.keys()].filter(k => !round.set.includes(k)).sort((a, b) => since(b) - since(a))].slice(0, size);
+    const free = taken < size && fresh.length > 0,
+      pause = free || due.length ? PAUSE : Math.min(PAUSE, round.set.length - 2),
+      calm = notRecent(round.set.map(k => open.get(k)).filter(k => since(k.w.k) > pause));
     const pots = (
       due.length
         ? [
-            [due, 75],
-            [shaky, 20 + 4 * shakyCount],
+            [unseenFirst(due), 75],
+            [calm, 20 + 4 * round.set.length],
             [fresh, free ? 8 : 0],
           ]
         : [
-            [shaky, 62],
+            [calm, 62],
             [fresh, free ? 28 : 0],
-            [familiar, shaky.length ? 10 : 4],
+            [unseenFirst(familiar), !free && round.set.length < 4 ? 10 : 0],
           ]
     ).filter(([a, g]) => a.length && g);
-    const k = draw(pots.length ? draw(pots, x => x[1])[0] : fresh.length ? fresh : familiar);
+    const pot = pots.length ? draw(pots, x => x[1])[0] : [unseenFirst(familiar), notRecent(all)].find(a => a.length) || [],
+      k = pot === fresh ? drawNew(fresh) : pot === calm ? draw(calm, k => since(k.w.k)) : draw(pot);
     if (!k) return false;
+    if (!k.s) meet(k.w.k, false);
     round.card = k.w.k;
     round.latest = [...round.latest, k.w.k].slice(-3);
     round.seen = [...round.seen, k.w.k].slice(-500);
@@ -677,9 +723,9 @@
   }
   const wordOf = k => collection().byKey.get(k);
   function newRound(id) {
-    round = { topic: id || null, card: null, latest: [], seen: [], correct: 0, wrong: 0, time: 0, missedWords: [] };
+    round = { topic: id || null, card: null, latest: [], seen: [], set: [], correct: 0, wrong: 0, time: 0, missedWords: [] };
     lastAnswer = null;
-    flipped = false;
+    flipped = turned = false;
     shownAt = Date.now();
     const present = nextCard();
     trail = [{ card: round.card }];
@@ -713,7 +759,9 @@
       day = String(d.getDate()),
       previous = progressOf(k),
       s = Array.from({ length: Math.max(7, previous?.length || 0) }, (_, i) => previous?.[i] || 0);
-    const isNewWord = !previous && WORD_BY_KEY.has(k),
+    // The answer was already seen while swiping or in the list: then a tick doesn't mean "known at first sight" and says nothing about the place on the word list
+    const seenBefore = !previous && metHere()[k] === 1,
+      isNewWord = !previous && !seenBefore && WORD_BY_KEY.has(k),
       learnedAs = (!round.topic || round.topic === MINE) && priority() && keySet(topic(priority())).has(k) ? priority() : round.topic,
       expectedKnown = isNewWord && probablyKnown(WORD_BY_KEY.get(k), topicPosition(learnedAs)),
       overrated = !known && WORD_BY_KEY.has(k) && previous?.[4] === 1 && !previous[3],
@@ -727,16 +775,21 @@
     const deed = { id, k, previous: S.docs[id]?.words?.[k], month, day, directionId: dirId, known, pair: pair(), position: S.docs.position };
     if (known) {
       // known the first time: a good two weeks' break, and five weeks for easy words that people at this position know anyway
-      if (!previous) {
+      if (!previous && !seenBefore) {
         s[0] = expectedKnown ? BARS : 2;
         s[1] = today + (expectedKnown ? INTERVALS[BARS] : k % (currentProgress().size < 60 ? 2 : 4) !== 0 ? 16 : 1);
       } // every fourth word, every second one at the beginning, is checked again tomorrow
+      else if (!s[0]) {
+        s[0] = 1; // the first time after a miss: it stays in the set, due today
+        s[1] = today;
+      } else if (s[1] <= today && previous[6] === today)
+        s[1] = today + INTERVALS[1]; // twice in a row: the place is free, the word comes back tomorrow
       else if (s[1] <= today) {
         const cameFrom = today - (previous[6] || previous[1] - INTERVALS[s[0]]);
         s[0] = Math.min(INTERVALS.length - 1, 1 + Math.max(s[0], s[0] ? INTERVALS.findLastIndex(t => t <= cameFrom) : 0));
         s[1] = today + INTERVALS[s[0]];
       } // still known after a long break: move on accordingly
-      if (!s[2]) s[4] = s[3] + 1;
+      if (!s[2]) s[4] = s[3] + (seenBefore ? 2 : 1);
       s[2]++;
       round.correct++;
     } else {
@@ -768,7 +821,7 @@
     round.booked = round.time;
     countDay(month, day, dirId, known, 1, seconds);
     saveHistory(dirId, learnedBefore);
-    flipped = false;
+    flipped = turned = false;
     shownAt = Date.now();
     goOn();
     answeredAt = Date.now();
@@ -800,12 +853,12 @@
     return n;
   };
   // On to the card that was shown after this one, or to a new one
-  function goOn(browsing) {
+  function goOn() {
     if (place < trail.length - 1) {
       round.card = trail[++place].card;
       return;
     }
-    nextCard(browsing);
+    nextCard();
     trail = [...trail, { card: round.card }].slice(-50);
     place = trail.length - 1;
   }
@@ -857,9 +910,10 @@
   function browseOn() {
     const remind = flipped && !swipeHintShown;
     answeredAt = 0;
+    leaveCard();
     flipped = false;
     shownAt = Date.now();
-    goOn(true);
+    goOn();
     show({ name: "learn" });
     $(".swipe").classList.add("fromright");
     if (remind) {
@@ -870,6 +924,7 @@
   function stepBack() {
     if (!place) return;
     answeredAt = 0;
+    leaveCard();
     round.card = trail[--place].card;
     flipped = false;
     shownAt = Date.now();
@@ -897,7 +952,7 @@
     Object.assign(round, before.counters);
     place = trail.indexOf(entry);
     round.card = deed.k;
-    flipped = true;
+    flipped = turned = true;
     flippedAt = 0;
     shownAt = Date.now();
     show({ name: "learn" });
@@ -914,7 +969,10 @@
   function flip() {
     flipped = !flipped;
     $(".justNow")?.remove();
-    if (flipped) flippedAt = Date.now();
+    if (flipped) {
+      turned = true;
+      flippedAt = Date.now();
+    }
     $(".card").classList.toggle("swapped", flipped);
     updateAnswerButtons();
     if (flipped) announce();
@@ -1723,6 +1781,11 @@
           ])}`
         : ""
     }
+    <h2>${x.setSize}</h2>${choices(
+      "setSize",
+      String(setSize()),
+      SET_SIZES.map(n => [String(n), String(n)]),
+    )}
     <h2>${x.siteLanguage}</h2>${choices(
       "setSiteLanguage",
       siteLanguage(),
@@ -2014,6 +2077,10 @@
         show();
       });
     },
+    setSize(b) {
+      store("setSize", { size: +b.dataset.id });
+      again(b);
+    },
     setLatin(b) {
       store("levels", { ...S.docs.levels, latin: !!b.dataset.id });
       again(b);
@@ -2211,7 +2278,10 @@
     no: () => (flipped ? answers(false) : wave()),
     listen: readAloud,
     undoLast: undoAnswer,
-    finish: () => show(round.correct + round.wrong ? { name: "end" } : { name: "start" }),
+    finish() {
+      leaveCard();
+      show(round.correct + round.wrong ? { name: "end" } : { name: "start" });
+    },
     next: () => {
       flipped = false;
       round.free = true;
@@ -2288,6 +2358,7 @@
     store("levels", { ...S.docs.levels, start: { ...S.docs.levels?.start, [pair()]: n } });
     const both = [directionId(), reversed(directionId())];
     const p = [START_POSITION[n - 1], ALL_WORDS.length];
+    forgetMet();
     savePosition(p[0], Object.fromEntries(both.filter(r => progressFor(r).byKey.size || S.docs.position?.directions?.[r]).map(r => [r, p])));
     round = null;
   }

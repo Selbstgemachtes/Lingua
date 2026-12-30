@@ -35,7 +35,7 @@ window.TEXTS = {
     swipeNotCounted: "Wischen blättert nur. Ob du es wusstest, zählen die Knöpfe unten.", showMore: "Mehr zeigen", also: "auch:", levelMoves: "Das ist nur der Anfang. Danach wandert die Stufe von selbst mit.",
     asked: z => `${z} ${de(z, "Wort", "Wörter")} heute dran`, perDirection: "Jede Richtung zählt für sich.", finished: "Für heute geschafft",
     youUnderstand: "Du verstehst", youSay: "Du kannst sagen", in7: z => `${z} in 7 Tagen`, familiar: "kennst du wohl schon", noVoice: l => `Auf diesem Gerät fehlt eine Stimme für ${l}. Du kannst sie in den Einstellungen des Geräts bei der Sprachausgabe laden.`, curve: "Gelernte Wörter", wordsLearned: z => de(z, "Wort gelernt", "Wörter gelernt"), estimated: z => `insgesamt wohl ~${z} Wörter`, info: "Wie wird das geschätzt?",
-    infoText: "Das ist eine Schätzung aus deinen Antworten, mit Wörtern, die hier noch nie dran waren. A1 bis C2 richtet sich nur nach dieser Zahl.", reviewed: "Für heute ist alles wiederholt. Jetzt kommen neue Wörter.",
+    infoText: "Das ist eine Schätzung aus deinen Antworten, mit Wörtern, die hier noch nie dran waren. A1 bis C2 richtet sich nur nach dieser Zahl.", reviewed: "Für heute ist alles wiederholt. Weiter mit deinen neuen Wörtern.", setSize: "Wörter auf einmal",
   },
   en: {
     areas: { words: "Words", grammar: "Grammar" }, explainedIn: "", grammarMissing: "The grammar can’t be loaded right now. Try again when you’re online.",
@@ -68,7 +68,7 @@ window.TEXTS = {
     swipeNotCounted: "Swiping only turns the page. The buttons below count your answer.", showMore: "Show more", also: "also:", levelMoves: "This is only the starting point. After that, the level moves by itself.",
     asked: z => `${z} ${en(z, "word", "words")} due today`, perDirection: "Each direction counts separately.", finished: "Done for today",
     youUnderstand: "You understand", youSay: "You can say", in7: z => `${z} in 7 days`, familiar: "you probably know this", noVoice: l => `This device has no ${l} voice. You can download one in the device settings, under text-to-speech.`, curve: "Words learned", wordsLearned: z => en(z, "word learned", "words learned"), estimated: z => `probably ~${z} words in all`, info: "How is this estimated?",
-    infoText: "This is an estimate from your answers and includes words that never came up here. A1 to C2 depends on this number only.", reviewed: "Everything due today is done. Now it's new words.",
+    infoText: "This is an estimate from your answers and includes words that never came up here. A1 to C2 depends on this number only.", reviewed: "Everything due today is done. Now on with your new words.", setSize: "Words at a time",
   },
   es: {
     areas: { words: "Palabras", grammar: "Gramática" }, explainedIn: "Las explicaciones están en inglés.", grammarMissing: "Ahora no se puede cargar la gramática. Inténtalo de nuevo con conexión.",
@@ -102,7 +102,7 @@ window.TEXTS = {
     swipeNotCounted: "Deslizar solo pasa la tarjeta. Tu respuesta cuenta con los botones de abajo.", showMore: "Mostrar más", also: "también:", levelMoves: "Es solo el punto de partida. Después, el nivel cambia por sí solo.",
     asked: z => `${z} ${es(z, "palabra", "palabras")} para hoy`, perDirection: "Cada dirección cuenta por separado.", finished: "Hecho por hoy",
     youUnderstand: "Entiendes", youSay: "Sabes decir", in7: z => `${z} en 7 días`, familiar: "seguramente ya la sabes", noVoice: l => `Este dispositivo no tiene voz para el idioma: ${l.toLowerCase()}. Puedes descargarla en los ajustes del dispositivo, en la síntesis de voz.`, curve: "Palabras aprendidas", wordsLearned: z => es(z, "palabra aprendida", "palabras aprendidas"), estimated: z => `en total, unas ${z} palabras`, info: "¿Cómo se calcula?",
-    infoText: "Es una estimación a partir de tus respuestas e incluye palabras que aquí aún no han salido. De A1 a C2 depende solo de este número.", reviewed: "Ya has repasado todo lo de hoy. Ahora vienen palabras nuevas.",
+    infoText: "Es una estimación a partir de tus respuestas e incluye palabras que aquí aún no han salido. De A1 a C2 depende solo de este número.", reviewed: "Ya has repasado todo lo de hoy. Seguimos con tus palabras nuevas.", setSize: "Palabras a la vez",
   },
   ru: {
     areas: { words: "Слова", grammar: "Грамматика" }, explainedIn: "Объяснения на английском.", grammarMissing: "Грамматика сейчас не загружается. Попробуй ещё раз с интернетом.",
@@ -136,7 +136,7 @@ window.TEXTS = {
     swipeNotCounted: "Свайп только листает. Ответ засчитывают кнопки внизу.", showMore: "Показать ещё", also: "также:", levelMoves: "Это только начало. Потом уровень меняется сам.",
     asked: z => `${z} ${ru(z, "слово", "слова", "слов")} на сегодня`, perDirection: "Каждое направление считается отдельно.", finished: "На сегодня всё",
     youUnderstand: "Понимаешь", youSay: "Можешь сказать", in7: z => `${z} за 7 дней`, familiar: "наверное, уже знаешь", noVoice: l => `На этом устройстве нет голоса для языка: ${l.toLowerCase()}. Его можно скачать в настройках устройства, в разделе синтеза речи.`, curve: "Выученные слова", wordsLearned: z => ru(z, "слово выучено", "слова выучено", "слов выучено"), estimated: z => `всего примерно ${z} слов`, info: "Как это считается?",
-    infoText: "Это оценка по твоим ответам. В неё входят и слова, которые здесь ещё не встречались. Уровень от A1 до C2 зависит только от этого числа.", reviewed: "На сегодня всё повторено. Теперь новые слова.",
+    infoText: "Это оценка по твоим ответам. В неё входят и слова, которые здесь ещё не встречались. Уровень от A1 до C2 зависит только от этого числа.", reviewed: "На сегодня всё повторено. Дальше твои новые слова.", setSize: "Слов за один раз",
   },
   fr: {
     areas: { words: "Mots", grammar: "Grammaire" }, explainedIn: "Les explications sont en anglais.", grammarMissing: "Impossible de charger la grammaire. Réessaie avec une connexion.",
@@ -170,7 +170,7 @@ window.TEXTS = {
     swipeNotCounted: "Glisser fait seulement défiler. Ce sont les boutons du bas qui comptent ta réponse.", showMore: "Afficher plus", also: "aussi :", levelMoves: "Ce n'est que le point de départ. Ensuite, le niveau évolue tout seul.",
     asked: z => `${z} ${fr(z, "mot", "mots")} à revoir aujourd'hui`, perDirection: "Chaque sens compte séparément.", finished: "C'est tout pour aujourd'hui",
     youUnderstand: "Tu comprends", youSay: "Tu sais dire", in7: z => `${z} en 7 jours`, familiar: "tu le connais sans doute", noVoice: l => `Cet appareil n'a pas de voix pour la langue : ${l.toLowerCase()}. Tu peux la télécharger dans les réglages de l'appareil, à la synthèse vocale.`, curve: "Mots appris", wordsLearned: z => fr(z, "mot appris", "mots appris"), estimated: z => `sans doute ~${z} mots en tout`, info: "Comment est-ce estimé ?",
-    infoText: "C'est une estimation d'après tes réponses, avec des mots qui ne sont encore jamais apparus ici. Le niveau de A1 à C2 ne dépend que de ce nombre.", reviewed: "Tout est révisé pour aujourd'hui. Voici de nouveaux mots.",
+    infoText: "C'est une estimation d'après tes réponses, avec des mots qui ne sont encore jamais apparus ici. Le niveau de A1 à C2 ne dépend que de ce nombre.", reviewed: "Tout est révisé pour aujourd'hui. On continue avec tes nouveaux mots.", setSize: "Mots à la fois",
   },
   it: {
     areas: { words: "Parole", grammar: "Grammatica" }, explainedIn: "Le spiegazioni sono in inglese.", grammarMissing: "Ora non si può caricare la grammatica. Riprova con la connessione.",
@@ -205,7 +205,7 @@ window.TEXTS = {
     
     asked: z => `${z} ${it(z, "parola", "parole")} da ripassare oggi`, perDirection: "Ogni direzione conta separatamente.", finished: "Per oggi hai finito",
     youUnderstand: "Capisci", youSay: "Sai dire", in7: z => `${z} in 7 giorni`, familiar: "probabilmente la sai già", noVoice: l => `Su questo dispositivo manca una voce per la lingua: ${l.toLowerCase()}. Puoi scaricarla nelle impostazioni del dispositivo, alla voce sintesi vocale.`, curve: "Parole imparate", wordsLearned: z => it(z, "parola imparata", "parole imparate"), estimated: z => `in tutto circa ${z} parole`, info: "Come viene stimato?",
-    infoText: "È una stima basata sulle tue risposte e comprende parole che qui non sono ancora uscite. Il livello da A1 a C2 dipende solo da questo numero.", reviewed: "Per oggi hai ripassato tutto. Ora arrivano parole nuove.",
+    infoText: "È una stima basata sulle tue risposte e comprende parole che qui non sono ancora uscite. Il livello da A1 a C2 dipende solo da questo numero.", reviewed: "Per oggi hai ripassato tutto. Avanti con le tue parole nuove.", setSize: "Parole alla volta",
   },
 };
 }

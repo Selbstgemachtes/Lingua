@@ -1,7 +1,7 @@
 /* The storage format of the learning progress. Everything that is kept is described here.
 
    Documents (the same in the account, on the device and in a backup file):
-   words-<from>-<to>-<n>   Progress per word and direction: { words: { "<word number>": [level 0 to 8, due on day, times known, times missed, tries until known for the first time, first on day, last on day] } }
+   words-<from>-<to>-<n>   Progress per word and direction: { words: { "<word number>": [level 0 to 8, due on day, times known, times missed, tries until known for the first time (looking at the answer and swiping on counts as one), first on day, last on day] } }
                            n = word number / 1000, rounded down
    days-<year>-<month>     Daily counts: { days: { "<day>": { "<device>": { "<from>-<to>": [known, missed, seconds] } } } }. Each device counts for itself, so nothing is lost when merging.
    history-<from>-<to>     For the curve: { days: { "<day>": [words learned after the last answer of the day, before the first one, estimated vocabulary] } }
@@ -15,10 +15,12 @@
    scope                   { mine: 1 = the first card means "my topics" (also without this document), 0 = all words }
    topic                   { id: the topic chosen last }
    priority                { topic }, whose new words come first everywhere
+   setSize                 { size: 5, 10 or 20 }, how many words are learned at a time (without this document 10)
    challenge               { best: { "<from>-<to>-<seconds>": best score } }
    reset                   { at: { "<pair>", "grammar-<language>" or "all": ms } }, when progress was reset. Other devices drop what is older, except what was learned on a later day than the reset
    requests                { list: { "<random code>": { sent: ms, topics: "<topics>" once fulfilled, opened: 1 = form opened, not known to be sent } } }, see topics.js
    format                  { version }
+   Level 1 and "due on" not later than "last on": known once since the last miss, the second time in a row is still missing.
    Days are counted since 1970. Settings also carry "changed" (ms), the newer one wins.
 
    Rules, so that nobody ever loses progress:
@@ -165,7 +167,7 @@ window.STORAGE = (() => {
       };
       return { ...local, ...remote, pairs: higher("pairs"), directions: higher("directions") };
     }
-    if (["direction", "siteLanguage", "themeMode", "scope", "topic", "priority"].includes(id)) return remote;
+    if (["direction", "siteLanguage", "themeMode", "scope", "topic", "priority", "setSize"].includes(id)) return remote;
     return combine(id, local, remote, false, device);
   }
 
@@ -217,10 +219,11 @@ window.STORAGE = (() => {
       [/^scope$/, doc => ({ mine: doc.mine ? 1 : 0 })],
       [/^topic$/, doc => isTopic(doc.id) && { id: doc.id }],
       [/^priority$/, doc => isTopic(doc.topic) && { topic: doc.topic }],
+      [/^setSize$/, doc => [5, 10, 20].includes(doc.size) && { size: doc.size }],
       [/^(format|reset)$/, () => null], // only valid where they were made
       [/^(words|days|history|grammar)-/, () => null], // wrong shape
     ];
-    const KNOWN = new Set(["words", "days", "done", "best", "start", "latin", "pairs", "directions", "topics", "from", "to", "code", "mode", "mine", "id", "topic", "changed"]);
+    const KNOWN = new Set(["words", "days", "done", "best", "start", "latin", "pairs", "directions", "topics", "from", "to", "code", "mode", "mine", "id", "topic", "size", "changed"]);
     const result = {};
     for (const [id, doc] of Object.entries(docs || {})) {
       if (!isObject(doc) || !/^[\w-]{1,79}$/.test(id) || /^__/.test(id)) continue;
