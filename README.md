@@ -9,7 +9,7 @@ Plain HTML, CSS and JavaScript without a build step. GitHub Actions checks every
 | `words.js` | about 19,000 words, the most useful first, each with a permanent number and its topics |
 | `topics.js` | topics with their own order, most urgent words first, and which request led to which topics |
 | `storage.js` | the format of the saved progress and its rules, read it before changing anything there |
-| `legal.js`, `licenses.txt` | legal and privacy page in six languages, licences of what the site uses |
+| `legal.js`, `licenses.txt` | privacy and sources page in six languages, licences of what the site uses |
 | `legacy.js` | translates backup files of the trial version, loaded only when someone opens one |
 | `texts.js`, `account.js` | the texts of the site in six languages |
 | `pictures.js` | the drawings of the topics |

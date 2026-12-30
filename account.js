@@ -52,8 +52,7 @@
       wrongFile: "Diese Datei ist keine Sicherung von Lingua.",
       app: "Als App auf den Startbildschirm",
       appIos: "Als App: unten auf Teilen tippen, dann auf „Zum Home-Bildschirm“.",
-      legal: "Impressum und Datenschutz",
-      contactMissing: "Angaben konnten nicht geladen werden.",
+      legal: "Datenschutz und Quellen",
       requestNeedsAccount: "Themen wünschen geht mit einem Konto. Neue Wörter kommen auch ohne Konto regelmäßig dazu.",
       requestText:
         "Schreib in ein paar Sätzen, in welcher Lage du die Sprache brauchst. Claude macht daraus Themen für alle, die hier lernen, mit den dringendsten Wörtern zuerst. Bitte keine Namen und nichts Persönliches.",
@@ -120,8 +119,7 @@
       wrongFile: "This file is not a Lingua backup.",
       app: "Add to home screen as an app",
       appIos: "As an app: tap Share at the bottom, then “Add to Home Screen”.",
-      legal: "Legal and privacy",
-      contactMissing: "The details could not be loaded.",
+      legal: "Privacy and sources",
       requestNeedsAccount: "You can request topics with an account. New words are added regularly even without one.",
       requestText:
         "Describe in a few sentences the situation you need the language for. Claude turns it into topics for everyone who learns here, with the most urgent words first. Please no names and nothing personal.",
@@ -189,8 +187,7 @@
       wrongFile: "Este archivo no es una copia de seguridad de esta página.",
       app: "Añadir a la pantalla de inicio como app",
       appIos: "Como app: toca Compartir abajo y luego «Añadir a pantalla de inicio».",
-      legal: "Aviso legal y privacidad",
-      contactMissing: "No se han podido cargar los datos.",
+      legal: "Privacidad y fuentes",
       requestNeedsAccount: "Con una cuenta puedes pedir temas. También sin cuenta se añaden palabras nuevas con regularidad.",
       requestText:
         "Describe en unas frases en qué situación necesitas el idioma. Claude lo convierte en temas para todos los que aprenden aquí, con las palabras más urgentes primero. Por favor, sin nombres ni datos personales.",
@@ -256,8 +253,7 @@
       wrongFile: "Этот файл не является резервной копией этого сайта.",
       app: "Добавить на главный экран как приложение",
       appIos: "Как приложение: нажми внизу «Поделиться», затем «На экран „Домой“».",
-      legal: "О сайте и данных",
-      contactMissing: "Не удалось загрузить данные.",
+      legal: "Данные и источники",
       requestNeedsAccount: "Запрашивать темы можно с аккаунтом. Новые слова регулярно появляются и без него.",
       requestText:
         "Опиши в нескольких предложениях, в какой ситуации тебе нужен язык. Claude сделает из этого темы для всех, кто здесь учится, и поставит самые нужные слова первыми. Пожалуйста, без имён и личных данных.",
@@ -325,8 +321,7 @@
       wrongFile: "Ce fichier n'est pas une sauvegarde de ce site.",
       app: "Ajouter à l'écran d'accueil comme application",
       appIos: "Comme application : touche Partager en bas, puis « Sur l'écran d'accueil ».",
-      legal: "Mentions légales",
-      contactMissing: "Impossible de charger les informations.",
+      legal: "Confidentialité et sources",
       requestNeedsAccount: "Avec un compte, tu peux demander des thèmes. De nouveaux mots arrivent aussi régulièrement sans compte.",
       requestText:
         "Décris en quelques phrases dans quelle situation tu as besoin de la langue. Claude en fait des thèmes pour tous ceux qui apprennent ici, avec les mots les plus urgents d'abord. Pas de noms ni d'informations personnelles, s'il te plaît.",
@@ -394,8 +389,7 @@
       wrongFile: "Questo file non è una copia di sicurezza di questo sito.",
       app: "Aggiungi alla schermata Home come app",
       appIos: "Come app: tocca Condividi in basso, poi «Aggiungi alla schermata Home».",
-      legal: "Note legali e privacy",
-      contactMissing: "Impossibile caricare i dati.",
+      legal: "Privacy e fonti",
       requestNeedsAccount: "Con un account puoi chiedere argomenti. Nuove parole arrivano regolarmente anche senza account.",
       requestText:
         "Descrivi in poche frasi in quale situazione ti serve la lingua. Claude ne ricava argomenti per tutti quelli che imparano qui, con le parole più urgenti per prime. Per favore, niente nomi né dati personali.",
@@ -883,26 +877,21 @@
       return window.LEGACY(docs, A.wordNumber, A.listLength);
     }
 
-    /* ---------- Legal and privacy: texts in legal.js, who runs the site in config/contact of the database ---------- */
-    let contact = null; // null: not loaded yet, "": failed
+    /* ---------- Privacy and sources: texts in legal.js ---------- */
+    let legalMissing = false;
     async function loadLegal() {
+      legalMissing = false;
       try {
         if (!window.LEGAL) await loadScript("legal.js");
-        if (!contact) {
-          const host = CONFIG.emulator ? "http://127.0.0.1:8085" : "https://firestore.googleapis.com";
-          const answer = await fetch(`${host}/v1/projects/${CONFIG.firebase.projectId}/databases/(default)/documents/config/contact`);
-          contact = (await answer.json()).fields?.text?.stringValue || "";
-        }
       } catch {
-        contact ||= "";
+        legalMissing = true;
       }
       if (A.view() === "legal") A.show();
     }
     A.VIEWS.legal = () => {
       const x = X(),
         texts = window.LEGAL?.[A.siteLanguage()];
-      const lines = contact === null ? x.moment : contact ? esc(contact).replace(/\\n|\n/g, "<br>") : x.contactMissing;
-      return `${header(x.legal, A.hasDirection() && A.level() ? "settings" : "start")}<section class="sheet legal">${texts ? texts.map(([title, text]) => `<h2>${title}</h2><p>${text === "CONTACT" ? lines : text}</p>`).join("") : `<p role="status">${contact === null ? x.moment : x.error.network}</p>`}</section>`;
+      return `${header(x.legal, A.hasDirection() && A.level() ? "settings" : "start")}<section class="sheet legal">${texts ? texts.map(([title, text]) => `<h2>${title}</h2><p>${text}</p>`).join("") : `<p role="status">${legalMissing ? x.error.network : x.moment}</p>`}</section>`;
     };
 
     document.addEventListener("change", async e => {

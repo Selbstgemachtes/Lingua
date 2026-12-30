@@ -240,7 +240,7 @@ summary { padding: 1rem 0; border-top: 1px solid var(--rule); font-size: 1.1rem;
 .areaTabs [aria-current] { opacity: 1; font-weight: 800; text-decoration: underline; text-decoration-thickness: .2rem; text-underline-offset: .45rem; text-decoration-color: var(--play); }
 #app.grammar { max-width: none; padding: 0; } #app.grammar > .areaTabs { padding-top: calc(.5rem + env(safe-area-inset-top)); } #app.grammar > .middle { margin: 0; } #app.grammar .error { max-width: 30rem; margin: 2rem auto; }
 
-/* Legal and privacy */
+/* Privacy and sources */
 .legal h2 { margin: 1.4rem 0 .3rem; } .legal h2:first-child { margin-top: 0; } .legal p { margin: 0; line-height: 1.5; overflow-wrap: anywhere; } .legal a { color: inherit; }
 .links { display: flex; flex-wrap: wrap; justify-content: center; } @media (max-height: 640px) { .welcome { gap: .5rem; } .links button { min-height: 2.75rem; padding: .3rem .5rem; font-size: .95rem; } }
 @media (max-height: 600px) { .welcome > .picture { display: none; } }

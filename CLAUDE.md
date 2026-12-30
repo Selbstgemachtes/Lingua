@@ -53,5 +53,4 @@ If `firestore.rules` changes, the owner has to paste it into the Firebase consol
 - Every text exists in all six languages. German says "du", Spanish "tú", Russian "ты", French and Italian "tu".
 - The repository is public: no invitation code, no address of the request form, no names, no email addresses.
 - `legal.js` says what is stored, where and how long. Whoever changes any of that changes it there too, in all six languages.
-- Who runs the site stands only in the database (`config/contact`, field `text`), never in the repository.
 - If a file is added that the page needs offline, add it to the list in `sw.js`.
