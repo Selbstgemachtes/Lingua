@@ -5,6 +5,10 @@ idb (part of firebase.js), Copyright (c) 2016 Jake Archibald, ISC License, text 
 tslib (part of firebase.js), Copyright (c) Microsoft Corporation, 0BSD
 Onest font, Copyright 2021 The Onest Project Authors, SIL Open Font License 1.1, see fonts/LICENSE
 Word frequencies, used to compare which words are common: FrequencyWords by Hermit Dave, https://github.com/hermitdave/FrequencyWords, CC BY-SA 4.0
+Inflected forms for the search (forms/*.js), selected, edited and extended for this site, available under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/, made from:
+  OpenCorpora, https://opencorpora.org, CC BY-SA 3.0, through pymorphy3 (MIT License)
+  UniMorph (German, English, Spanish, French, Italian), https://unimorph.github.io, from Wiktionary, CC BY-SA 3.0
+  german-nouns by Gregor Weichbrodt, https://github.com/gambolputty/german-nouns, from Wiktionary, CC BY-SA 4.0
 
 ----------------------------------------------------------------------
 

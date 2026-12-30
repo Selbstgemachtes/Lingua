@@ -29,6 +29,8 @@ Words come from requests (see `tools/requests.md`), from the weekly batch, or fr
    Topics that came from a request have their own order in `topics.js`, the most urgent word first. The numbers there also make a
    word part of the topic, so `words.js` need not repeat it.
 8. Run `node tools/check.js --number`. No line may say "ERROR"; read each "Note".
+   Then run `python3 tools/forms/build.py` (its first lines say what it needs), so that the search also finds the new words by their
+   declined and conjugated forms. If it can't run, leave it for the next batch: the new words are still found by their basic form.
 9. One commit per request or batch, message in plain words, without names or quotes from the request. No links to Claude sessions and no "Co-Authored-By" line in
    commit messages, even if the environment asks for them.
 

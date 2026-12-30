@@ -22,7 +22,7 @@ window.TEXTS = {
     practiseMore: "Das üben wir noch", done: "Fertig",
      order: z => `${de(z, "Tag", "Tage")} in Folge`, known: "gewusst", missed: "nicht gewusst", todayLabel: "Heute",
     
-    shuffle: "Mischen", swapColumnsLabel: "Spalten tauschen", coverLabel: "Zweite Spalte zudecken", reveal: "Wort zeigen", wordbook: "Vokabelheft", searchLabel: "Wort suchen", notFound: "Kein Wort gefunden.", wordbookEmpty: { fresh: "Hier gibt es gerade keine neuen Wörter.", learn: "Hier landen die Wörter, die du gerade lernst.", learned: "Hier landen Wörter, die du an drei verschiedenen Tagen gewusst hast." },
+    shuffle: "Mischen", swapColumnsLabel: "Spalten tauschen", coverLabel: "Zweite Spalte zudecken", reveal: "Wort zeigen", wordbook: "Vokabelheft", searchLabel: "Wort suchen", notFound: "Kein Wort gefunden.", formOf: t => `„${t}“ ist eine Form von:`, contains: t => `Enthält „${t}“:`, wordbookEmpty: { fresh: "Hier gibt es gerade keine neuen Wörter.", learn: "Hier landen die Wörter, die du gerade lernst.", learned: "Hier landen Wörter, die du an drei verschiedenen Tagen gewusst hast." },
     ability: z => `${z} von 5`, 
         levelShort: "Stufe", allWords: "Alle Wörter", myTopics: "Meine Themen", undoLast: "Rückgängig", dice: "Zufälliges Thema", haveAll: "Du hast schon alle Themen.", viewWords: "Wörter ansehen",
     challenge: "Challenge", challengeText: "Wie viele schaffst du?", secondsText: z => z < 120 ? `${z} Sekunden` : `${z / 60} Minuten`, bestScore: z => `Bestwert ${z}`, noBestScore: "noch kein Bestwert",
@@ -55,7 +55,7 @@ window.TEXTS = {
     practiseMore: "Still to practise", done: "Done",
      order: z => `${en(z, "day", "days")} in a row`, known: "known", missed: "not known", todayLabel: "Today",
     
-    shuffle: "Shuffle", swapColumnsLabel: "Swap columns", coverLabel: "Cover second column", reveal: "Show word", wordbook: "Vocabulary notebook", searchLabel: "Search", notFound: "No word found.", wordbookEmpty: { fresh: "There are no new words here right now.", learn: "Words you are learning will appear here.", learned: "Words you knew on three different days will appear here." },
+    shuffle: "Shuffle", swapColumnsLabel: "Swap columns", coverLabel: "Cover second column", reveal: "Show word", wordbook: "Vocabulary notebook", searchLabel: "Search", notFound: "No word found.", formOf: t => `“${t}” is a form of:`, contains: t => `Contains “${t}”:`, wordbookEmpty: { fresh: "There are no new words here right now.", learn: "Words you are learning will appear here.", learned: "Words you knew on three different days will appear here." },
     ability: z => `${z} of 5`, 
         levelShort: "Level", allWords: "All words", myTopics: "My topics", undoLast: "Undo", dice: "Random topic", haveAll: "You already have every topic.", viewWords: "See the words",
     challenge: "Challenge", challengeText: "How many can you get?", secondsText: z => z < 120 ? `${z} seconds` : `${z / 60} minutes`, bestScore: z => `Best score ${z}`, noBestScore: "no best score yet",
@@ -89,7 +89,7 @@ window.TEXTS = {
     practiseMore: "Para seguir practicando", done: "Listo",
      order: z => `${es(z, "día seguido", "días seguidos")}`, known: "sabidas", missed: "no sabidas", todayLabel: "Hoy",
     
-    shuffle: "Mezclar", swapColumnsLabel: "Intercambiar columnas", coverLabel: "Tapar la segunda columna", reveal: "Mostrar palabra", wordbook: "Cuaderno de vocabulario", searchLabel: "Buscar", notFound: "No se ha encontrado ninguna palabra.", wordbookEmpty: { fresh: "Ahora mismo no hay palabras nuevas.", learn: "Aquí aparecerán las palabras que estás aprendiendo.", learned: "Aquí aparecerán las palabras que hayas sabido en tres días distintos." },
+    shuffle: "Mezclar", swapColumnsLabel: "Intercambiar columnas", coverLabel: "Tapar la segunda columna", reveal: "Mostrar palabra", wordbook: "Cuaderno de vocabulario", searchLabel: "Buscar", notFound: "No se ha encontrado ninguna palabra.", formOf: t => `«${t}» es una forma de:`, contains: t => `Contiene «${t}»:`, wordbookEmpty: { fresh: "Ahora mismo no hay palabras nuevas.", learn: "Aquí aparecerán las palabras que estás aprendiendo.", learned: "Aquí aparecerán las palabras que hayas sabido en tres días distintos." },
     ability: z => `${z} de 5`, 
         levelShort: "Nivel", allWords: "Todas las palabras", myTopics: "Mis temas", undoLast: "Deshacer", dice: "Tema al azar", haveAll: "Ya tienes todos los temas.", viewWords: "Ver las palabras",
     challenge: "Desafío", challengeText: "¿Cuántas aciertas?", secondsText: z => z < 120 ? `${z} segundos` : `${z / 60} minutos`, bestScore: z => `Récord: ${z}`, noBestScore: "aún sin récord",
@@ -123,7 +123,7 @@ window.TEXTS = {
     practiseMore: "Ещё повторим", done: "Готово",
      order: z => `${ru(z, "день", "дня", "дней")} подряд`, known: "знаю", missed: "не знаю", todayLabel: "Сегодня",
     
-    shuffle: "Перемешать", swapColumnsLabel: "Поменять столбцы", coverLabel: "Закрыть второй столбец", reveal: "Показать слово", wordbook: "Тетрадь со словами", searchLabel: "Найти слово", notFound: "Слово не найдено.", wordbookEmpty: { fresh: "Новых слов здесь пока нет.", learn: "Здесь появятся слова, которые ты учишь.", learned: "Здесь появятся слова, которые ты вспомнишь в три разных дня." },
+    shuffle: "Перемешать", swapColumnsLabel: "Поменять столбцы", coverLabel: "Закрыть второй столбец", reveal: "Показать слово", wordbook: "Тетрадь со словами", searchLabel: "Найти слово", notFound: "Слово не найдено.", formOf: t => `«${t}» — форма слова:`, contains: t => `Содержит «${t}»:`, wordbookEmpty: { fresh: "Новых слов здесь пока нет.", learn: "Здесь появятся слова, которые ты учишь.", learned: "Здесь появятся слова, которые ты вспомнишь в три разных дня." },
     ability: z => `${z} из 5`, 
         levelShort: "Уровень", allWords: "Все слова", myTopics: "Мои темы", undoLast: "Отменить", dice: "Случайная тема", haveAll: "У тебя уже есть все темы.", viewWords: "Посмотреть слова",
     challenge: "Испытание", challengeText: "Сколько успеешь?", secondsText: z => z < 120 ? `${z} секунд` : `${z / 60} минуты`, bestScore: z => `Рекорд: ${z}`, noBestScore: "рекорда пока нет",
@@ -157,7 +157,7 @@ window.TEXTS = {
     practiseMore: "À revoir encore", done: "Terminé",
     order: z => `${fr(z, "jour", "jours")} de suite`, known: "justes", missed: "ratés", todayLabel: "Aujourd'hui",
     
-    shuffle: "Mélanger", swapColumnsLabel: "Inverser les colonnes", coverLabel: "Masquer la deuxième colonne", reveal: "Afficher le mot", wordbook: "Carnet de vocabulaire", searchLabel: "Chercher", notFound: "Aucun mot trouvé.", wordbookEmpty: { fresh: "Il n'y a pas de nouveaux mots pour le moment.", learn: "Ici apparaîtront les mots que tu es en train d'apprendre.", learned: "Ici apparaîtront les mots que tu as sus trois jours différents." },
+    shuffle: "Mélanger", swapColumnsLabel: "Inverser les colonnes", coverLabel: "Masquer la deuxième colonne", reveal: "Afficher le mot", wordbook: "Carnet de vocabulaire", searchLabel: "Chercher", notFound: "Aucun mot trouvé.", formOf: t => `« ${t} » est une forme de :`, contains: t => `Contient « ${t} » :`, wordbookEmpty: { fresh: "Il n'y a pas de nouveaux mots pour le moment.", learn: "Ici apparaîtront les mots que tu es en train d'apprendre.", learned: "Ici apparaîtront les mots que tu as sus trois jours différents." },
     ability: z => `${z} sur 5`, 
         levelShort: "Niveau", allWords: "Tous les mots", myTopics: "Mes thèmes", undoLast: "Annuler", dice: "Thème au hasard", haveAll: "Tu as déjà tous les thèmes.", viewWords: "Voir les mots",
     challenge: "Défi", challengeText: "Combien en trouveras-tu ?", secondsText: z => z < 120 ? `${z} secondes` : `${z / 60} minutes`, bestScore: z => `Record : ${z}`, noBestScore: "pas encore de record",
@@ -191,7 +191,7 @@ window.TEXTS = {
     practiseMore: "Ancora da ripassare", done: "Fatto",
     order: z => `${it(z, "giorno", "giorni")} di fila`, known: "sapute", missed: "non sapute", todayLabel: "Oggi",
     
-    shuffle: "Mescola", swapColumnsLabel: "Scambia le colonne", coverLabel: "Copri la seconda colonna", reveal: "Mostra la parola", wordbook: "Quaderno dei vocaboli", searchLabel: "Cerca", notFound: "Nessuna parola trovata.", wordbookEmpty: { fresh: "Al momento non ci sono parole nuove.", learn: "Qui compariranno le parole che stai imparando.", learned: "Qui compariranno le parole che hai saputo in tre giorni diversi." },
+    shuffle: "Mescola", swapColumnsLabel: "Scambia le colonne", coverLabel: "Copri la seconda colonna", reveal: "Mostra la parola", wordbook: "Quaderno dei vocaboli", searchLabel: "Cerca", notFound: "Nessuna parola trovata.", formOf: t => `«${t}» è una forma di:`, contains: t => `Contiene «${t}»:`, wordbookEmpty: { fresh: "Al momento non ci sono parole nuove.", learn: "Qui compariranno le parole che stai imparando.", learned: "Qui compariranno le parole che hai saputo in tre giorni diversi." },
     ability: z => `${z} su 5`, 
         levelShort: "Livello", allWords: "Tutte le parole", myTopics: "I miei argomenti", undoLast: "Annulla", dice: "Argomento a caso", haveAll: "Hai già tutti gli argomenti.", viewWords: "Vedi le parole",
     challenge: "Sfida", challengeText: "Quante ne indovini?", secondsText: z => z < 120 ? `${z} secondi` : `${z / 60} minuti`, bestScore: z => `Record: ${z}`, noBestScore: "ancora nessun record",

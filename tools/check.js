@@ -94,6 +94,21 @@ try {
   notes.push("no comparison with the last commit possible (git)");
 }
 
+// The forms for the search (forms/, built by tools/forms/build.py)
+for (const language of LANGUAGES) {
+  require(`${root}/forms/${language}.js`);
+  const { endings, words: lines } = window.FORMS[language], sets = endings.split("\n").length;
+  let newest = 0, gone = 0;
+  for (const line of lines.trim().split("\n")) {
+    const [number, ...groups] = line.split("|");
+    newest = Math.max(newest, number);
+    if (!byNumber.has(number)) gone++;
+    if (!groups.length || groups.some(group => !/^[^:=]*(:.*|=\d+)$/.test(group) || +(group.match(/=(\d+)$/)?.[1] ?? 0) >= sets)) errors.push(`forms/${language}.js: wrong line ${line}`);
+  }
+  const fresh = [...byNumber.keys()].filter(number => +number > newest + 20).length;
+  if (gone || fresh) notes.push(`forms/${language}.js is older than words.js (${fresh} new words, ${gone} gone): run tools/forms/build.py`);
+}
+
 const show = number => `${number}|${byNumber.get(number)?.join("|")}`;
 for (const topic of after("--topic")) {
   const first = (window.TOPIC_ORDER[topic] || "").split(/\s+/).filter(Boolean);

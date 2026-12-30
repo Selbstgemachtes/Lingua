@@ -7,6 +7,7 @@ Plain HTML, CSS and JavaScript without a build step. GitHub Actions checks every
 | File | What it holds |
 |---|---|
 | `words.js` | about 19,000 words, the most useful first, each with a permanent number and its topics |
+| `forms/` | declined and conjugated forms, one file per language, only for the search and loaded only then; built by `tools/forms/build.py`, do not edit by hand |
 | `topics.js` | topics with their own order, most urgent words first, and which request led to which topics |
 | `storage.js` | the format of the saved progress and its rules, read it before changing anything there |
 | `legal.js`, `licenses.txt` | privacy and sources page in six languages, licences of what the site uses |
@@ -23,5 +24,6 @@ Plain HTML, CSS and JavaScript without a build step. GitHub Actions checks every
 Look at it: `python3 -m http.server 8123`. Check it: `node tools/check.js`.
 
 The words and translations were written for this site, nothing is taken from dictionaries. Which words are common was compared with
-[FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave (lists from OpenSubtitles 2018, CC BY-SA 4.0).
+[FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave (lists from OpenSubtitles 2018, CC BY-SA 4.0). The inflected forms in `forms/` come from OpenCorpora, UniMorph and german-nouns
+and from rules written for this site, see `licenses.txt`.
 Font: Onest (SIL Open Font License).

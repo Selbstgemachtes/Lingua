@@ -1023,7 +1023,7 @@
     if (view.mix && !view.query) list = shuffledList(list);
     return `<ul class="words">${list
       .slice(0, shown)
-      .map(({ w, s }) => wordRow(w, s, swapped, covered))
+      .map(({ w, s, note }) => (note ? `<li class="note quiet">${esc(note)}</li>` : "") + wordRow(w, s, swapped, covered))
       .join("")}</ul>${list.length > shown ? `<button class="wide" data-action="showMore">${T().showMore}</button>` : ""}`;
   }
   // Shuffles what is visible, and each further piece on its own: otherwise beginners would see mostly rare words at the top
@@ -1073,15 +1073,38 @@
           }
         return n;
       };
+      const forms = [w.from, w.to].map(f => formsMatching(query, f)),
+        isLong = (k, f) => withoutHint(text(k.w, f)).split(" ").length > 2;
       const hits = l =>
         l
-          .map(k => ({ ...k, n: fits(k) }))
+          .map(k => {
+            // Its basic form first, then declined and conjugated forms, then words that only contain the text
+            const n = fits(k),
+              i = n ? [w.from, w.to].findIndex((f, i) => forms[i].has(k.w.k)) : -1;
+            return { ...k, n: i < 0 ? n : isLong(k, [w.from, w.to][i]) ? 0.6 : 0.5 };
+          })
           .filter(k => k.n < 9)
           .sort((a, b) => a.n - b.n || a.w.r - b.w.r);
       list = hits(all);
       if (!list.length && (whole || wordbookTopic())) {
         list = hits(candidates());
         elsewhere = list.length > 0;
+      }
+      // The word itself is shown even if it belongs to another topic, and before sentences in which the form occurs
+      const there = new Set(list.map(k => k.w.k)),
+        single = forms.some(z => z.size) ? hits(candidates()).filter(k => k.n === 0.5) : [];
+      if (single.length) {
+        elsewhere = false;
+        list = [...list, ...single.filter(k => !there.has(k.w.k))]
+          .map(k => (k.n === 0 && (isLong(k, w.from) || isLong(k, w.to) || /[.!?]/.test(text(k.w, w.from))) ? { ...k, n: 0.8 } : k))
+          .sort((a, b) => a.n - b.n || a.w.r - b.w.r);
+      }
+      const first = list.findIndex(k => k.n === 0.5 || k.n === 0.6),
+        rest = list.findIndex(k => k.n >= 0.8),
+        typed = view.query.trim();
+      if (first >= 0) {
+        list[first].note = y.formOf(typed);
+        if (rest >= 0) list[rest].note = y.contains(typed);
       }
     } else if (whole) list = all.sort((a, b) => !!b.s - !!a.s || (a.s ? barsOf(a.s) - barsOf(b.s) : b.g - a.g));
     else if (view.id === "fresh") list = newOnes(all);
@@ -1109,6 +1132,68 @@
   };
   const searchForms = (w, f) =>
     ((w.s ??= {})[f] ??= [simplify(text(w, f)), ...(/[äöü]/i.test(text(w, f)) && f === "de" ? [simplify(text(w, f).replace(/[äöü]/gi, "$&e"))] : [])]);
+  // Declined and conjugated forms: the files in forms/ are loaded when someone starts to search. {language: Map(beginning: [number, endings, ...])}
+  const formIndex = {};
+  const loadForms = f =>
+    loadScript(`forms/${f}`).then(() => {
+      if (formIndex[f]) return;
+      const { endings, words } = window.FORMS[f],
+        shared = endings.split("\n").map(e => `,${e},`),
+        index = new Map();
+      for (const line of words.trim().split("\n")) {
+        const [number, ...groups] = line.split("|");
+        for (const group of groups) {
+          const [, start, sign, rest] = group.match(/^([^:=]*)([:=])(.*)$/);
+          if (!index.has(start)) index.set(start, []);
+          index.get(start).push(number, sign === "=" ? shared[rest] : `,${rest},`);
+        }
+      }
+      formIndex[f] = index;
+      delete window.FORMS[f];
+    });
+  // Small words that people type along: "die Häuser", "ich ging", "he went"
+  const SMALL_WORDS = {
+    de: "der die das den dem des ein eine einen einem einer eines ich du er sie es wir ihr zu",
+    en: "the a an to i you he she it we they",
+    es: "el la los las un una unos unas yo tu ella nosotros vosotros ellos ellas usted ustedes me te se nos os",
+    ru: "я ты он она оно мы вы они",
+    fr: "le la les un une des je tu il elle on nous vous ils elles me te se l d j m t s n",
+    it: "il lo la i gli le un uno una io tu lui lei noi voi loro mi ti si ci vi l",
+  };
+  // Numbers of the words that have the typed text as one of their forms
+  function formsMatching(query, f) {
+    const index = formIndex[f];
+    if (!index || query.length < 2) return new Set();
+    const lookUp = t => {
+      const found = new Set();
+      for (let i = 0; i <= t.length; i++) {
+        const list = index.get(t.slice(0, i)) || [];
+        for (let j = 0; j < list.length; j += 2) if (list[j + 1].includes(`,${t.slice(i)},`)) found.add(list[j]);
+      }
+      return found;
+    };
+    const small = SMALL_WORDS[f].split(" "),
+      search = q => {
+        q = q.replace(/’/g, "'").replace(/\s+/g, " ");
+        const words = q.split(f === "fr" || f === "it" ? /[ ']/ : " ");
+        let found = lookUp(q);
+        while (!found.size && words.length > 1 && small.includes(words[0])) {
+          words.shift();
+          found = lookUp(words.join(" "));
+        }
+        if (found.size || words.length < 2) return found;
+        // Several words, "красную книгу": each one is a form or stands there itself
+        const each = words.map(lookUp);
+        for (const number of new Set(each.flatMap(z => [...z]))) {
+          const w = collection().byKey.get(number),
+            own = w ? simplify(text(w, f)).split(/[^\p{L}]+/u) : [];
+          if (words.every((t, i) => each[i].has(number) || own.includes(t))) found.add(number);
+        }
+        return found;
+      };
+    const found = search(query);
+    return found.size || f !== "de" || !/[aou]e/.test(query) ? found : search(query.replace(/([aou])e/g, "$1")); // "Haeuser"
+  }
   const SYNONYMS = {
     shopping: "shopping laden kaufen shop store achats magasin compras tienda acquisti negozio покупки магазин",
     travel: "reise urlaub ferien verkehr travel trip holiday vacation voyage vacances viaje vacaciones viaggio vacanze путешествие отпуск",
@@ -1311,10 +1396,11 @@
     return `<nav class="areaTabs">${tabs.join("")}</nav>${note}`;
   }
   const scripts = {};
-  const loadGrammar = file =>
+  const loadGrammar = file => loadScript(`grammar/${file}`);
+  const loadScript = file =>
     (scripts[file] ??= new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = `grammar/${file}.js`;
+      script.src = `${file}.js`;
       script.onload = resolve;
       script.onerror = () => {
         delete scripts[file];
@@ -2135,6 +2221,16 @@
       view.shown = 0;
       $("#wordbooklist").innerHTML = wordbooklist();
     }
+  });
+  app.addEventListener("focusin", e => {
+    if (e.target.id !== "wordsearch") return;
+    const w = direction();
+    for (const f of [w.from, w.to])
+      if (!formIndex[f])
+        loadForms(f).then(
+          () => view.query?.trim() && $("#wordbooklist") && ($("#wordbooklist").innerHTML = wordbooklist()),
+          () => {}, // offline: the search works as before, with the basic forms
+        );
   });
   addEventListener("keydown", e => {
     if (e.key === "Escape") return goBack();
