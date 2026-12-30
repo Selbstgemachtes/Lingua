@@ -1,30 +1,30 @@
-// Italienische Grammatik. Ausgangstexte auf Deutsch, Englisch in it-en.js. Alle Texte und Beispiele selbst geschrieben. Schreibweise und Bausteine: siehe motor.js. {m:..} {f:..} = Geschlecht. Text@kontext: gleiches deutsches Wort, andere Übersetzung
+// Italian grammar. The source texts are German, English is in it-en.js. All texts and examples are our own. Notation and building blocks: see engine.js. {m:..} {f:..} = gender. Text@context: the same German word, translated in two ways.
 {
-const { tab, tabArt, wandel, satz, strahl, station, sechs, pers: persVon } = window.GRAMMATIK_MOTOR.bau;
-const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", "wir"], ["voi", "ihr"], ["loro", "sie@viele"]], pers = persVon(PERSONEN);
-(window.GRAMMATIK ??= {}).it = {
-  id: "it", quelle: "de", titel: "Italienische Grammatik", stimme: "it", pers: PERSONEN,
-  start: { verb: 0, zeit: 0, zeitverb: 0 },
-  ueber: {
-    bau: [["Bei den Nomen gibt es", [[2, "Geschlechter"], [2, "Zahlen"], [0, "Fälle"]]], ["Bei den Verben gibt es", [[3, "Gruppen: -are, -ere, -ire"], [6, "Personen"], [2, "Hilfsverben im Perfekt"]]]],
-    gruppen: [
-      ["Rund ums Verb", [["verben", "parl{V:o}, parl{V:i}"], ["zeiten", "ho parlato"], ["alltag", "ho fame, sto bene"], ["vergangen", "mangia{V:vo}"], ["konjunktiv", "che veng{V:a}"], ["befehl", "Vieni! Guarda!"]]],
-      ["Rund ums Nomen", [["nomen", "{m:il}, {m:lo}, {f:la}"], ["adjektive", "ross{m:o}, ross{f:a}"], ["pronomen", "mi, lo, gli"], ["praep", "a, in, da"]]],
-      ["Rund um den Satz", [["fragen", "Chi? Dove?"], ["saetze", "che, cui, se"]]],
-      ["Grundlagen", [["aussprache", "ce, che, gli"], ["zahlen", "uno, due, tre"], ["fallen", "caldo, camera"]]],
+const { table, styledTable, change, sentence, timeline, station, six, persons: personsOf } = window.GRAMMAR_ENGINE.blocks;
+const PERSONS = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", "wir"], ["voi", "ihr"], ["loro", "sie@viele"]], persons = personsOf(PERSONS);
+(window.GRAMMAR ??= {}).it = {
+  id: "it", source: "de", title: "Italienische Grammatik", voice: "it", persons: PERSONS,
+  start: { verb: 0, tense: 0, tenseVerb: 0 },
+  overview: {
+    facts: [["Bei den Nomen gibt es", [[2, "Geschlechter"], [2, "Zahlen"], [0, "Fälle"]]], ["Bei den Verben gibt es", [[3, "Gruppen: -are, -ere, -ire"], [6, "Personen"], [2, "Hilfsverben im Perfekt"]]]],
+    groups: [
+      ["Rund ums Verb", [["verbs", "parl{V:o}, parl{V:i}"], ["tenses", "ho parlato"], ["everyday", "ho fame, sto bene"], ["past", "mangia{V:vo}"], ["subjunctive", "che veng{V:a}"], ["commands", "Vieni! Guarda!"]]],
+      ["Rund ums Nomen", [["nouns", "{m:il}, {m:lo}, {f:la}"], ["adjectives", "ross{m:o}, ross{f:a}"], ["pronouns", "mi, lo, gli"], ["prepositions", "a, in, da"]]],
+      ["Rund um den Satz", [["questions", "Chi? Dove?"], ["sentences", "che, cui, se"]]],
+      ["Grundlagen", [["pronunciation", "ce, che, gli"], ["numbers", "uno, due, tre"], ["traps", "caldo, camera"]]],
     ],
-    gegen: ["Anders als im Deutschen", ["Fällt weg", ["das dritte Geschlecht (das)", "alle Fälle bei Nomen", "„ich, du, er“ vor dem Verb", "Großschreibung von Nomen"]], ["Kommt dazu", ["mehrere Wörter für „der“: il, lo, l’", "Artikel vor „mein“: il mio libro", "Verschmolzenes: al, nella, dello", "Endungen bei Adjektiven auch nach „sein“"]]],
+    contrast: ["Anders als im Deutschen", ["Fällt weg", ["das dritte Geschlecht (das)", "alle Fälle bei Nomen", "„ich, du, er“ vor dem Verb", "Großschreibung von Nomen"]], ["Kommt dazu", ["mehrere Wörter für „der“: il, lo, l’", "Artikel vor „mein“: il mio libro", "Verschmolzenes: al, nella, dello", "Endungen bei Adjektiven auch nach „sein“"]]],
   },
-  teile: ["Erste Sätze", "Im Alltag", "Kleine Wörter", "Gestern", "Morgen und Wünsche"],
-  // id = feste Kennung für das Erledigte, nie ändern oder neu vergeben
-  stationen: [
-    { id: "laut", t: 0, lesen: true, name: "So klingt es", kurz: "Fast wie es dasteht", zu: "aussprache", regel: "Man spricht fast jeden Buchstaben, ähnlich wie im Deutschen. Aufpassen musst du bei c, g und sc vor e und i.",
-      tafel: tab("", "[[ce, ci]]|tsche, tschi ; [[che, chi]]|ke, ki", "[[ge, gi]]|dsche, dschi ; [[ghe, ghi]]|ge, gi", "[[sce, sci]]|sche, schi ; [[sche, schi]]|ske, ski", "[[gn]]|nj ; [[gli]]|lji", "[[v]]|w ; [[z]]|ts oder ds", "[[h]]|immer stumm ; [[qu]]|ku"),
-      bsp: `la pizza = die Pizza
+  parts: ["Erste Sätze", "Im Alltag", "Kleine Wörter", "Gestern", "Morgen und Wünsche"],
+  // id = fixed mark for what is done, never change or reuse one
+  stations: [
+    { id: "laut", t: 0, reading: true, name: "So klingt es", short: "Fast wie es dasteht", sheet: "pronunciation", rule: "Man spricht fast jeden Buchstaben, ähnlich wie im Deutschen. Aufpassen musst du bei c, g und sc vor e und i.",
+      table: table("", "[[ce, ci]]|tsche, tschi ; [[che, chi]]|ke, ki", "[[ge, gi]]|dsche, dschi ; [[ghe, ghi]]|ge, gi", "[[sce, sci]]|sche, schi ; [[sche, schi]]|ske, ski", "[[gn]]|nj ; [[gli]]|lji", "[[v]]|w ; [[z]]|ts oder ds", "[[h]]|immer stumm ; [[qu]]|ku"),
+      examples: `la pizza = die Pizza
         gli spaghetti = die Spaghetti
         ciao = hallo, tschüs`,
-      deutsch: "Steht nach ci, gi oder sci noch ein Vokal, hört man das i meist nicht: [[ciao]] klingt „tschau“. Doppelte Konsonanten hältst du länger: [[nonno]] (Opa), [[nono]] (neunter). Betont wird meist die vorletzte Silbe. Ein Strich am Ende zeigt die Ausnahme: [[città]]. Manche Wörter lernst du mit ihrer Betonung: [[tavolo]] ist vorn betont.",
-      ueben: `Kirche | chiesa | kjesa / tschjesa / schjesa | [[chi]] ist ki, das h macht das c hart.
+      note: "Steht nach ci, gi oder sci noch ein Vokal, hört man das i meist nicht: [[ciao]] klingt „tschau“. Doppelte Konsonanten hältst du länger: [[nonno]] (Opa), [[nono]] (neunter). Betont wird meist die vorletzte Silbe. Ein Strich am Ende zeigt die Ausnahme: [[città]]. Manche Wörter lernst du mit ihrer Betonung: [[tavolo]] ist vorn betont.",
+      practice: `Kirche | chiesa | kjesa / tschjesa / schjesa | [[chi]] ist ki, das h macht das c hart.
         Eis | gelato | dschelato / gelato / schelato | [[ge]] klingt wie dsche.
         Abendessen | cena | tschena / kena / zena | [[ce]] klingt wie tsche.
         Familie | famiglia | familja / famigla / famikja | [[gli]] klingt wie lj.
@@ -33,14 +33,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Guten Tag | buongiorno | buondschorno / buongjorno / buonschorno | [[gio]] klingt wie dscho.
         Zucker | zucchero | zukkero / zutschero / suschero | [[che]] ist ke, [[z]] ist hier ts.
         Schinken | prosciutto | proschutto / proskutto / prostschutto | [[sciu]] klingt wie schu.` },
-    { id: "essere", t: 0, name: "Ich bin Anna", kurz: "Das Verb [[essere]]", zu: "alltag", wozu: "Sag, wer du bist und woher du kommst.", regel: "Das „ich“ lässt du meist weg. [[sono]] heißt schon „ich bin“.",
-      tafel: pers(["{V:sono}", "{V:sei}", "{V:è}", "{V:siamo}", "{V:siete}", "{V:sono}"]),
-      bsp: `{V:Sono} Anna. = Ich bin Anna.
+    { id: "essere", t: 0, name: "Ich bin Anna", short: "Das Verb [[essere]]", sheet: "everyday", purpose: "Sag, wer du bist und woher du kommst.", rule: "Das „ich“ lässt du meist weg. [[sono]] heißt schon „ich bin“.",
+      table: persons(["{V:sono}", "{V:sei}", "{V:è}", "{V:siamo}", "{V:siete}", "{V:sono}"]),
+      examples: `{V:Sono} Anna. = Ich bin Anna.
         {V:Sei} di Roma? = Bist du aus Rom?
         {V:Siamo} amici. = Wir sind Freunde.`,
-      deutsch: "[[io, tu, lui]] sagst du nur zur Betonung: [[Io sono Anna, e tu?]] [[sono]] ist „ich bin“ und „sie sind“, der Zusammenhang hilft. Für das höfliche „Sie“ nimmst du [[Lei]] mit der Form von „sie“ (eine Frau): [[Lei è di Roma?]] Zu mehreren sagst du [[voi]].",
-      woerter: "di = aus, von; amici = Freunde; medico = Arzt, Ärztin; insegnante = Lehrer, Lehrerin; italiano = Italiener; e = und; qui = hier",
-      ueben: `Ich bin Anna. | ___ Anna. | Sono / Sei / È | [[sono]] reicht, „ich“ steckt schon drin.
+      note: "[[io, tu, lui]] sagst du nur zur Betonung: [[Io sono Anna, e tu?]] [[sono]] ist „ich bin“ und „sie sind“, der Zusammenhang hilft. Für das höfliche „Sie“ nimmst du [[Lei]] mit der Form von „sie“ (eine Frau): [[Lei è di Roma?]] Zu mehreren sagst du [[voi]].",
+      words: "di = aus, von; amici = Freunde; medico = Arzt, Ärztin; insegnante = Lehrer, Lehrerin; italiano = Italiener; e = und; qui = hier",
+      practice: `Ich bin Anna. | ___ Anna. | Sono / Sei / È | [[sono]] reicht, „ich“ steckt schon drin.
         Wir sind aus Rom. | ___ di Roma. | Siamo / Siete / Sono | „wir sind“ ist [[siamo]].
         Sie ist Ärztin. | Lei ___ medico. | è / sei / sono | Zu [[lei]] gehört [[è]].
         Bist du Lehrerin? | ___ insegnante? | Sei / È / Sono | „du bist“ ist [[sei]].
@@ -49,14 +49,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Sind Sie Arzt? (eine Person) | Lei ___ medico? | è / sei / siete | [[Lei]] steht mit der Form von „sie“ (eine Frau).
         Paolo ist hier. | Paolo ___ qui. | è / e / sei | [[è]] mit Strich ist „ist“, [[e]] ist „und“.
         Was heißt das? | Siamo qui. | Wir sind hier. / Ihr seid hier. / Sie (alle) sind hier. | [[siamo]] ist immer „wir“.` },
-    { id: "genere", t: 0, name: "Er oder sie?", kurz: "[[il]] und [[la]]", zu: "nomen", wozu: "Es gibt nur männlich und weiblich, kein „das“.", regel: "Wörter auf [[-o]] sind meist [[il]], Wörter auf [[-a]] meist [[la]]. Auf [[-e]] kann beides sein.",
-      tafel: tab("m:il, un|der, ein ; f:la, una|die, eine", "[[libr{m:o}]]|Buch ; [[cas{f:a}]]|Haus", "[[vin{m:o}]]|Wein ; [[port{f:a}]]|Tür", "[[ristorant{m:e}]]|Restaurant ; [[stazion{f:e}]]|Bahnhof"),
-      bsp: `{m:Il} libro è nuovo. = Das Buch ist neu.
+    { id: "genere", t: 0, name: "Er oder sie?", short: "[[il]] und [[la]]", sheet: "nouns", purpose: "Es gibt nur männlich und weiblich, kein „das“.", rule: "Wörter auf [[-o]] sind meist [[il]], Wörter auf [[-a]] meist [[la]]. Auf [[-e]] kann beides sein.",
+      table: table("m:il, un|der, ein ; f:la, una|die, eine", "[[libr{m:o}]]|Buch ; [[cas{f:a}]]|Haus", "[[vin{m:o}]]|Wein ; [[port{f:a}]]|Tür", "[[ristorant{m:e}]]|Restaurant ; [[stazion{f:e}]]|Bahnhof"),
+      examples: `{m:Il} libro è nuovo. = Das Buch ist neu.
         È {f:una} casa. = Es ist ein Haus.
         {f:La} stazione è qui. = Der Bahnhof ist hier.`,
-      deutsch: "Bei [[-e]] lernst du den Artikel mit. Fast alle auf [[-zione, -sione]] sind weiblich, die auf [[-ore]] meist männlich: [[il colore]] (Farbe). Merk dir die Ausnahmen: [[il problema, il cinema]] und [[la mano, la foto]].",
-      woerter: "il libro = Buch; la casa = Haus; il vino = Wein; la porta = Tür; il ristorante = Restaurant; la stazione = Bahnhof; il problema = Problem; la mano = Hand; la macchina = Auto; il pane = Brot; nuovo = neu",
-      ueben: `das Buch | ___ libro | il / la / una | Auf [[-o]], also [[il]].
+      note: "Bei [[-e]] lernst du den Artikel mit. Fast alle auf [[-zione, -sione]] sind weiblich, die auf [[-ore]] meist männlich: [[il colore]] (Farbe). Merk dir die Ausnahmen: [[il problema, il cinema]] und [[la mano, la foto]].",
+      words: "il libro = Buch; la casa = Haus; il vino = Wein; la porta = Tür; il ristorante = Restaurant; la stazione = Bahnhof; il problema = Problem; la mano = Hand; la macchina = Auto; il pane = Brot; nuovo = neu",
+      practice: `das Buch | ___ libro | il / la / una | Auf [[-o]], also [[il]].
         das Haus | ___ casa | la / il / un | Auf [[-a]], also [[la]].
         eine Tür | ___ porta | una / un / il | Auf [[-a]], also [[una]].
         ein Wein | ___ vino | un / una / la | Auf [[-o]], also [[un]].
@@ -65,14 +65,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         die Hand | ___ mano | la / il / un | Eine Ausnahme: [[la mano]].
         ein Problem | ___ problema | un / una / la | Eine Ausnahme: [[il problema]].
         ein Auto | ___ macchina | una / un / il | Auf [[-a]], also [[una]].` },
-    { id: "articolo", t: 0, name: "Drei Wörter für „der“", kurz: "[[il, lo, l’]]", zu: "nomen", wozu: "Der Anfang des nächsten Wortes entscheidet.", regel: "Vor Vokal: [[l’]], weiblich auch [[un’]]. Männlich vor [[z]] oder [[s]] mit Konsonant: [[lo, uno]]. Sonst [[il, un]] und [[la, una]].",
-      tafel: tab(" ; m:er ; f:sie", "normal ; [[il libro, un libro]] ; [[la casa, una casa]]", "vor Vokal ; [[l’amico, un amico]] ; [[l’amica, un’amica]]", "z, s mit Konsonant ; [[lo zio, uno studente]] ; [[la zia, una strada]]"),
-      bsp: `{m:Lo} studente è qui. = Der Student ist hier.
+    { id: "articolo", t: 0, name: "Drei Wörter für „der“", short: "[[il, lo, l’]]", sheet: "nouns", purpose: "Der Anfang des nächsten Wortes entscheidet.", rule: "Vor Vokal: [[l’]], weiblich auch [[un’]]. Männlich vor [[z]] oder [[s]] mit Konsonant: [[lo, uno]]. Sonst [[il, un]] und [[la, una]].",
+      table: table(" ; m:er ; f:sie", "normal ; [[il libro, un libro]] ; [[la casa, una casa]]", "vor Vokal ; [[l’amico, un amico]] ; [[l’amica, un’amica]]", "z, s mit Konsonant ; [[lo zio, uno studente]] ; [[la zia, una strada]]"),
+      examples: `{m:Lo} studente è qui. = Der Student ist hier.
         {f:L’}acqua è fredda. = Das Wasser ist kalt.
         È {f:un’}amica di Anna. = Sie ist eine Freundin von Anna.`,
-      deutsch: "Der Strich bei „ein“ steht nur vor weiblichen Wörtern: [[un’amica]], aber [[un amico]]. [[lo]] steht auch vor gn, ps und y: [[lo yogurt]]. Schiebt sich ein anderes Wort dazwischen, zählt dessen Anfang: [[lo zio, il vecchio zio]] (der alte Onkel).",
-      woerter: "l’amico = Freund; l’amica = Freundin; lo zio = Onkel; la zia = Tante; lo studente = Student; la strada = Straße; l’acqua = Wasser; l’hotel (m) = Hotel; lo zucchero = Zucker; l’isola = Insel",
-      ueben: `der Freund | ___ amico | l’ / il / lo | Vor Vokal: [[l’]].
+      note: "Der Strich bei „ein“ steht nur vor weiblichen Wörtern: [[un’amica]], aber [[un amico]]. [[lo]] steht auch vor gn, ps und y: [[lo yogurt]]. Schiebt sich ein anderes Wort dazwischen, zählt dessen Anfang: [[lo zio, il vecchio zio]] (der alte Onkel).",
+      words: "l’amico = Freund; l’amica = Freundin; lo zio = Onkel; la zia = Tante; lo studente = Student; la strada = Straße; l’acqua = Wasser; l’hotel (m) = Hotel; lo zucchero = Zucker; l’isola = Insel",
+      practice: `der Freund | ___ amico | l’ / il / lo | Vor Vokal: [[l’]].
         der Student | ___ studente | lo / il / l’ | [[s]] mit Konsonant: [[lo]].
         der Zucker | ___ zucchero | lo / il / la | Vor [[z]]: [[lo]].
         die Straße | ___ strada | la / lo / l’ | Weiblich bleibt es [[la]], auch vor [[str]].
@@ -81,14 +81,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         ein Freund | ___ amico | un / un’ / uno | Männlich vor Vokal: [[un]] ohne Strich.
         das Wasser | ___ acqua | l’ / la / lo | Vor Vokal: [[l’]].
         das Hotel | ___ hotel | l’ / il / lo | Das h ist stumm, also [[l’]].` },
-    { id: "plurale", t: 0, name: "Rote Häuser", kurz: "Mehrzahl und Adjektive", zu: "nomen", wozu: "Alles, was zusammengehört, passt sich an.", regel: "Kein -s, der letzte Vokal wechselt: [[-o]] und [[-e]] werden [[-i]], weibliches [[-a]] wird [[-e]]. Das Adjektiv macht mit.",
-      tafel: tab(" ; eins ; viele", "er ; [[il libro ross{m:o}]] ; [[{m:i} libr{m:i} ross{m:i}]]", "er ; [[lo zio, l’amico]] ; [[{m:gli} zi{m:i}, {m:gli} amic{m:i}]]", "sie ; [[la casa ross{f:a}]] ; [[{f:le} cas{f:e} ross{f:e}]]", "auf -e ; [[la chiave]] ; [[{f:le} chiav{f:i}]]"),
-      bsp: `una casa bianc{f:a} = ein weißes Haus
+    { id: "plurale", t: 0, name: "Rote Häuser", short: "Mehrzahl und Adjektive", sheet: "nouns", purpose: "Alles, was zusammengehört, passt sich an.", rule: "Kein -s, der letzte Vokal wechselt: [[-o]] und [[-e]] werden [[-i]], weibliches [[-a]] wird [[-e]]. Das Adjektiv macht mit.",
+      table: table(" ; eins ; viele", "er ; [[il libro ross{m:o}]] ; [[{m:i} libr{m:i} ross{m:i}]]", "er ; [[lo zio, l’amico]] ; [[{m:gli} zi{m:i}, {m:gli} amic{m:i}]]", "sie ; [[la casa ross{f:a}]] ; [[{f:le} cas{f:e} ross{f:e}]]", "auf -e ; [[la chiave]] ; [[{f:le} chiav{f:i}]]"),
+      examples: `una casa bianc{f:a} = ein weißes Haus
         i libri sono car{m:i} = die Bücher sind teuer
         due stazion{f:i} grand{f:i} = zwei große Bahnhöfe`,
-      deutsch: "[[il]] wird [[i]], [[lo]] und männliches [[l’]] werden [[gli]], alles Weibliche bekommt [[le]]. Männliche auf [[-a]] bekommen [[-i]]: [[i problemi]]. Adjektive stehen meist hinter dem Nomen, die auf [[-e]] haben nur zwei Formen: [[grande, grandi]]. Nie ändern sich Wörter mit Strich am Ende, Fremdwörter und Abkürzungen: [[due città, due bar, due foto]]. Damit der Klang bleibt, kommt oft ein h dazu: [[bianca, bianche]].",
-      woerter: "rosso = rot; bianco = weiß; grande = groß; piccolo = klein; caro = teuer; la chiave = Schlüssel; la città = Stadt; due = zwei; tre = drei",
-      ueben: `ein weißes Haus | una casa ___ | bianca / bianco / bianche | [[casa]] ist weiblich, Einzahl.
+      note: "[[il]] wird [[i]], [[lo]] und männliches [[l’]] werden [[gli]], alles Weibliche bekommt [[le]]. Männliche auf [[-a]] bekommen [[-i]]: [[i problemi]]. Adjektive stehen meist hinter dem Nomen, die auf [[-e]] haben nur zwei Formen: [[grande, grandi]]. Nie ändern sich Wörter mit Strich am Ende, Fremdwörter und Abkürzungen: [[due città, due bar, due foto]]. Damit der Klang bleibt, kommt oft ein h dazu: [[bianca, bianche]].",
+      words: "rosso = rot; bianco = weiß; grande = groß; piccolo = klein; caro = teuer; la chiave = Schlüssel; la città = Stadt; due = zwei; tre = drei",
+      practice: `ein weißes Haus | una casa ___ | bianca / bianco / bianche | [[casa]] ist weiblich, Einzahl.
         die roten Bücher | i libri ___ | rossi / rosso / rosse | [[i libri]]: männlich, Mehrzahl.
         die Häuser | le ___ | case / casi / casas | [[-a]] wird [[-e]].
         zwei Schlüssel | due ___ | chiavi / chiave / chiava | [[-e]] wird [[-i]].
@@ -97,14 +97,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         drei Städte | tre ___ | città / citte / cittài | Mit Strich am Ende ändert sich nichts.
         ein großes Haus | una casa ___ | grande / granda / grandi | [[grande]] hat in der Einzahl nur eine Form.
         Die Autos sind teuer. | Le macchine sono ___. | care / cari / cara | Weiblich, Mehrzahl: [[-e]].` },
-    { id: "are", t: 0, name: "Ich spreche", kurz: "Verben auf [[-are]]", zu: "verben", wozu: "Die größte Gruppe der Verben.", regel: "Nimm [[-are]] weg und häng die Endung der Person an.",
-      tafel: pers(sechs("parl", "parlo parli parla parliamo parlate parlano")),
-      bsp: `Parl{V:o} italiano. = Ich spreche Italienisch.
+    { id: "are", t: 0, name: "Ich spreche", short: "Verben auf [[-are]]", sheet: "verbs", purpose: "Die größte Gruppe der Verben.", rule: "Nimm [[-are]] weg und häng die Endung der Person an.",
+      table: persons(six("parl", "parlo parli parla parliamo parlate parlano")),
+      examples: `Parl{V:o} italiano. = Ich spreche Italienisch.
         Lavor{V:i} qui? = Arbeitest du hier?
         Anna compr{V:a} il pane. = Anna kauft das Brot.`,
-      deutsch: "Die Endung sagt, wer es tut. Ein einzelnes [[-o]] wie in [[parlo]] ist in der Gegenwart „ich“, [[-i]] immer „du“, [[-iamo]] immer „wir“. Bei „sie“ (alle) liegt die Betonung weit vorn: [[pàrlano]]. Bei [[mangiare]] (essen) gibt es nur ein i: [[tu mangi, noi mangiamo]], bei [[cercare]] (suchen) ein h: [[tu cerchi]].",
-      woerter: "parlare = sprechen; lavorare = arbeiten; comprare = kaufen; mangiare = essen; abitare = wohnen; italiano = Italienisch; molto = viel; che cosa = was; il caffè = Kaffee; a casa = zu Hause; a Roma = in Rom",
-      ueben: `Ich arbeite hier. | ___ qui. | Lavoro / Lavora / Lavori | „ich“ endet auf [[-o]].
+      note: "Die Endung sagt, wer es tut. Ein einzelnes [[-o]] wie in [[parlo]] ist in der Gegenwart „ich“, [[-i]] immer „du“, [[-iamo]] immer „wir“. Bei „sie“ (alle) liegt die Betonung weit vorn: [[pàrlano]]. Bei [[mangiare]] (essen) gibt es nur ein i: [[tu mangi, noi mangiamo]], bei [[cercare]] (suchen) ein h: [[tu cerchi]].",
+      words: "parlare = sprechen; lavorare = arbeiten; comprare = kaufen; mangiare = essen; abitare = wohnen; italiano = Italienisch; molto = viel; che cosa = was; il caffè = Kaffee; a casa = zu Hause; a Roma = in Rom",
+      practice: `Ich arbeite hier. | ___ qui. | Lavoro / Lavora / Lavori | „ich“ endet auf [[-o]].
         Du sprichst Italienisch. | ___ italiano. | Parli / Parla / Parlate | „du“ endet auf [[-i]].
         Anna kauft das Brot. | Anna ___ il pane. | compra / compro / comprano | Anna ist „sie“: [[-a]].
         Wir wohnen in Rom. | ___ a Roma. | Abitiamo / Abitate / Abitano | „wir“ endet auf [[-iamo]].
@@ -113,14 +113,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Was isst du? | Che cosa ___? | mangi / mangii / mangia | Nur ein i: [[mangi]].
         Sprechen Sie Italienisch? (eine Person) | Lei ___ italiano? | parla / parli / parlate | [[Lei]] wie „sie“: [[-a]].
         Was heißt das? | Lavoriamo a casa. | Wir arbeiten zu Hause. / Ihr arbeitet zu Hause. / Ich arbeite zu Hause. | [[-iamo]] ist immer „wir“.` },
-    { id: "non", t: 0, name: "Nein und Fragen", kurz: "[[non, chi, dove]]", zu: "fragen", wozu: "Verneinen und fragen, ganz ohne Hilfswort.", regel: "[[non]] steht vor dem Verb. Bei Ja-Nein-Fragen hebt sich nur die Stimme.",
-      tafel: satz("V:Non ; parlo ; italiano") + satz("Parli ; italiano?") + tab("", "[[che cosa]]|was ; [[chi]]|wer ; [[dove]]|wo, wohin", "[[quando]]|wann ; [[come]]|wie ; [[perché]]|warum, weil"),
-      bsp: `{V:Non} mangio. = Ich esse nicht.
+    { id: "non", t: 0, name: "Nein und Fragen", short: "[[non, chi, dove]]", sheet: "questions", purpose: "Verneinen und fragen, ganz ohne Hilfswort.", rule: "[[non]] steht vor dem Verb. Bei Ja-Nein-Fragen hebt sich nur die Stimme.",
+      table: sentence("V:Non ; parlo ; italiano") + sentence("Parli ; italiano?") + table("", "[[che cosa]]|was ; [[chi]]|wer ; [[dove]]|wo, wohin", "[[quando]]|wann ; [[come]]|wie ; [[perché]]|warum, weil"),
+      examples: `{V:Non} mangio. = Ich esse nicht.
         {V:Dove} lavori? = Wo arbeitest du?
         {V:Non} compro {V:niente}. = Ich kaufe nichts.`,
-      deutsch: "[[no]] ist nur das Wort „nein“: [[No, non parlo italiano.]] Steht [[niente]] (nichts), [[mai]] (nie) oder [[nessuno]] (niemand) hinter dem Verb, kommt vorn trotzdem [[non]]. Vor [[è]] verkürzt man: [[dov’è]] (wo ist), [[com’è]] (wie ist). „Was“ ist auch nur [[che]] oder [[cosa]].",
-      woerter: "che cosa = was; chi = wer; dove = wo, wohin; quando = wann; come = wie; perché = warum, weil; niente = nichts; mai = nie; sì = ja; no = nein",
-      ueben: `Ich spreche kein Italienisch. | ___ italiano. | Non parlo / Parlo non / No parlo | [[non]] steht vor dem Verb.
+      note: "[[no]] ist nur das Wort „nein“: [[No, non parlo italiano.]] Steht [[niente]] (nichts), [[mai]] (nie) oder [[nessuno]] (niemand) hinter dem Verb, kommt vorn trotzdem [[non]]. Vor [[è]] verkürzt man: [[dov’è]] (wo ist), [[com’è]] (wie ist). „Was“ ist auch nur [[che]] oder [[cosa]].",
+      words: "che cosa = was; chi = wer; dove = wo, wohin; quando = wann; come = wie; perché = warum, weil; niente = nichts; mai = nie; sì = ja; no = nein",
+      practice: `Ich spreche kein Italienisch. | ___ italiano. | Non parlo / Parlo non / No parlo | [[non]] steht vor dem Verb.
         Wo wohnst du? | ___ abiti? | Dove / Come / Chi | „wo“ ist [[dove]].
         Was kaufst du? | ___ compri? | Che cosa / Chi / Quando | „was“ ist [[che cosa]].
         Wer ist es? | ___ è? | Chi / Che cosa / Come | „wer“ ist [[chi]].
@@ -130,14 +130,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Wann arbeitest du? | ___ lavori? | Quando / Dove / Perché | „wann“ ist [[quando]].
         Was heißt das? | Perché non mangi? | Warum isst du nicht? / Wann isst du nicht? / Was isst du nicht? | [[perché]] ist „warum“.` },
 
-    { id: "avere", t: 1, name: "Ich habe Hunger", kurz: "Das Verb [[avere]]", zu: "alltag", wozu: "Haben, und vieles, was man auf Italienisch „hat“.", regel: "Lern [[avere]] auswendig. Das h ist stumm. Du brauchst es auch für die Vergangenheit.",
-      tafel: pers(["{V:ho}", "{V:hai}", "{V:ha}", "{V:abbiamo}", "{V:avete}", "{V:hanno}"]),
-      bsp: `{V:Ho} fame. = Ich habe Hunger.
+    { id: "avere", t: 1, name: "Ich habe Hunger", short: "Das Verb [[avere]]", sheet: "everyday", purpose: "Haben, und vieles, was man auf Italienisch „hat“.", rule: "Lern [[avere]] auswendig. Das h ist stumm. Du brauchst es auch für die Vergangenheit.",
+      table: persons(["{V:ho}", "{V:hai}", "{V:ha}", "{V:abbiamo}", "{V:avete}", "{V:hanno}"]),
+      examples: `{V:Ho} fame. = Ich habe Hunger.
         {V:Hai} tempo? = Hast du Zeit?
         Anna {V:ha} vent’anni. = Anna ist zwanzig Jahre alt.`,
-      deutsch: "Das Alter „hat“ man: [[Ho trent’anni]] (ich bin dreißig). Ebenso [[avere caldo, freddo]] (mir ist warm, kalt), [[avere sonno]] (müde sein), [[avere paura]] (Angst haben) und [[avere ragione]] (recht haben).",
-      woerter: "la fame = Hunger; la sete = Durst; il tempo = Zeit; anni = Jahre; venti = zwanzig; trenta = dreißig; il fratello = Bruder; il cane = Hund; sonno = Müdigkeit",
-      ueben: `Ich habe Durst. | ___ sete. | Ho / Ha / Sono | „ich habe“ ist [[ho]].
+      note: "Das Alter „hat“ man: [[Ho trent’anni]] (ich bin dreißig). Ebenso [[avere caldo, freddo]] (mir ist warm, kalt), [[avere sonno]] (müde sein), [[avere paura]] (Angst haben) und [[avere ragione]] (recht haben).",
+      words: "la fame = Hunger; la sete = Durst; il tempo = Zeit; anni = Jahre; venti = zwanzig; trenta = dreißig; il fratello = Bruder; il cane = Hund; sonno = Müdigkeit",
+      practice: `Ich habe Durst. | ___ sete. | Ho / Ha / Sono | „ich habe“ ist [[ho]].
         Hast du Hunger? | ___ fame? | Hai / Ha / Sei | Hunger „hat“ man: [[avere]].
         Wir haben ein Problem. | ___ un problema. | Abbiamo / Avete / Siamo | „wir haben“ ist [[abbiamo]].
         Sie (alle) haben Zeit. | ___ tempo. | Hanno / Ha / Anno | [[hanno]] mit h ist „sie haben“, [[anno]] ist „Jahr“.
@@ -146,14 +146,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Ich bin müde. (Schlaf) | ___ sonno. | Ho / Sono / È | Müdigkeit „hat“ man: [[ho sonno]].
         Haben Sie einen Bruder? (eine Person) | Lei ___ un fratello? | ha / hai / avete | [[Lei]] steht mit [[ha]].
         Was heißt das? | Non ha fame. | Er hat keinen Hunger. / Ich habe keinen Hunger. / Sie (alle) haben keinen Hunger. | [[ha]]: er, sie oder Sie.` },
-    { id: "ce", t: 1, name: "Es gibt", kurz: "[[c’è]] und [[ci sono]]", zu: "alltag", wozu: "Fragen, ob es etwas gibt, und sagen, wo es ist.", regel: "Eins: [[c’è]]. Mehrere: [[ci sono]]. Mit Nein: [[non c’è, non ci sono]].",
-      tafel: tab("eins ; viele", "[[C’è un hotel.]]|Es gibt ein Hotel. ; [[Ci sono due hotel.]]|Es gibt zwei Hotels.", "[[Non c’è latte.]]|Es gibt keine Milch. ; [[Non ci sono treni.]]|Es gibt keine Züge."),
-      bsp: `{V:C’è} un bar qui vicino? = Gibt es hier in der Nähe eine Bar?
+    { id: "ce", t: 1, name: "Es gibt", short: "[[c’è]] und [[ci sono]]", sheet: "everyday", purpose: "Fragen, ob es etwas gibt, und sagen, wo es ist.", rule: "Eins: [[c’è]]. Mehrere: [[ci sono]]. Mit Nein: [[non c’è, non ci sono]].",
+      table: table("eins ; viele", "[[C’è un hotel.]]|Es gibt ein Hotel. ; [[Ci sono due hotel.]]|Es gibt zwei Hotels.", "[[Non c’è latte.]]|Es gibt keine Milch. ; [[Non ci sono treni.]]|Es gibt keine Züge."),
+      examples: `{V:C’è} un bar qui vicino? = Gibt es hier in der Nähe eine Bar?
         {V:Ci sono} molti libri. = Es gibt viele Bücher.
         {V:C’è} Anna? = Ist Anna da?`,
-      deutsch: "Fängt der Satz mit der Sache an, reicht [[è, sono]]: [[L’hotel è qui]] (das Hotel ist hier). [[Dov’è]] fragt, wo etwas Bestimmtes ist: [[Dov’è la stazione?]]",
-      woerter: "il bar = Bar, Café; qui vicino = hier in der Nähe; il latte = Milch; il treno = Zug; molti, molte = viele@menge; il bagno = Toilette, Bad; dov’è = wo ist; il supermercato = Supermarkt",
-      ueben: `Gibt es ein Restaurant? | ___ un ristorante? | C’è / Ci sono / È | Eins: [[c’è]].
+      note: "Fängt der Satz mit der Sache an, reicht [[è, sono]]: [[L’hotel è qui]] (das Hotel ist hier). [[Dov’è]] fragt, wo etwas Bestimmtes ist: [[Dov’è la stazione?]]",
+      words: "il bar = Bar, Café; qui vicino = hier in der Nähe; il latte = Milch; il treno = Zug; molti, molte = viele@menge; il bagno = Toilette, Bad; dov’è = wo ist; il supermercato = Supermarkt",
+      practice: `Gibt es ein Restaurant? | ___ un ristorante? | C’è / Ci sono / È | Eins: [[c’è]].
         Es gibt zwei Züge. | ___ due treni. | Ci sono / C’è / Sono | Mehrere: [[ci sono]].
         Es gibt keine Milch. | ___ latte. | Non c’è / C’è non / Non è | [[non]] steht vor [[c’è]].
         Das Hotel ist hier. | L’hotel ___ qui. | è / c’è / ci sono | Der Satz fängt mit der Sache an: [[è]].
@@ -162,14 +162,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Gibt es einen Supermarkt? | ___ un supermercato? | C’è / Ci sono / Ha | Eins: [[c’è]].
         Die Schlüssel sind hier. | Le chiavi ___ qui. | sono / ci sono / è | Der Satz fängt mit der Sache an, mehrere: [[sono]].
         Was heißt das? | Non ci sono treni. | Es gibt keine Züge. / Die Züge sind hier. / Er hat keine Züge. | [[ci sono]] ist „es gibt“.` },
-    { id: "andare", t: 1, name: "Ich gehe ins Kino", kurz: "[[andare]] und [[al, alla]]", zu: "praep", wozu: "Wohin du gehst und fährst.", regel: "[[a]] verschmilzt mit dem Artikel: [[a]] und [[il]] wird [[al]], [[a]] und [[la]] wird [[alla]].",
-      tafel: pers(["{V:vado}", "{V:vai}", "{V:va}", "{V:andiamo}", "{V:andate}", "{V:vanno}"]) + tab("", "[[a + il]] ; [[{V:al} cinema]]|ins Kino", "[[a + la]] ; [[{V:alla} stazione]]|zum Bahnhof", "[[a + l’]] ; [[{V:all’}hotel]]|ins Hotel", "[[a + lo]] ; [[{V:allo} stadio]]|ins Stadion"),
-      bsp: `{V:Vado} al cinema. = Ich gehe ins Kino.
+    { id: "andare", t: 1, name: "Ich gehe ins Kino", short: "[[andare]] und [[al, alla]]", sheet: "prepositions", purpose: "Wohin du gehst und fährst.", rule: "[[a]] verschmilzt mit dem Artikel: [[a]] und [[il]] wird [[al]], [[a]] und [[la]] wird [[alla]].",
+      table: persons(["{V:vado}", "{V:vai}", "{V:va}", "{V:andiamo}", "{V:andate}", "{V:vanno}"]) + table("", "[[a + il]] ; [[{V:al} cinema]]|ins Kino", "[[a + la]] ; [[{V:alla} stazione]]|zum Bahnhof", "[[a + l’]] ; [[{V:all’}hotel]]|ins Hotel", "[[a + lo]] ; [[{V:allo} stadio]]|ins Stadion"),
+      examples: `{V:Vado} al cinema. = Ich gehe ins Kino.
         Dove {V:andate}? = Wohin geht ihr?
         {V:Andiamo} a mangiare. = Wir gehen essen.`,
-      deutsch: "[[andare]] ist gehen und fahren. Vor einem zweiten Verb steht [[a]]: [[Vado a lavorare]]. Genauso verschmelzen [[di, da, in, su]]: [[del, dal, nel, sul]]. Ohne Artikel lernst du [[a casa]] (nach Hause) und [[in ufficio]] (ins Büro).",
-      woerter: "il cinema = Kino; il mare = Meer; lo stadio = Stadion; in ufficio = im Büro, ins Büro; a casa = nach Hause, zu Hause; domani = morgen; la scuola = Schule",
-      ueben: `Ich gehe ins Kino. | Vado ___ cinema. | al / alla / a il | [[a]] und [[il]] werden zu [[al]].
+      note: "[[andare]] ist gehen und fahren. Vor einem zweiten Verb steht [[a]]: [[Vado a lavorare]]. Genauso verschmelzen [[di, da, in, su]]: [[del, dal, nel, sul]]. Ohne Artikel lernst du [[a casa]] (nach Hause) und [[in ufficio]] (ins Büro).",
+      words: "il cinema = Kino; il mare = Meer; lo stadio = Stadion; in ufficio = im Büro, ins Büro; a casa = nach Hause, zu Hause; domani = morgen; la scuola = Schule",
+      practice: `Ich gehe ins Kino. | Vado ___ cinema. | al / alla / a il | [[a]] und [[il]] werden zu [[al]].
         Wir gehen zum Bahnhof. | Andiamo ___ stazione. | alla / al / a la | [[a]] und [[la]] werden zu [[alla]].
         Gehst du ins Hotel? | Vai ___ hotel? | all’ / al / allo | Vor Vokal und stummem h: [[all’]].
         Wohin geht Anna? | Dove ___ Anna? | va / vai / vanno | „sie geht“ ist [[va]].
@@ -178,14 +178,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Wir gehen essen. | Andiamo ___ mangiare. | a / al / di | Vor dem zweiten Verb: [[a]].
         Fahrt ihr morgen ans Meer? | ___ al mare domani? | Andate / Andiamo / Vate | „ihr geht“ ist [[andate]].
         Was heißt das? | Non vado allo stadio. | Ich gehe nicht ins Stadion. / Er geht nicht ins Stadion. / Ich bin nicht im Stadion. | [[vado]] ist „ich gehe“.` },
-    { id: "ereire", t: 1, name: "Ich nehme, ich schlafe", kurz: "Verben auf [[-ere]] und [[-ire]]", zu: "verben", wozu: "Die zwei kleineren Gruppen.", regel: "„ich, du, wir“ enden wie bei [[-are]]. „er, sie“ endet auf [[-e]], mehrere auf [[-ono]].",
-      tafel: tab(" ; [[prendere]]|nehmen ; [[dormire]]|schlafen ; [[finire]]|beenden", "[[io]] ; [[prend{V:o}]] ; [[dorm{V:o}]] ; [[fin{V:isco}]]", "[[tu]] ; [[prend{V:i}]] ; [[dorm{V:i}]] ; [[fin{V:isci}]]", "[[lui, lei]] ; [[prend{V:e}]] ; [[dorm{V:e}]] ; [[fin{V:isce}]]", "[[noi]] ; [[prend{V:iamo}]] ; [[dorm{V:iamo}]] ; [[fin{V:iamo}]]", "[[voi]] ; [[prend{V:ete}]] ; [[dorm{V:ite}]] ; [[fin{V:ite}]]", "[[loro]] ; [[prend{V:ono}]] ; [[dorm{V:ono}]] ; [[fin{V:iscono}]]"),
-      bsp: `Prend{V:o} un caffè. = Ich nehme einen Kaffee.
+    { id: "ereire", t: 1, name: "Ich nehme, ich schlafe", short: "Verben auf [[-ere]] und [[-ire]]", sheet: "verbs", purpose: "Die zwei kleineren Gruppen.", rule: "„ich, du, wir“ enden wie bei [[-are]]. „er, sie“ endet auf [[-e]], mehrere auf [[-ono]].",
+      table: table(" ; [[prendere]]|nehmen ; [[dormire]]|schlafen ; [[finire]]|beenden", "[[io]] ; [[prend{V:o}]] ; [[dorm{V:o}]] ; [[fin{V:isco}]]", "[[tu]] ; [[prend{V:i}]] ; [[dorm{V:i}]] ; [[fin{V:isci}]]", "[[lui, lei]] ; [[prend{V:e}]] ; [[dorm{V:e}]] ; [[fin{V:isce}]]", "[[noi]] ; [[prend{V:iamo}]] ; [[dorm{V:iamo}]] ; [[fin{V:iamo}]]", "[[voi]] ; [[prend{V:ete}]] ; [[dorm{V:ite}]] ; [[fin{V:ite}]]", "[[loro]] ; [[prend{V:ono}]] ; [[dorm{V:ono}]] ; [[fin{V:iscono}]]"),
+      examples: `Prend{V:o} un caffè. = Ich nehme einen Kaffee.
         Anna dorm{V:e}. = Anna schläft.
         Cap{V:isci}? = Verstehst du?`,
-      deutsch: "Viele auf [[-ire]] schieben [[-isc-]] ein, außer bei „wir“ und „ihr“: [[finire, capire]] (verstehen), [[preferire]] (lieber mögen). Ohne [[-isc-]] gehen [[dormire, partire]] (abfahren), [[aprire]] (öffnen) und [[sentire]] (hören). Besonders sind [[bere, bevo]] (trinken), [[venire, vengo]] (kommen) und [[uscire, esco]] (ausgehen).",
-      woerter: "prendere = nehmen; leggere = lesen; scrivere = schreiben; vedere = sehen; dormire = schlafen; partire = abfahren, weggehen; aprire = öffnen; finire = beenden; capire = verstehen; bere, bevo = trinken",
-      ueben: `Ich lese ein Buch. | ___ un libro. | Leggo / Legge / Leggi | „ich“ endet auch hier auf [[-o]].
+      note: "Viele auf [[-ire]] schieben [[-isc-]] ein, außer bei „wir“ und „ihr“: [[finire, capire]] (verstehen), [[preferire]] (lieber mögen). Ohne [[-isc-]] gehen [[dormire, partire]] (abfahren), [[aprire]] (öffnen) und [[sentire]] (hören). Besonders sind [[bere, bevo]] (trinken), [[venire, vengo]] (kommen) und [[uscire, esco]] (ausgehen).",
+      words: "prendere = nehmen; leggere = lesen; scrivere = schreiben; vedere = sehen; dormire = schlafen; partire = abfahren, weggehen; aprire = öffnen; finire = beenden; capire = verstehen; bere, bevo = trinken",
+      practice: `Ich lese ein Buch. | ___ un libro. | Leggo / Legge / Leggi | „ich“ endet auch hier auf [[-o]].
         Anna nimmt den Zug. | Anna ___ il treno. | prende / prenda / prendi | „sie“ endet hier auf [[-e]].
         Ich verstehe nicht. | Non ___. | capisco / capo / capisce | [[capire]] mit [[-isc-]]: [[-isco]].
         Sie (alle) schlafen viel. | ___ molto. | Dormono / Dormano / Dormiscono | [[dormire]] ohne [[-isc-]]: [[-ono]].
@@ -194,14 +194,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Der Zug fährt ab. | Il treno ___. | parte / parta / partisce | [[partire]] ohne [[-isc-]]: [[-e]].
         Öffnest du die Tür? | ___ la porta? | Apri / Apre / Aprisci | „du“ endet auf [[-i]].
         Was heißt das? | Finiscono domani. | Sie sind morgen fertig. / Er ist morgen fertig. / Wir sind morgen fertig. | [[-ono]]: mehrere.` },
-    { id: "fare", t: 1, name: "Ich mache, mir geht es", kurz: "[[fare]] und [[stare]]", zu: "alltag", wozu: "Zwei Verben, die du ständig brauchst.", regel: "[[fare]] ist machen. Mit [[stare]] sagst du, wie es dir geht und was du gerade tust.",
-      tafel: tab(" ; [[fare]]|machen ; [[stare]]|(wie es geht)", "[[io]] ; [[{V:faccio}]] ; [[{V:sto}]]", "[[tu]] ; [[{V:fai}]] ; [[{V:stai}]]", "[[lui, lei]] ; [[{V:fa}]] ; [[{V:sta}]]", "[[noi]] ; [[{V:facciamo}]] ; [[{V:stiamo}]]", "[[voi]] ; [[{V:fate}]] ; [[{V:state}]]", "[[loro]] ; [[{V:fanno}]] ; [[{V:stanno}]]"),
-      bsp: `Come {V:stai}? = Wie geht es dir?
+    { id: "fare", t: 1, name: "Ich mache, mir geht es", short: "[[fare]] und [[stare]]", sheet: "everyday", purpose: "Zwei Verben, die du ständig brauchst.", rule: "[[fare]] ist machen. Mit [[stare]] sagst du, wie es dir geht und was du gerade tust.",
+      table: table(" ; [[fare]]|machen ; [[stare]]|(wie es geht)", "[[io]] ; [[{V:faccio}]] ; [[{V:sto}]]", "[[tu]] ; [[{V:fai}]] ; [[{V:stai}]]", "[[lui, lei]] ; [[{V:fa}]] ; [[{V:sta}]]", "[[noi]] ; [[{V:facciamo}]] ; [[{V:stiamo}]]", "[[voi]] ; [[{V:fate}]] ; [[{V:state}]]", "[[loro]] ; [[{V:fanno}]] ; [[{V:stanno}]]"),
+      examples: `Come {V:stai}? = Wie geht es dir?
         Che cosa {V:fai}? = Was machst du?
         {V:Sto} mangi{V:ando}. = Ich esse gerade.`,
-      deutsch: "„Gerade“: [[stare]] und [[-ando]] bei [[-are]], [[-endo]] bei den anderen: [[Sto leggendo]]. Eigen: [[facendo, dicendo, bevendo]]. Das Wetter „macht“: [[fa caldo, fa freddo]] (es ist warm, kalt). Auch das Frühstück „macht“ man: [[fare colazione]] (frühstücken).",
-      woerter: "bene = gut; male = schlecht@adverb; adesso = jetzt; la spesa = Einkauf; fare la spesa = einkaufen; caldo = warm; freddo = kalt; così = so",
-      ueben: `Wie geht es dir? | Come ___? | stai / sei / fai | Befinden: [[stare]].
+      note: "„Gerade“: [[stare]] und [[-ando]] bei [[-are]], [[-endo]] bei den anderen: [[Sto leggendo]]. Eigen: [[facendo, dicendo, bevendo]]. Das Wetter „macht“: [[fa caldo, fa freddo]] (es ist warm, kalt). Auch das Frühstück „macht“ man: [[fare colazione]] (frühstücken).",
+      words: "bene = gut; male = schlecht@adverb; adesso = jetzt; la spesa = Einkauf; fare la spesa = einkaufen; caldo = warm; freddo = kalt; così = so",
+      practice: `Wie geht es dir? | Come ___? | stai / sei / fai | Befinden: [[stare]].
         Mir geht es gut. | ___ bene. | Sto / Sono / Faccio | Befinden: [[stare]], „ich“.
         Was macht ihr? | Che cosa ___? | fate / fatte / fanno | „ihr macht“ ist [[fate]].
         Ich kaufe ein. | ___ la spesa. | Faccio / Facio / Fa | „ich mache“ ist [[faccio]].
@@ -210,14 +210,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Wir lesen gerade. | Stiamo ___. | leggendo / leggando / leggiamo | Bei [[-ere]]: [[-endo]].
         Es ist kalt. | ___ freddo. | Fa / Sta / Ha | Das Wetter „macht“: [[fa]].
         Was heißt das? | Stanno male. | Es geht ihnen schlecht. / Es geht mir schlecht. / Sie sind schlecht. | [[stanno]]: mehrere, Befinden.` },
-    { id: "modali", t: 1, name: "Ich kann, will, muss", kurz: "[[potere, volere, dovere]]", zu: "verben", wozu: "Drei Verben, die ein zweites mitbringen.", regel: "Danach steht das zweite Verb in der Grundform.",
-      tafel: tab(" ; [[potere]]|können ; [[volere]]|wollen ; [[dovere]]|müssen", "[[io]] ; [[posso]] ; [[voglio]] ; [[devo]]", "[[tu]] ; [[puoi]] ; [[vuoi]] ; [[devi]]", "[[lui, lei]] ; [[può]] ; [[vuole]] ; [[deve]]", "[[noi]] ; [[possiamo]] ; [[vogliamo]] ; [[dobbiamo]]", "[[voi]] ; [[potete]] ; [[volete]] ; [[dovete]]", "[[loro]] ; [[possono]] ; [[vogliono]] ; [[devono]]"),
-      bsp: `{V:Posso} entrare? = Darf ich hereinkommen?
+    { id: "modali", t: 1, name: "Ich kann, will, muss", short: "[[potere, volere, dovere]]", sheet: "verbs", purpose: "Drei Verben, die ein zweites mitbringen.", rule: "Danach steht das zweite Verb in der Grundform.",
+      table: table(" ; [[potere]]|können ; [[volere]]|wollen ; [[dovere]]|müssen", "[[io]] ; [[posso]] ; [[voglio]] ; [[devo]]", "[[tu]] ; [[puoi]] ; [[vuoi]] ; [[devi]]", "[[lui, lei]] ; [[può]] ; [[vuole]] ; [[deve]]", "[[noi]] ; [[possiamo]] ; [[vogliamo]] ; [[dobbiamo]]", "[[voi]] ; [[potete]] ; [[volete]] ; [[dovete]]", "[[loro]] ; [[possono]] ; [[vogliono]] ; [[devono]]"),
+      examples: `{V:Posso} entrare? = Darf ich hereinkommen?
         Anna {V:vuole} partire. = Anna will abfahren.
         {V:Dobbiamo} lavorare. = Wir müssen arbeiten.`,
-      deutsch: "Höflicher ist [[vorrei]] (ich möchte): [[Vorrei un caffè]]. Etwas gelernt haben ist [[sapere]]: [[So nuotare]] (ich kann schwimmen). „Man muss“ ist oft [[bisogna]]: [[Bisogna pagare]]. Vorsicht: [[Non devi partire]] heißt meist „du darfst nicht abfahren“.",
-      woerter: "potere = können; volere = wollen; dovere = müssen; entrare = hereinkommen; pagare = zahlen; aspettare = warten; nuotare = schwimmen; so = ich weiß, ich kann; vorrei = ich möchte; bisogna = man muss",
-      ueben: `Ich will schlafen. | ___ dormire. | Voglio / Vuole / Volo | „ich will“ ist [[voglio]].
+      note: "Höflicher ist [[vorrei]] (ich möchte): [[Vorrei un caffè]]. Etwas gelernt haben ist [[sapere]]: [[So nuotare]] (ich kann schwimmen). „Man muss“ ist oft [[bisogna]]: [[Bisogna pagare]]. Vorsicht: [[Non devi partire]] heißt meist „du darfst nicht abfahren“.",
+      words: "potere = können; volere = wollen; dovere = müssen; entrare = hereinkommen; pagare = zahlen; aspettare = warten; nuotare = schwimmen; so = ich weiß, ich kann; vorrei = ich möchte; bisogna = man muss",
+      practice: `Ich will schlafen. | ___ dormire. | Voglio / Vuole / Volo | „ich will“ ist [[voglio]].
         Kannst du warten? | ___ aspettare? | Puoi / Può / Poti | „du kannst“ ist [[puoi]].
         Er muss zahlen. | Deve ___. | pagare / paga / pago | Das zweite Verb steht in der Grundform.
         Wir wollen lesen. | ___ leggere. | Vogliamo / Volete / Voliamo | „wir wollen“ ist [[vogliamo]].
@@ -226,14 +226,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Ich kann schwimmen. (gelernt) | ___ nuotare. | So / Sono / Sa | Gelernt: [[sapere]].
         Müsst ihr arbeiten? | ___ lavorare? | Dovete / Devete / Dobbiamo | „ihr müsst“ ist [[dovete]].
         Was heißt das? | Bisogna aspettare. | Man muss warten. / Ich will warten. / Er kann warten. | [[bisogna]] ist „man muss“.` },
-    { id: "piace", t: 1, name: "Das gefällt mir", kurz: "[[mi piace]]", zu: "alltag", wozu: "Sag, was du magst.", regel: "„Mir gefällt“: [[mi piace]] bei einer Sache oder Tätigkeit, [[mi piacciono]] bei mehreren Sachen.",
-      tafel: tab("", "[[mi]]|mir ; [[ti]]|dir ; [[gli, le]]|ihm, ihr", "[[ci]]|uns ; [[vi]]|euch ; [[gli]]|ihnen") + satz("Mi ; V:piace ; il caffè", "Mi ; V:piacciono ; i libri"),
-      bsp: `Mi piac{V:e} leggere. = Ich lese gern.
+    { id: "piace", t: 1, name: "Das gefällt mir", short: "[[mi piace]]", sheet: "everyday", purpose: "Sag, was du magst.", rule: "„Mir gefällt“: [[mi piace]] bei einer Sache oder Tätigkeit, [[mi piacciono]] bei mehreren Sachen.",
+      table: table("", "[[mi]]|mir ; [[ti]]|dir ; [[gli, le]]|ihm, ihr", "[[ci]]|uns ; [[vi]]|euch ; [[gli]]|ihnen") + sentence("Mi ; V:piace ; il caffè", "Mi ; V:piacciono ; i libri"),
+      examples: `Mi piac{V:e} leggere. = Ich lese gern.
         Ti piacc{V:iono} i cani? = Magst du Hunde?
         Ad Anna non piac{V:e} il vino. = Anna mag keinen Wein.`,
-      deutsch: "Die Sache bestimmt die Form, nicht die Person. Vor der Sache steht der Artikel, auch wenn er im Deutschen fehlt: [[Mi piace {m:il} caffè]]. Nennst du die Person, steht [[a]] davor, und das kleine Wort fällt weg: [[A Paolo piace il mare]]. Höflich: [[Le piace?]] (Gefällt es Ihnen?)",
-      woerter: "piacere = gefallen; ballare = tanzen; i fiori = Blumen; il mare = Meer; anche = auch; a, ad = (zeigt die Person)",
-      ueben: `Ich mag Kaffee. | Mi ___ il caffè. | piace / piacciono / piaccio | Eine Sache: [[piace]].
+      note: "Die Sache bestimmt die Form, nicht die Person. Vor der Sache steht der Artikel, auch wenn er im Deutschen fehlt: [[Mi piace {m:il} caffè]]. Nennst du die Person, steht [[a]] davor, und das kleine Wort fällt weg: [[A Paolo piace il mare]]. Höflich: [[Le piace?]] (Gefällt es Ihnen?)",
+      words: "piacere = gefallen; ballare = tanzen; i fiori = Blumen; il mare = Meer; anche = auch; a, ad = (zeigt die Person)",
+      practice: `Ich mag Kaffee. | Mi ___ il caffè. | piace / piacciono / piaccio | Eine Sache: [[piace]].
         Ich mag Hunde. | Mi ___ i cani. | piacciono / piace / piaci | Mehrere: [[piacciono]].
         Magst du Wein? | ___ piace il vino? | Ti / Tu / Mi | „dir“ ist [[ti]].
         Wir tanzen gern. | Ci ___ ballare. | piace / piacciamo / piacciono | Eine Tätigkeit: [[piace]].
@@ -242,14 +242,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Ich mag Wein. | Mi piace ___. | il vino / vino / al vino | Der Artikel muss dabeistehen.
         Uns gefällt das Haus. | ___ piace la casa. | Ci / Noi / Vi | „uns“ ist [[ci]].
         Was heißt das? | Gli piace leggere. | Er liest gern. / Ich lese gern. / Er muss lesen. | [[gli]]: ihm oder ihnen.` },
-    { id: "mio", t: 1, name: "Mein und dein", kurz: "[[il mio, la mia]]", zu: "pronomen", wozu: "Sag, wem etwas gehört.", regel: "Vor „mein“ steht ein Artikel. Es zählt das Geschlecht der Sache: [[il mio libro, la mia casa]].",
-      tafel: tab(" ; m:il ; f:la ; m:i ; f:le", "mein ; [[mio]] ; [[mia]] ; [[miei]] ; [[mie]]", "dein ; [[tuo]] ; [[tua]] ; [[tuoi]] ; [[tue]]", "sein, ihr ; [[suo]] ; [[sua]] ; [[suoi]] ; [[sue]]", "unser ; [[nostro]] ; [[nostra]] ; [[nostri]] ; [[nostre]]", "euer ; [[vostro]] ; [[vostra]] ; [[vostri]] ; [[vostre]]", "ihr (von mehreren) ; [[loro]] ; [[loro]] ; [[loro]] ; [[loro]]"),
-      bsp: `{V:La mia} macchina è qui. = Mein Auto ist hier.
+    { id: "mio", t: 1, name: "Mein und dein", short: "[[il mio, la mia]]", sheet: "pronouns", purpose: "Sag, wem etwas gehört.", rule: "Vor „mein“ steht ein Artikel. Es zählt das Geschlecht der Sache: [[il mio libro, la mia casa]].",
+      table: table(" ; m:il ; f:la ; m:i ; f:le", "mein ; [[mio]] ; [[mia]] ; [[miei]] ; [[mie]]", "dein ; [[tuo]] ; [[tua]] ; [[tuoi]] ; [[tue]]", "sein, ihr ; [[suo]] ; [[sua]] ; [[suoi]] ; [[sue]]", "unser ; [[nostro]] ; [[nostra]] ; [[nostri]] ; [[nostre]]", "euer ; [[vostro]] ; [[vostra]] ; [[vostri]] ; [[vostre]]", "ihr (von mehreren) ; [[loro]] ; [[loro]] ; [[loro]] ; [[loro]]"),
+      examples: `{V:La mia} macchina è qui. = Mein Auto ist hier.
         Dove sono {V:le tue} chiavi? = Wo sind deine Schlüssel?
         {V:Mia} sorella abita a Milano. = Meine Schwester wohnt in Mailand.`,
-      deutsch: "Bei einem einzelnen Familienmitglied fällt der Artikel weg: [[mia sorella, tuo padre]]. In der Mehrzahl kommt er zurück: [[le mie sorelle]]. Nur [[loro]] behält ihn immer: [[la loro madre]]. [[suo]] ist „sein“, „ihr“ und höflich „Ihr“: [[È la Sua borsa?]] (Ist das Ihre Tasche?) Ein -s wie in „Annas“ gibt es nicht, dafür steht [[di]].",
-      woerter: "la sorella = Schwester; il fratello = Bruder; la madre = Mutter; il padre = Vater; i genitori = Eltern; di = von",
-      ueben: `mein Buch | ___ libro | il mio / mio / la mia | Mit Artikel, männlich: [[il mio]].
+      note: "Bei einem einzelnen Familienmitglied fällt der Artikel weg: [[mia sorella, tuo padre]]. In der Mehrzahl kommt er zurück: [[le mie sorelle]]. Nur [[loro]] behält ihn immer: [[la loro madre]]. [[suo]] ist „sein“, „ihr“ und höflich „Ihr“: [[È la Sua borsa?]] (Ist das Ihre Tasche?) Ein -s wie in „Annas“ gibt es nicht, dafür steht [[di]].",
+      words: "la sorella = Schwester; il fratello = Bruder; la madre = Mutter; il padre = Vater; i genitori = Eltern; di = von",
+      practice: `mein Buch | ___ libro | il mio / mio / la mia | Mit Artikel, männlich: [[il mio]].
         mein Haus | ___ casa | la mia / il mio / mia | Mit Artikel, weiblich: [[la mia]].
         meine Schwester | ___ sorella | mia / la mia / mio | Ein Familienmitglied: ohne Artikel.
         deine Bücher | ___ libri | i tuoi / i tui / le tue | Männlich, Mehrzahl: [[i tuoi]].
@@ -258,14 +258,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         eure Schlüssel | ___ chiavi | le vostre / i vostri / vostre | [[le chiavi]] ist weiblich.
         Annas Hund | il cane ___ | di Anna / Annas / a Anna | Besitz: [[di]].
         Was heißt das? | Suo padre è medico. | Sein Vater ist Arzt. / Mein Vater ist Arzt. / Unser Vater ist Arzt. | [[suo]]: sein, ihr oder Ihr.` },
-    { id: "si", t: 1, name: "Ich stehe auf", kurz: "[[mi alzo]]", zu: "pronomen", wozu: "Der Tagesablauf braucht oft ein „mich“.", regel: "[[mi, ti, si, ci, vi, si]] stehen vor dem Verb.",
-      tafel: tabArt("eng", "", "[[{V:mi} alzo]]|ich stehe auf ; [[{V:ci} alziamo]]|wir stehen auf", "[[{V:ti} alzi]]|du stehst auf ; [[{V:vi} alzate]]|ihr steht auf", "[[{V:si} alza]]|er, sie steht auf ; [[{V:si} alzano]]|sie stehen auf"),
-      bsp: `{V:Mi} alzo alle sette. = Ich stehe um sieben auf.
+    { id: "si", t: 1, name: "Ich stehe auf", short: "[[mi alzo]]", sheet: "pronouns", purpose: "Der Tagesablauf braucht oft ein „mich“.", rule: "[[mi, ti, si, ci, vi, si]] stehen vor dem Verb.",
+      table: styledTable("tight", "", "[[{V:mi} alzo]]|ich stehe auf ; [[{V:ci} alziamo]]|wir stehen auf", "[[{V:ti} alzi]]|du stehst auf ; [[{V:vi} alzate]]|ihr steht auf", "[[{V:si} alza]]|er, sie steht auf ; [[{V:si} alzano]]|sie stehen auf"),
+      examples: `{V:Mi} alzo alle sette. = Ich stehe um sieben auf.
         Come {V:ti} chiami? = Wie heißt du?
         Anna {V:si} riposa. = Anna ruht sich aus.`,
-      deutsch: "An die Grundform hängst du es an: [[Voglio riposarmi]] (ich will mich ausruhen). Nicht jedes „sich“ gibt es in beiden Sprachen: [[alzarsi]] (aufstehen) und [[chiamarsi]] (heißen) haben im Deutschen keins. Mit [[si]] sagst du auch „man“: [[Qui si parla italiano]] (hier spricht man Italienisch).",
-      woerter: "alzarsi = aufstehen; chiamarsi = heißen; riposarsi = sich ausruhen; lavarsi = sich waschen; svegliarsi = aufwachen; presto = früh; tardi = spät; alle sette = um sieben",
-      ueben: `Ich heiße Anna. | ___ chiamo Anna. | Mi / Si / Io | Zu „ich“ gehört [[mi]].
+      note: "An die Grundform hängst du es an: [[Voglio riposarmi]] (ich will mich ausruhen). Nicht jedes „sich“ gibt es in beiden Sprachen: [[alzarsi]] (aufstehen) und [[chiamarsi]] (heißen) haben im Deutschen keins. Mit [[si]] sagst du auch „man“: [[Qui si parla italiano]] (hier spricht man Italienisch).",
+      words: "alzarsi = aufstehen; chiamarsi = heißen; riposarsi = sich ausruhen; lavarsi = sich waschen; svegliarsi = aufwachen; presto = früh; tardi = spät; alle sette = um sieben",
+      practice: `Ich heiße Anna. | ___ chiamo Anna. | Mi / Si / Io | Zu „ich“ gehört [[mi]].
         Du stehst früh auf. | ___ alzi presto. | Ti / Tu / Si | Zu „du“ gehört [[ti]].
         Paolo wacht spät auf. | Paolo ___ tardi. | si sveglia / sveglia si / ti sveglia | [[si]] steht vor dem Verb.
         Wir ruhen uns aus. | ___ riposiamo. | Ci / Si / Vi | Zu „wir“ gehört [[ci]].
@@ -275,14 +275,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Ich will mich ausruhen. | Voglio ___. | riposarmi / riposaremi / mi riposare | An die Grundform ohne e: [[riposarmi]].
         Was heißt das? | Come si chiama? | Wie heißt er? / Wie heißen sie? / Wie heiße ich? | [[si]]: er, sie oder Sie.` },
 
-    { id: "lo", t: 2, name: "Ich sehe ihn", kurz: "[[lo, la, li, le]]", zu: "pronomen", wozu: "Nicht alles zweimal nennen.", regel: "„ihn, sie, es“ sind [[lo, la]], in der Mehrzahl [[li, le]]. Sie stehen vor dem Verb.",
-      tafel: tab("", "[[mi]]|mich ; [[ci]]|uns", "[[ti]]|dich ; [[vi]]|euch", "[[{m:lo}]]|ihn, es ; [[{m:li}]]|sie@wen", "[[{f:la}]]|sie@ding ; [[{f:le}]]|sie@wen"),
-      bsp: `Il libro? {V:Lo} leggo. = Das Buch? Ich lese es.
+    { id: "lo", t: 2, name: "Ich sehe ihn", short: "[[lo, la, li, le]]", sheet: "pronouns", purpose: "Nicht alles zweimal nennen.", rule: "„ihn, sie, es“ sind [[lo, la]], in der Mehrzahl [[li, le]]. Sie stehen vor dem Verb.",
+      table: table("", "[[mi]]|mich ; [[ci]]|uns", "[[ti]]|dich ; [[vi]]|euch", "[[{m:lo}]]|ihn, es ; [[{m:li}]]|sie@wen", "[[{f:la}]]|sie@ding ; [[{f:le}]]|sie@wen"),
+      examples: `Il libro? {V:Lo} leggo. = Das Buch? Ich lese es.
         Non {V:la} conosco. = Ich kenne sie nicht.
         Voglio veder{V:lo}. = Ich will ihn sehen.`,
-      deutsch: "Bei einem zweiten Verb geht beides: [[Voglio vederlo]] oder [[Lo voglio vedere]]. Vor Vokal werden [[lo]] und [[la]] meist zu [[l’]]: [[L’aspetto]] (ich warte auf ihn oder sie). [[li]] und [[le]] bleiben ganz. Höflich nimmst du [[La]]: [[La chiamo domani]] (ich rufe Sie morgen an).",
-      woerter: "conoscere = kennen; vedere = sehen; chiamare = rufen, anrufen; invitare = einladen; aspettare = warten auf; il film = Film; la pizza = Pizza; le chiavi = Schlüssel (mehrere)",
-      ueben: `Das Buch? Ich lese es. | Il libro? ___ leggo. | Lo / La / Gli | [[il libro]]: [[lo]].
+      note: "Bei einem zweiten Verb geht beides: [[Voglio vederlo]] oder [[Lo voglio vedere]]. Vor Vokal werden [[lo]] und [[la]] meist zu [[l’]]: [[L’aspetto]] (ich warte auf ihn oder sie). [[li]] und [[le]] bleiben ganz. Höflich nimmst du [[La]]: [[La chiamo domani]] (ich rufe Sie morgen an).",
+      words: "conoscere = kennen; vedere = sehen; chiamare = rufen, anrufen; invitare = einladen; aspettare = warten auf; il film = Film; la pizza = Pizza; le chiavi = Schlüssel (mehrere)",
+      practice: `Das Buch? Ich lese es. | Il libro? ___ leggo. | Lo / La / Gli | [[il libro]]: [[lo]].
         Die Pizza? Ich nehme sie. | La pizza? ___ prendo. | La / Lo / Le | [[la pizza]]: [[la]].
         Die Schlüssel? Ich suche sie. | Le chiavi? ___ cerco. | Le / Li / La | Weiblich, Mehrzahl: [[le]].
         Die Bücher? Ich kaufe sie. | I libri? ___ compro. | Li / Le / Lo | Männlich, Mehrzahl: [[li]].
@@ -291,14 +291,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Ich will sie sehen. (Anna) | Voglio ___. | vederla / vederela / vedere la | An die Grundform ohne e: [[vederla]].
         Er lädt uns ein. | ___ invita. | Ci / Noi / Vi | „uns“ ist [[ci]].
         Was heißt das? | Ti chiamo domani. | Ich rufe dich morgen an. / Du rufst mich morgen an. / Ich rufe ihn morgen an. | [[ti]] ist „dich“, [[-o]] ist „ich“.` },
-    { id: "gli", t: 2, name: "Ich gebe ihm", kurz: "[[gli]] und [[le]]", zu: "pronomen", wozu: "Wem? Auch das steht vor dem Verb.", regel: "„ihm“ ist [[gli]], „ihr“ ist [[le]], „ihnen“ ist im Alltag auch [[gli]].",
-      tafel: satz("V:Gli|ihm ; scrivo", "V:Le|ihr@wem ; scrivo") + tab("wen? ; wem?", "[[lo]]|ihn, es ; [[{V:gli}]]|ihm", "[[la]]|sie@ding ; [[{V:le}]]|ihr@wem", "[[li, le]]|sie@wen ; [[{V:gli}]]|ihnen"),
-      bsp: `{V:Le} scrivo. = Ich schreibe ihr.
+    { id: "gli", t: 2, name: "Ich gebe ihm", short: "[[gli]] und [[le]]", sheet: "pronouns", purpose: "Wem? Auch das steht vor dem Verb.", rule: "„ihm“ ist [[gli]], „ihr“ ist [[le]], „ihnen“ ist im Alltag auch [[gli]].",
+      table: sentence("V:Gli|ihm ; scrivo", "V:Le|ihr@wem ; scrivo") + table("wen? ; wem?", "[[lo]]|ihn, es ; [[{V:gli}]]|ihm", "[[la]]|sie@ding ; [[{V:le}]]|ihr@wem", "[[li, le]]|sie@wen ; [[{V:gli}]]|ihnen"),
+      examples: `{V:Le} scrivo. = Ich schreibe ihr.
         {V:Gli} do il libro. = Ich gebe ihm das Buch.
         {V:Mi} dai la chiave? = Gibst du mir den Schlüssel?`,
-      deutsch: "Bei „mir, dir, uns, euch“ ändert sich nichts: [[mi, ti, ci, vi]]. Folgt bei einem Namen [[a]], fragst du „wem“: [[telefonare {V:a} Paolo, {V:gli} telefono]]. Kommen zwei zusammen, wird [[mi]] zu [[me]]: [[Me lo dai?]] (Gibst du es mir?) [[gli]] und [[le]] werden zu [[glie-]]: [[Glielo do]] (ich gebe es ihm oder ihr).",
-      woerter: "dare, do = geben, ich gebe; dai = du gibst; scrivere a = schreiben; telefonare a = anrufen; rispondere a = antworten; dire, dico = sagen, ich sage; la lettera = Brief",
-      ueben: `Ich schreibe ihr. | ___ scrivo. | Le / La / Lei | Wem? Einer Frau: [[le]].
+      note: "Bei „mir, dir, uns, euch“ ändert sich nichts: [[mi, ti, ci, vi]]. Folgt bei einem Namen [[a]], fragst du „wem“: [[telefonare {V:a} Paolo, {V:gli} telefono]]. Kommen zwei zusammen, wird [[mi]] zu [[me]]: [[Me lo dai?]] (Gibst du es mir?) [[gli]] und [[le]] werden zu [[glie-]]: [[Glielo do]] (ich gebe es ihm oder ihr).",
+      words: "dare, do = geben, ich gebe; dai = du gibst; scrivere a = schreiben; telefonare a = anrufen; rispondere a = antworten; dire, dico = sagen, ich sage; la lettera = Brief",
+      practice: `Ich schreibe ihr. | ___ scrivo. | Le / La / Lei | Wem? Einer Frau: [[le]].
         Ich schreibe ihm. | ___ scrivo. | Gli / Lo / Lui | Wem? Einem Mann: [[gli]].
         Ich rufe Paolo an. Ich rufe ihn an. | ___ telefono. | Gli / Lo / Le | [[telefonare a]]: [[gli]].
         Gibst du mir das Buch? | ___ dai il libro? | Mi / Io / Ci | „mir“ ist [[mi]].
@@ -307,14 +307,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Gibst du es mir? | ___ dai? | Me lo / Mi lo / Lo mi | Vor [[lo]] wird [[mi]] zu [[me]].
         Ich gebe es ihm. (das Buch) | ___ do. | Glielo / Gli lo / Lo gli | [[gli]] und [[lo]] werden [[glielo]].
         Was heißt das? | Le do la chiave. | Ich gebe ihr den Schlüssel. / Ich gebe ihm den Schlüssel. / Sie gibt mir den Schlüssel. | [[le]] ist „ihr“ oder „Ihnen“.` },
-    { id: "cine", t: 2, name: "Dorthin, davon", kurz: "[[ci]] und [[ne]]", zu: "pronomen", wozu: "Zwei winzige Wörter, die ganze Satzteile ersetzen.", regel: "[[ci]] ersetzt einen Ort. [[ne]] ersetzt „davon“, auch bei Zahlen und Mengen.",
-      tafel: tab("ganz ; kurz", "[[Vado a Roma.]]|Ich fahre nach Rom. ; [[{V:Ci} vado.]]|Ich fahre dorthin.", "[[Ho due fratelli.]]|Ich habe zwei Brüder. ; [[{V:Ne} ho due.]]|Ich habe zwei.", "[[Parlo del film.]]|Ich spreche vom Film. ; [[{V:Ne} parlo.]]|Ich spreche davon."),
-      bsp: `{V:Ci} vado domani. = Ich fahre morgen hin.
+    { id: "cine", t: 2, name: "Dorthin, davon", short: "[[ci]] und [[ne]]", sheet: "pronouns", purpose: "Zwei winzige Wörter, die ganze Satzteile ersetzen.", rule: "[[ci]] ersetzt einen Ort. [[ne]] ersetzt „davon“, auch bei Zahlen und Mengen.",
+      table: table("ganz ; kurz", "[[Vado a Roma.]]|Ich fahre nach Rom. ; [[{V:Ci} vado.]]|Ich fahre dorthin.", "[[Ho due fratelli.]]|Ich habe zwei Brüder. ; [[{V:Ne} ho due.]]|Ich habe zwei.", "[[Parlo del film.]]|Ich spreche vom Film. ; [[{V:Ne} parlo.]]|Ich spreche davon."),
+      examples: `{V:Ci} vado domani. = Ich fahre morgen hin.
         Quanti {V:ne} vuoi? = Wie viele willst du davon?
         Non {V:ci} penso. = Ich denke nicht daran.`,
-      deutsch: "Im Deutschen lässt man „davon“ oft weg, im Italienischen nicht: [[Ne ho due]]. Nur bei „alle“ bleibt [[li, le]]: [[Li prendo tutti]]. [[ci]] steht auch für [[a]] und eine Sache: [[pensare {V:a}, {V:ci} penso]]. [[ci]] ist also „uns“ und „dorthin“, der Satz zeigt, was gemeint ist.",
-      woerter: "quanti, quante = wie viele; quanto = wie viel; pensare a = denken an; parlare di = sprechen von; le uova = Eier; il pane = Brot; tanto = viel, so viel; spesso = oft",
-      ueben: `Nach Rom? Ich fahre morgen hin. | A Roma? ___ vado domani. | Ci / Ne / Lo | [[a Roma]]: [[ci]].
+      note: "Im Deutschen lässt man „davon“ oft weg, im Italienischen nicht: [[Ne ho due]]. Nur bei „alle“ bleibt [[li, le]]: [[Li prendo tutti]]. [[ci]] steht auch für [[a]] und eine Sache: [[pensare {V:a}, {V:ci} penso]]. [[ci]] ist also „uns“ und „dorthin“, der Satz zeigt, was gemeint ist.",
+      words: "quanti, quante = wie viele; quanto = wie viel; pensare a = denken an; parlare di = sprechen von; le uova = Eier; il pane = Brot; tanto = viel, so viel; spesso = oft",
+      practice: `Nach Rom? Ich fahre morgen hin. | A Roma? ___ vado domani. | Ci / Ne / Lo | [[a Roma]]: [[ci]].
         Brüder? Ich habe zwei. | Fratelli? ___ ho due. | Ne / Ci / Li | Bei einer Zahl allein: [[ne]].
         Wir gehen oft hin. | ___ andiamo spesso. | Ci / Ne / Lo | Ein Ort: [[ci]].
         Eier? Ich nehme drei. | Uova? ___ prendo tre. | Ne / Le / Ci | Bei einer Zahl allein: [[ne]].
@@ -323,14 +323,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Ich denke nicht daran. | Non ___ penso. | ci / ne / lo | [[pensare a]]: [[ci]].
         Ich habe keins davon. | Non ___ ho. | ne / ci / li | Eine Menge, hier null: [[ne]].
         Was heißt das? | Non ci vado. | Ich gehe nicht hin. / Ich nehme nichts davon. / Er kommt nicht zu uns. | [[ci]] ist hier „dorthin“.` },
-    { id: "prep", t: 2, name: "In, nach, bei", kurz: "[[a, in, da, di]]", zu: "praep", wozu: "Wo du bist und wohin du fährst.", regel: "Städte: [[a]]. Länder: [[in]]. Menschen: [[da]]. Woher du kommst: [[da]] mit [[venire]], [[di]] mit [[essere]].",
-      tafel: tab("", "[[{V:a} Roma]]|in, nach Rom ; [[{V:in} Italia]]|in, nach Italien", "[[{V:da} Anna]]|bei, zu Anna ; [[{V:dal} medico]]|beim, zum Arzt", "[[Vengo {V:da} Roma.]]|Ich komme aus Rom. ; [[Sono {V:di} Roma.]]|Ich bin aus Rom.", "[[{V:nella} borsa]]|in der Tasche ; [[{V:sul} tavolo]]|auf dem Tisch"),
-      bsp: `Abito {V:a} Berlino, {V:in} Germania. = Ich wohne in Berlin, in Deutschland.
+    { id: "prep", t: 2, name: "In, nach, bei", short: "[[a, in, da, di]]", sheet: "prepositions", purpose: "Wo du bist und wohin du fährst.", rule: "Städte: [[a]]. Länder: [[in]]. Menschen: [[da]]. Woher du kommst: [[da]] mit [[venire]], [[di]] mit [[essere]].",
+      table: table("", "[[{V:a} Roma]]|in, nach Rom ; [[{V:in} Italia]]|in, nach Italien", "[[{V:da} Anna]]|bei, zu Anna ; [[{V:dal} medico]]|beim, zum Arzt", "[[Vengo {V:da} Roma.]]|Ich komme aus Rom. ; [[Sono {V:di} Roma.]]|Ich bin aus Rom.", "[[{V:nella} borsa]]|in der Tasche ; [[{V:sul} tavolo]]|auf dem Tisch"),
+      examples: `Abito {V:a} Berlino, {V:in} Germania. = Ich wohne in Berlin, in Deutschland.
         Vado {V:da} Paolo. = Ich gehe zu Paolo.
         Abito qui {V:da} due anni. = Ich wohne seit zwei Jahren hier.`,
-      deutsch: "Wo und wohin sind gleich: [[Sono a Roma, vado a Roma]]. Länder in der Mehrzahl haben den Artikel: [[negli Stati Uniti]] (in den USA). [[da]] ist auch „seit“, und das Verb bleibt in der Gegenwart. Nach diesen Wörtern heißt es [[me, te, lui, lei, noi, voi, loro]]: [[da me]] (bei mir).",
-      woerter: "la Germania = Deutschland; l’Italia = Italien; la Francia = Frankreich; vengo = ich komme; la borsa = Tasche; il tavolo = Tisch; con = mit; per = für; senza = ohne",
-      ueben: `Ich wohne in Rom. | Abito ___ Roma. | a / in / da | Stadt: [[a]].
+      note: "Wo und wohin sind gleich: [[Sono a Roma, vado a Roma]]. Länder in der Mehrzahl haben den Artikel: [[negli Stati Uniti]] (in den USA). [[da]] ist auch „seit“, und das Verb bleibt in der Gegenwart. Nach diesen Wörtern heißt es [[me, te, lui, lei, noi, voi, loro]]: [[da me]] (bei mir).",
+      words: "la Germania = Deutschland; l’Italia = Italien; la Francia = Frankreich; vengo = ich komme; la borsa = Tasche; il tavolo = Tisch; con = mit; per = für; senza = ohne",
+      practice: `Ich wohne in Rom. | Abito ___ Roma. | a / in / da | Stadt: [[a]].
         Wir fahren nach Italien. | Andiamo ___ Italia. | in / a / da | Land: [[in]].
         Ich bin bei Anna. | Sono ___ Anna. | da / a / in | Bei Menschen: [[da]].
         Sie geht zum Arzt. | Va ___ medico. | dal / al / nel | Zu Menschen: [[da]], mit [[il]] wird es [[dal]].
@@ -340,14 +340,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Der Schlüssel ist in der Tasche. | La chiave è ___ borsa. | nella / alla / nel | [[in]] und [[la]] werden zu [[nella]].
         Er ist bei mir. | È da ___. | me / mi / io | Nach [[da]]: [[me]].` },
 
-    { id: "passato", t: 3, name: "Ich habe gegessen", kurz: "[[ho mangiato]]", zu: "vergangen", wozu: "Was passiert ist.", regel: "[[avere]] in der Gegenwart, dann die dritte Form: [[-are]] wird [[-ato]], [[-ere]] wird [[-uto]], [[-ire]] wird [[-ito]].",
-      tafel: strahl("p50", "[[Ieri ho mangiato una pizza.]] Gestern habe ich eine Pizza gegessen.") + tab("", "[[mangiare]] ; [[ho mangi{V:ato}]]|ich habe gegessen", "[[avere]] ; [[ho av{V:uto}]]|ich habe gehabt", "[[dormire]] ; [[ho dorm{V:ito}]]|ich habe geschlafen"),
-      bsp: `{V:Ho lavorato}. = Ich habe gearbeitet.
+    { id: "passato", t: 3, name: "Ich habe gegessen", short: "[[ho mangiato]]", sheet: "past", purpose: "Was passiert ist.", rule: "[[avere]] in der Gegenwart, dann die dritte Form: [[-are]] wird [[-ato]], [[-ere]] wird [[-uto]], [[-ire]] wird [[-ito]].",
+      table: timeline("p50", "[[Ieri ho mangiato una pizza.]] Gestern habe ich eine Pizza gegessen.") + table("", "[[mangiare]] ; [[ho mangi{V:ato}]]|ich habe gegessen", "[[avere]] ; [[ho av{V:uto}]]|ich habe gehabt", "[[dormire]] ; [[ho dorm{V:ito}]]|ich habe geschlafen"),
+      examples: `{V:Ho lavorato}. = Ich habe gearbeitet.
         Che cosa {V:hai fatto}? = Was hast du gemacht?
         Non {V:ho visto} Anna. = Ich habe Anna nicht gesehen.`,
-      deutsch: "Fast wie das deutsche Perfekt, nur steht die dritte Form gleich hinter [[avere]]: [[Ho mangiato {V:una pizza}]]. Viele häufige haben eine eigene Form: [[fare, fatto; vedere, visto; prendere, preso; leggere, letto; scrivere, scritto; mettere, messo; dire, detto; bere, bevuto]]. Mit [[lo]] und [[la]]: [[L’ho visto, l’ho vist{f:a}]] (ich habe ihn, sie gesehen).",
-      woerter: "ieri = gestern; fare, fatto = machen, gemacht; vedere, visto = sehen, gesehen; prendere, preso = nehmen, genommen; leggere, letto = lesen, gelesen; bere, bevuto = trinken, getrunken; già = schon; vendere = verkaufen",
-      ueben: `Ich habe eine Pizza gegessen. | Ho ___ una pizza. | mangiato / mangiuto / mangiare | [[-are]] wird [[-ato]].
+      note: "Fast wie das deutsche Perfekt, nur steht die dritte Form gleich hinter [[avere]]: [[Ho mangiato {V:una pizza}]]. Viele häufige haben eine eigene Form: [[fare, fatto; vedere, visto; prendere, preso; leggere, letto; scrivere, scritto; mettere, messo; dire, detto; bere, bevuto]]. Mit [[lo]] und [[la]]: [[L’ho visto, l’ho vist{f:a}]] (ich habe ihn, sie gesehen).",
+      words: "ieri = gestern; fare, fatto = machen, gemacht; vedere, visto = sehen, gesehen; prendere, preso = nehmen, genommen; leggere, letto = lesen, gelesen; bere, bevuto = trinken, getrunken; già = schon; vendere = verkaufen",
+      practice: `Ich habe eine Pizza gegessen. | Ho ___ una pizza. | mangiato / mangiuto / mangiare | [[-are]] wird [[-ato]].
         Wir haben viel geschlafen. | ___ dormito molto. | Abbiamo / Siamo / Avete | Mit [[avere]]: [[abbiamo]].
         Er hat das Auto verkauft. | Ha ___ la macchina. | venduto / vendato / vendito | [[-ere]] wird [[-uto]].
         Was hast du gemacht? | Che cosa hai ___? | fatto / fato / faciuto | [[fare]] wird [[fatto]].
@@ -356,14 +356,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Habt ihr Wein getrunken? | Avete ___ vino? | bevuto / beruto / bevato | [[bere]] wird [[bevuto]].
         Anna hat das Buch gelesen. | Anna ha ___ il libro. | letto / leggiuto / leggito | [[leggere]] wird [[letto]].
         Was heißt das? | Abbiamo già mangiato. | Wir haben schon gegessen. / Wir essen schon. / Wir müssen schon essen. | [[abbiamo mangiato]]: haben gegessen.` },
-    { id: "esserepp", t: 3, name: "Ich bin gegangen", kurz: "[[sono andato, sono andata]]", zu: "vergangen", wozu: "Eine kleine Gruppe nimmt [[essere]].", regel: "Kommen, gehen, bleiben, sein und alle Verben mit „sich“ stehen mit [[essere]]. Dann passt sich die dritte Form an.",
-      tafel: tab("m:er ; f:sie", "[[è andat{m:o}]] ; [[è andat{f:a}]]", "[[sono andat{m:i}]] ; [[sono andat{f:e}]]") + tab("", "[[andare]]|gehen ; [[venire, venuto]]|kommen, gekommen", "[[partire]]|weggehen ; [[arrivare]]|ankommen", "[[uscire]]|ausgehen ; [[restare]]|bleiben", "[[essere, stato]]|sein, gewesen ; [[nascere, nato]]|geboren werden"),
-      bsp: `Anna {V:è arrivat{f:a}}. = Anna ist angekommen.
+    { id: "esserepp", t: 3, name: "Ich bin gegangen", short: "[[sono andato, sono andata]]", sheet: "past", purpose: "Eine kleine Gruppe nimmt [[essere]].", rule: "Kommen, gehen, bleiben, sein und alle Verben mit „sich“ stehen mit [[essere]]. Dann passt sich die dritte Form an.",
+      table: table("m:er ; f:sie", "[[è andat{m:o}]] ; [[è andat{f:a}]]", "[[sono andat{m:i}]] ; [[sono andat{f:e}]]") + table("", "[[andare]]|gehen ; [[venire, venuto]]|kommen, gekommen", "[[partire]]|weggehen ; [[arrivare]]|ankommen", "[[uscire]]|ausgehen ; [[restare]]|bleiben", "[[essere, stato]]|sein, gewesen ; [[nascere, nato]]|geboren werden"),
+      examples: `Anna {V:è arrivat{f:a}}. = Anna ist angekommen.
         {V:Siamo stat{m:i}} a Roma. = Wir sind in Rom gewesen.
         Paolo si {V:è alzat{m:o}}. = Paolo ist aufgestanden.`,
-      deutsch: "Meist wie im Deutschen: haben bleibt [[avere]], sein bleibt [[essere]]. Aber alle mit [[si]] nehmen [[essere]]: [[Mi sono lavato]] (ich habe mich gewaschen), ebenso [[piacere]]: [[Mi è piaciuto]] (es hat mir gefallen). Umgekehrt: „ich bin geschwommen“ ist [[ho nuotato]]. Männer und Frauen zusammen: [[-i]].",
-      woerter: "arrivare = ankommen; restare = bleiben; uscire = ausgehen; venire, venuto = kommen, gekommen; essere, stato = sein, gewesen; a Milano = nach Mailand, in Mailand; il treno = Zug",
-      ueben: `Er ist angekommen. | ___ arrivato. | È / Ha / Sono | [[arrivare]] steht mit [[essere]].
+      note: "Meist wie im Deutschen: haben bleibt [[avere]], sein bleibt [[essere]]. Aber alle mit [[si]] nehmen [[essere]]: [[Mi sono lavato]] (ich habe mich gewaschen), ebenso [[piacere]]: [[Mi è piaciuto]] (es hat mir gefallen). Umgekehrt: „ich bin geschwommen“ ist [[ho nuotato]]. Männer und Frauen zusammen: [[-i]].",
+      words: "arrivare = ankommen; restare = bleiben; uscire = ausgehen; venire, venuto = kommen, gekommen; essere, stato = sein, gewesen; a Milano = nach Mailand, in Mailand; il treno = Zug",
+      practice: `Er ist angekommen. | ___ arrivato. | È / Ha / Sono | [[arrivare]] steht mit [[essere]].
         Anna ist gegangen. | Anna è ___. | andata / andato / andate | Weiblich, Einzahl: [[-a]].
         Wir sind hier geblieben. (Männer) | Siamo ___ qui. | restati / restato / restate | Männlich, Mehrzahl: [[-i]].
         Sie sind gekommen. (Anna und Maria) | Sono ___. | venute / venuti / venuta | Weiblich, Mehrzahl: [[-e]].
@@ -372,14 +372,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Bist du in Mailand gewesen, Anna? | Sei ___ a Milano, Anna? | stata / stato / essuta | [[essere]] wird [[stato]], weiblich [[stata]].
         Paolo hat Brot gekauft. | Paolo ___ comprato il pane. | ha / è / sono | [[comprare]] steht mit [[avere]].
         Die Züge sind angekommen. | I treni sono ___. | arrivati / arrivato / arrivate | Männlich, Mehrzahl: [[-i]].` },
-    { id: "imperf", t: 3, name: "Früher war es so", kurz: "[[parlavo, ero]]", zu: "vergangen", wozu: "Wie es war, was man immer tat.", regel: "Nimm nur [[-re]] weg und häng an: [[-vo, -vi, -va, -vamo, -vate, -vano]].",
-      tafel: strahl("w20-90", "Hintergrund, Gewohnheit, Beschreibung") + tab(" ; [[parlare]] ; [[essere]]", "[[io]] ; [[parla{V:vo}]] ; [[{V:ero}]]", "[[tu]] ; [[parla{V:vi}]] ; [[{V:eri}]]", "[[lui, lei]] ; [[parla{V:va}]] ; [[{V:era}]]", "[[noi]] ; [[parla{V:vamo}]] ; [[{V:eravamo}]]", "[[voi]] ; [[parla{V:vate}]] ; [[{V:eravate}]]", "[[loro]] ; [[parla{V:vano}]] ; [[{V:erano}]]"),
-      bsp: `Prima abita{V:vo} a Roma. = Früher wohnte ich in Rom.
+    { id: "imperf", t: 3, name: "Früher war es so", short: "[[parlavo, ero]]", sheet: "past", purpose: "Wie es war, was man immer tat.", rule: "Nimm nur [[-re]] weg und häng an: [[-vo, -vi, -va, -vamo, -vate, -vano]].",
+      table: timeline("w20-90", "Hintergrund, Gewohnheit, Beschreibung") + table(" ; [[parlare]] ; [[essere]]", "[[io]] ; [[parla{V:vo}]] ; [[{V:ero}]]", "[[tu]] ; [[parla{V:vi}]] ; [[{V:eri}]]", "[[lui, lei]] ; [[parla{V:va}]] ; [[{V:era}]]", "[[noi]] ; [[parla{V:vamo}]] ; [[{V:eravamo}]]", "[[voi]] ; [[parla{V:vate}]] ; [[{V:eravate}]]", "[[loro]] ; [[parla{V:vano}]] ; [[{V:erano}]]"),
+      examples: `Prima abita{V:vo} a Roma. = Früher wohnte ich in Rom.
         {V:Era} tardi. = Es war spät.
         Da bambino gioca{V:va} sempre. = Als Kind spielte er immer.`,
-      deutsch: "Ganz eigen ist nur [[essere]]. Drei haben einen längeren Stamm: [[fare, facevo; bere, bevevo; dire, dicevo]]. „Es gab“ ist [[c’era]], bei mehreren [[c’erano]].",
-      woerter: "prima = früher, vorher; sempre = immer; da bambino = als Kind; ogni giorno = jeden Tag; giocare = spielen; c’era, c’erano = es gab; stanco = müde",
-      ueben: `Früher arbeitete ich hier. | Prima ___ qui. | lavoravo / lavorava / lavorevo | „ich“ endet auf [[-vo]].
+      note: "Ganz eigen ist nur [[essere]]. Drei haben einen längeren Stamm: [[fare, facevo; bere, bevevo; dire, dicevo]]. „Es gab“ ist [[c’era]], bei mehreren [[c’erano]].",
+      words: "prima = früher, vorher; sempre = immer; da bambino = als Kind; ogni giorno = jeden Tag; giocare = spielen; c’era, c’erano = es gab; stanco = müde",
+      practice: `Früher arbeitete ich hier. | Prima ___ qui. | lavoravo / lavorava / lavorevo | „ich“ endet auf [[-vo]].
         Er spielte jeden Tag. | ___ ogni giorno. | Giocava / Giocavi / Gioca | „er“ endet auf [[-va]].
         Früher schliefen wir viel. | Prima ___ molto. | dormivamo / dormiamo / dormavamo | [[dormire]] ohne [[-re]], dazu [[-vamo]].
         Das Haus war klein. | La casa ___ piccola. | era / ero / è | [[essere]]: [[era]].
@@ -388,14 +388,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Es gab ein Kino. | ___ un cinema. | C’era / C’erano / C’è | „es gab“ ist [[c’era]].
         Wart ihr müde? | ___ stanchi? | Eravate / Siete / Avevate | „ihr wart“ ist [[eravate]].
         Was heißt das? | Leggeva sempre. | Er las immer. / Er las einmal. / Er liest immer. | [[-va]] zeigt hier eine Gewohnheit von früher.` },
-    { id: "zweiverg", t: 3, name: "Es regnete, da kam Anna", kurz: "Welche Vergangenheit?", zu: "vergangen", wozu: "Zwei Zeiten, die zusammen erzählen.", regel: "Der Hintergrund steht mit [[-va]]. Was dann passiert, mit [[ha]] oder [[è]] und der dritten Form.",
-      tafel: strahl("w20-100 p60", "[[Pioveva quando è arrivata Anna.]] Es regnete, als Anna ankam.") + tab("[[parlava]] ; [[ha parlato]]", "wie es war ; was geschah", "immer, oft, früher ; einmal, plötzlich", "kein Ende genannt ; abgeschlossen"),
-      bsp: `{V:Dormivo} quando {V:hai chiamato}. = Ich schlief, als du anriefst.
+    { id: "zweiverg", t: 3, name: "Es regnete, da kam Anna", short: "Welche Vergangenheit?", sheet: "past", purpose: "Zwei Zeiten, die zusammen erzählen.", rule: "Der Hintergrund steht mit [[-va]]. Was dann passiert, mit [[ha]] oder [[è]] und der dritten Form.",
+      table: timeline("w20-100 p60", "[[Pioveva quando è arrivata Anna.]] Es regnete, als Anna ankam.") + table("[[parlava]] ; [[ha parlato]]", "wie es war ; was geschah", "immer, oft, früher ; einmal, plötzlich", "kein Ende genannt ; abgeschlossen"),
+      examples: `{V:Dormivo} quando {V:hai chiamato}. = Ich schlief, als du anriefst.
         {V:Era} tardi e {V:faceva} freddo. = Es war spät und kalt.
         All’improvviso {V:è entrato} un cane. = Plötzlich kam ein Hund herein.`,
-      deutsch: "Frag dich: Könnte man „und dann“ davorsetzen? Dann [[ha parlato]]. Ist es nur das Bild dahinter? Dann [[parlava]]. Hat die Zeit ein Ende, zählt sie als abgeschlossen: [[Ho abitato due anni a Roma]]. Im Deutschen hört man den Unterschied nicht: „er sprach“ und „er hat gesprochen“ passen beide zu beidem.",
-      woerter: "piovere, pioveva, ha piovuto = regnen, es regnete, es hat geregnet; quando = als, wenn; all’improvviso = plötzlich; poi = dann; entrare = hereinkommen; faceva freddo = es war kalt; ieri = gestern",
-      ueben: `Ich las, als plötzlich Anna ankam. | Leggevo quando all’improvviso ___ Anna. | è arrivata / arrivava / arriva | Das plötzliche Ereignis.
+      note: "Frag dich: Könnte man „und dann“ davorsetzen? Dann [[ha parlato]]. Ist es nur das Bild dahinter? Dann [[parlava]]. Hat die Zeit ein Ende, zählt sie als abgeschlossen: [[Ho abitato due anni a Roma]]. Im Deutschen hört man den Unterschied nicht: „er sprach“ und „er hat gesprochen“ passen beide zu beidem.",
+      words: "piovere, pioveva, ha piovuto = regnen, es regnete, es hat geregnet; quando = als, wenn; all’improvviso = plötzlich; poi = dann; entrare = hereinkommen; faceva freddo = es war kalt; ieri = gestern",
+      practice: `Ich las, als plötzlich Anna ankam. | Leggevo quando all’improvviso ___ Anna. | è arrivata / arrivava / arriva | Das plötzliche Ereignis.
         Ich schlief gerade, als du anriefst. | ___ quando hai chiamato. | Dormivo / Ho dormito / Dormo | Der Hintergrund: [[-vo]].
         Als Kinder wohnten wir hier. | Da bambini ___ qui. | abitavamo / abbiamo abitato / abitiamo | [[da bambini]]: wie es war.
         Gestern habe ich ein Buch gekauft. | Ieri ___ un libro. | ho comprato / compravo / compro | Einmal und fertig.
@@ -405,14 +405,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Es war kalt, und dann regnete es. | Faceva freddo e poi ___. | ha piovuto / pioveva / piove | „und dann“: Ereignis.
         Was heißt das? | Quando sono arrivato, mangiavano. | Als ich ankam, aßen sie gerade. / Als ich ankam, aßen sie alles auf. / Wenn ich ankomme, essen sie. | [[mangiavano]] war schon im Gange.` },
 
-    { id: "futuro", t: 4, name: "Ich werde sprechen", kurz: "[[parlerò]]", zu: "zeiten", wozu: "Versprechen, vermuten, von später erzählen.", regel: "[[-are]] und [[-ere]] werden zu [[-er-]], [[-ire]] zu [[-ir-]]. Dann: [[-ò, -ai, -à, -emo, -ete, -anno]].",
-      tafel: strahl("p160") + pers(sechs("parl", "parlerò parlerai parlerà parleremo parlerete parleranno")),
-      bsp: `Domani {V:lavorerò}. = Morgen werde ich arbeiten.
+    { id: "futuro", t: 4, name: "Ich werde sprechen", short: "[[parlerò]]", sheet: "tenses", purpose: "Versprechen, vermuten, von später erzählen.", rule: "[[-are]] und [[-ere]] werden zu [[-er-]], [[-ire]] zu [[-ir-]]. Dann: [[-ò, -ai, -à, -emo, -ete, -anno]].",
+      table: timeline("p160") + persons(six("parl", "parlerò parlerai parlerà parleremo parlerete parleranno")),
+      examples: `Domani {V:lavorerò}. = Morgen werde ich arbeiten.
         Ti {V:chiamerò}. = Ich werde dich anrufen.
         {V:Vedremo}. = Wir werden sehen.`,
-      deutsch: "Für Pläne reicht im Alltag die Gegenwart: [[Domani lavoro]]. Einige haben einen kurzen Stamm: [[essere, sarò; avere, avrò; andare, andrò; fare, farò; stare, starò; dare, darò; vedere, vedrò; potere, potrò; dovere, dovrò; venire, verrò; volere, vorrò]]. Damit der Klang bleibt: [[cercherò, pagherò, mangerò]]. Oft ist es eine Vermutung: [[Sarà a casa]] (er wird wohl zu Hause sein).",
-      woerter: "domani = morgen; più tardi = später; un giorno = eines Tages; ricco = reich; la settimana prossima = nächste Woche; piovere = regnen",
-      ueben: `Ich werde sprechen. | ___. | Parlerò / Parlarò / Parlerà | [[-are]] wird [[-er-]]: [[parlerò]].
+      note: "Für Pläne reicht im Alltag die Gegenwart: [[Domani lavoro]]. Einige haben einen kurzen Stamm: [[essere, sarò; avere, avrò; andare, andrò; fare, farò; stare, starò; dare, darò; vedere, vedrò; potere, potrò; dovere, dovrò; venire, verrò; volere, vorrò]]. Damit der Klang bleibt: [[cercherò, pagherò, mangerò]]. Oft ist es eine Vermutung: [[Sarà a casa]] (er wird wohl zu Hause sein).",
+      words: "domani = morgen; più tardi = später; un giorno = eines Tages; ricco = reich; la settimana prossima = nächste Woche; piovere = regnen",
+      practice: `Ich werde sprechen. | ___. | Parlerò / Parlarò / Parlerà | [[-are]] wird [[-er-]]: [[parlerò]].
         Wir werden warten. | ___. | Aspetteremo / Aspetterete / Aspetteranno | „wir“ endet auf [[-emo]].
         Er wird in Rom wohnen. | ___ a Roma. | Abiterà / Abiterò / Abitava | „er“ endet auf [[-à]].
         Eines Tages werde ich reich sein. | Un giorno ___ ricco. | sarò / esserò / sarà | [[essere]]: Stamm [[sar-]].
@@ -421,14 +421,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Was werdet ihr machen? | Che cosa ___? | farete / facerete / faranno | [[fare]]: Stamm [[far-]].
         Ich werde nach Rom fahren. | ___ a Roma. | Andrò / Anderò / Andrà | [[andare]]: Stamm [[andr-]].
         Was heißt das? | Partirà domani. | Sie wird morgen weggehen. / Sie ist gestern weggegangen. / Ich werde morgen weggehen. | [[-à]]: er oder sie wird.` },
-    { id: "piu", t: 4, name: "Größer als", kurz: "[[più di, il più]]", zu: "adjektive", wozu: "Vergleiche Dinge und Menschen.", regel: "[[più … di]] ist „mehr als“, [[meno … di]] „weniger als“, [[come]] „so … wie“.",
-      tafel: satz("più ; caro ; V:di|teurer als", "caro ; V:come|so teuer wie", "il più ; caro|der teuerste") + tab("", "[[buono]]|gut@adjektiv ; [[{V:migliore}]]|besser", "[[bene]]|gut ; [[{V:meglio}]]|besser"),
-      bsp: `Anna è {V:più} alta {V:di} me. = Anna ist größer als ich.
+    { id: "piu", t: 4, name: "Größer als", short: "[[più di, il più]]", sheet: "adjectives", purpose: "Vergleiche Dinge und Menschen.", rule: "[[più … di]] ist „mehr als“, [[meno … di]] „weniger als“, [[come]] „so … wie“.",
+      table: sentence("più ; caro ; V:di|teurer als", "caro ; V:come|so teuer wie", "il più ; caro|der teuerste") + table("", "[[buono]]|gut@adjektiv ; [[{V:migliore}]]|besser", "[[bene]]|gut ; [[{V:meglio}]]|besser"),
+      examples: `Anna è {V:più} alta {V:di} me. = Anna ist größer als ich.
         Questo vino è {V:migliore}. = Dieser Wein ist besser.
         È {V:la} casa {V:più} cara. = Es ist das teuerste Haus.`,
-      deutsch: "[[di]] verschmilzt mit dem Artikel: [[più caro {V:del} vino]]. Vergleichst du zwei Dinge, die derselbe tut oder hat, steht [[che]]: [[più vino che acqua]]. [[migliore]] beschreibt Dinge, [[meglio]], wie man etwas tut: [[Parla meglio]]. Beim Geschmack sagt man oft [[più buono]]. [[molto]] ist „sehr“ und „viel“: [[molto caro, molti libri]].",
-      woerter: "più = mehr; meno = weniger; alto = groß@hoch; questo, questa = dieser, diese; bravo = gut, tüchtig; me, te = ich, du (nach di, come); molto = sehr, viel",
-      ueben: `Das Haus ist teurer als das Auto. | La casa è più cara ___ macchina. | della / che la / di | „als“ ist [[di]], mit [[la]] wird es [[della]].
+      note: "[[di]] verschmilzt mit dem Artikel: [[più caro {V:del} vino]]. Vergleichst du zwei Dinge, die derselbe tut oder hat, steht [[che]]: [[più vino che acqua]]. [[migliore]] beschreibt Dinge, [[meglio]], wie man etwas tut: [[Parla meglio]]. Beim Geschmack sagt man oft [[più buono]]. [[molto]] ist „sehr“ und „viel“: [[molto caro, molti libri]].",
+      words: "più = mehr; meno = weniger; alto = groß@hoch; questo, questa = dieser, diese; bravo = gut, tüchtig; me, te = ich, du (nach di, come); molto = sehr, viel",
+      practice: `Das Haus ist teurer als das Auto. | La casa è più cara ___ macchina. | della / che la / di | „als“ ist [[di]], mit [[la]] wird es [[della]].
         Anna ist größer als Paolo. | Anna è più alta ___ Paolo. | di / che / come | „als“ ist [[di]].
         Ich bin so groß wie du. | Sono alto ___ te. | come / di / che | „so … wie“: [[come]].
         ein besserer Wein | un vino ___ | migliore / meglio / più bene | Beim Nomen: [[migliore]].
@@ -437,14 +437,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         das teuerste Hotel | l’hotel ___ caro | più / il più / molto | Der Artikel steht schon vor [[hotel]]: [[l’hotel più caro]].
         Er isst mehr als ich. | Mangia più di ___. | me / io / mi | Nach [[di]]: [[me]].
         sehr teuer | ___ caro | molto / più / tanti | „sehr“ ist [[molto]].` },
-    { id: "imperativo", t: 4, name: "Komm! Warten Sie!", kurz: "Auffordern", zu: "befehl", wozu: "Bitten, Tipps und Wegbeschreibungen.", regel: "Zu „du“: [[-are]] endet auf [[-a]], die anderen auf [[-i]]. Mit Nein: [[non]] und die Grundform.",
-      tafel: tab(" ; [[guardare]] ; [[prendere]]", "du ; [[Guard{V:a}!]] ; [[Prend{V:i}!]]", "du, nicht ; [[Non guard{V:are}!]] ; [[Non prend{V:ere}!]]", "Sie ; [[Guard{V:i}!]] ; [[Prend{V:a}!]]", "ihr ; [[Guard{V:ate}!]] ; [[Prend{V:ete}!]]"),
-      bsp: `{V:Vieni} qui! = Komm her!
+    { id: "imperativo", t: 4, name: "Komm! Warten Sie!", short: "Auffordern", sheet: "commands", purpose: "Bitten, Tipps und Wegbeschreibungen.", rule: "Zu „du“: [[-are]] endet auf [[-a]], die anderen auf [[-i]]. Mit Nein: [[non]] und die Grundform.",
+      table: table(" ; [[guardare]] ; [[prendere]]", "du ; [[Guard{V:a}!]] ; [[Prend{V:i}!]]", "du, nicht ; [[Non guard{V:are}!]] ; [[Non prend{V:ere}!]]", "Sie ; [[Guard{V:i}!]] ; [[Prend{V:a}!]]", "ihr ; [[Guard{V:ate}!]] ; [[Prend{V:ete}!]]"),
+      examples: `{V:Vieni} qui! = Komm her!
         {V:Aspetti} un momento. = Warten Sie einen Moment.
         {V:Dammi} la chiave. = Gib mir den Schlüssel.`,
-      deutsch: "Zu mehreren nimmst du die normale Form: [[Guardate!]] „Gehen wir!“ ist [[Andiamo!]] „Komm“ ist [[vieni]], „kommen Sie“ [[venga]]. Kurze Formen: [[fa’]] (mach), [[di’]] (sag), [[da’]] (gib), [[va’]] (geh), [[sta’]] (bleib). [[mi, lo]] hängen hinten dran: [[Guardalo! Dimmi!]] Bei „Sie“ stehen sie davor: [[Mi dica]] (sagen Sie mir).",
-      woerter: "guardare = ansehen, schauen; aspettare = warten; chiudere = schließen; la porta = Tür; dammi = gib mir; dimmi = sag mir; un momento = einen Moment; per favore = bitte",
-      ueben: `Schau! (zu einem Freund) | ___! | Guarda / Guardi / Guardare | [[-are]]: „du“ endet auf [[-a]].
+      note: "Zu mehreren nimmst du die normale Form: [[Guardate!]] „Gehen wir!“ ist [[Andiamo!]] „Komm“ ist [[vieni]], „kommen Sie“ [[venga]]. Kurze Formen: [[fa’]] (mach), [[di’]] (sag), [[da’]] (gib), [[va’]] (geh), [[sta’]] (bleib). [[mi, lo]] hängen hinten dran: [[Guardalo! Dimmi!]] Bei „Sie“ stehen sie davor: [[Mi dica]] (sagen Sie mir).",
+      words: "guardare = ansehen, schauen; aspettare = warten; chiudere = schließen; la porta = Tür; dammi = gib mir; dimmi = sag mir; un momento = einen Moment; per favore = bitte",
+      practice: `Schau! (zu einem Freund) | ___! | Guarda / Guardi / Guardare | [[-are]]: „du“ endet auf [[-a]].
         Nimm den Zug! (zu einem Freund) | ___ il treno! | Prendi / Prende / Prenda | [[-ere]]: wie [[tu prendi]].
         Komm! (zu einem Freund) | ___! | Vieni / Viene / Venga | Wie [[tu vieni]].
         Sprich nicht! (zu einem Freund) | ___! | Non parlare / Non parla / Non parli | Mit Nein: [[non]] und die Grundform.
@@ -453,14 +453,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Gib mir das Buch! (zu einem Freund) | ___ il libro! | Dammi / Mi da / Da mi | [[da’]] und [[mi]] werden [[dammi]].
         Schließt die Tür! (zu Freunden) | ___ la porta! | Chiudete / Chiudi / Chiuda | Zu mehreren: [[-ete]].
         Was heißt das? | Non aprire! | Öffne nicht! / Er öffnet nicht. / Ich will nicht öffnen. | [[non]] und Grundform: Aufforderung an „du“.` },
-    { id: "che", t: 4, name: "Der Mann, der …", kurz: "[[che]] und [[cui]]", zu: "saetze", wozu: "Zwei Sätze zu einem machen.", regel: "„der, die, das“ mitten im Satz ist [[che]], für alles gleich. Nach [[a, di, con, per, in]] heißt es [[cui]].",
-      tafel: satz("la donna|die Frau ; V:che|die ; lavora qui") + satz("il film|der Film ; V:che|den ; guardo") + satz("l’amico|der Freund ; V:con cui|mit dem ; parlo"),
-      bsp: `un amico {V:che} abita qui = ein Freund, der hier wohnt
+    { id: "che", t: 4, name: "Der Mann, der …", short: "[[che]] und [[cui]]", sheet: "sentences", purpose: "Zwei Sätze zu einem machen.", rule: "„der, die, das“ mitten im Satz ist [[che]], für alles gleich. Nach [[a, di, con, per, in]] heißt es [[cui]].",
+      table: sentence("la donna|die Frau ; V:che|die ; lavora qui") + sentence("il film|der Film ; V:che|den ; guardo") + sentence("l’amico|der Freund ; V:con cui|mit dem ; parlo"),
+      examples: `un amico {V:che} abita qui = ein Freund, der hier wohnt
         il libro {V:che} leggo = das Buch, das ich lese
         la città {V:in cui} abito = die Stadt, in der ich wohne`,
-      deutsch: "[[che]] darfst du nie weglassen. Für einen Ort geht auch [[dove]]: [[la città dove abito]]. Auch „dass“ ist [[che]]: [[So che Anna è qui]] (ich weiß, dass Anna hier ist). „Das, was“ ist [[quello che]].",
-      woerter: "la donna = Frau; l’uomo = Mann; la città = Stadt; so che = ich weiß, dass; quello che = das, was; cercare = suchen; con = mit",
-      ueben: `der Mann, der hier arbeitet | l’uomo ___ lavora qui | che / chi / cui | „der“ im Nebensatz: [[che]].
+      note: "[[che]] darfst du nie weglassen. Für einen Ort geht auch [[dove]]: [[la città dove abito]]. Auch „dass“ ist [[che]]: [[So che Anna è qui]] (ich weiß, dass Anna hier ist). „Das, was“ ist [[quello che]].",
+      words: "la donna = Frau; l’uomo = Mann; la città = Stadt; so che = ich weiß, dass; quello che = das, was; cercare = suchen; con = mit",
+      practice: `der Mann, der hier arbeitet | l’uomo ___ lavora qui | che / chi / cui | „der“ im Nebensatz: [[che]].
         das Buch, das ich lese | il libro ___ leggo | che / cui / chi | Für Dinge genauso: [[che]].
         die Freundin, mit der ich spreche | l’amica con ___ parlo | cui / che / chi | Nach [[con]]: [[cui]].
         die Stadt, in der ich wohne | la città in ___ abito | cui / che / dove | Nach [[in]]: [[cui]].
@@ -469,14 +469,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         das, was ich will | ___ voglio | quello che / quello / quello cui | „das, was“ ist [[quello che]].
         Wer ist der Mann, den du suchst? | Chi è l’uomo ___ cerchi? | che / chi / cui | Nach einem Nomen steht [[che]], nie [[chi]].
         Was heißt das? | la donna che cerco | die Frau, die ich suche / die Frau, die mich sucht / die Frau und ich suchen | [[cerco]] ist „ich suche“.` },
-    { id: "cong", t: 4, name: "Ich will, dass du kommst", kurz: "Der Konjunktiv", zu: "konjunktiv", wozu: "Nach Wünschen und Meinungen steht eine andere Form.", regel: "Nach [[voglio che, penso che]] tauscht das Verb den Vokal: [[-are]] bekommt [[-i]], [[-ere]] und [[-ire]] bekommen [[-a]].",
-      tafel: tab("er tut es ; ich will, dass er es tut", "[[parl{V:a}]] ; [[voglio che parl{V:i}]]", "[[prend{V:e}]] ; [[voglio che prend{V:a}]]", "[[viene]] ; [[voglio che veng{V:a}]]", "[[fa]] ; [[voglio che facci{V:a}]]"),
-      bsp: `Voglio che tu {V:venga}. = Ich will, dass du kommst.
+    { id: "cong", t: 4, name: "Ich will, dass du kommst", short: "Der Konjunktiv", sheet: "subjunctive", purpose: "Nach Wünschen und Meinungen steht eine andere Form.", rule: "Nach [[voglio che, penso che]] tauscht das Verb den Vokal: [[-are]] bekommt [[-i]], [[-ere]] und [[-ire]] bekommen [[-a]].",
+      table: table("er tut es ; ich will, dass er es tut", "[[parl{V:a}]] ; [[voglio che parl{V:i}]]", "[[prend{V:e}]] ; [[voglio che prend{V:a}]]", "[[viene]] ; [[voglio che veng{V:a}]]", "[[fa]] ; [[voglio che facci{V:a}]]"),
+      examples: `Voglio che tu {V:venga}. = Ich will, dass du kommst.
         Penso che Anna {V:sia} a casa. = Ich denke, dass Anna zu Hause ist.
         Spero che {V:stiate} bene. = Ich hoffe, dass es euch gut geht.`,
-      deutsch: "„ich, du, er“ haben dieselbe Form, deshalb steht oft [[tu]] dabei. Der Stamm kommt meist von der Ich-Form: [[vengo, venga; faccio, faccia]]. Eigene Formen haben [[essere, sia; avere, abbia; andare, vada; stare, stia]]. Bei derselben Person nimmst du die Grundform: [[Voglio partire]], [[Penso di partire]]. Nach [[so che]] steht die normale Form.",
-      woerter: "pensare che = denken, dass; sperare che = hoffen, dass; credere che = glauben, dass; è importante che = es ist wichtig, dass; penso di = ich habe vor; venire, venga = kommen, (dass) du kommst",
-      ueben: `Ich will, dass du sprichst. | Voglio che tu ___. | parli / parla / parlare | [[-are]] bekommt [[-i]].
+      note: "„ich, du, er“ haben dieselbe Form, deshalb steht oft [[tu]] dabei. Der Stamm kommt meist von der Ich-Form: [[vengo, venga; faccio, faccia]]. Eigene Formen haben [[essere, sia; avere, abbia; andare, vada; stare, stia]]. Bei derselben Person nimmst du die Grundform: [[Voglio partire]], [[Penso di partire]]. Nach [[so che]] steht die normale Form.",
+      words: "pensare che = denken, dass; sperare che = hoffen, dass; credere che = glauben, dass; è importante che = es ist wichtig, dass; penso di = ich habe vor; venire, venga = kommen, (dass) du kommst",
+      practice: `Ich will, dass du sprichst. | Voglio che tu ___. | parli / parla / parlare | [[-are]] bekommt [[-i]].
         Ich will, dass er den Zug nimmt. | Voglio che ___ il treno. | prenda / prende / prendere | [[-ere]] bekommt [[-a]].
         Ich will gehen. | Voglio ___. | partire / che io parta / parto | Dieselbe Person: Grundform.
         Ich hoffe, dass Anna kommt. | Spero che Anna ___. | venga / viene / vieni | Stamm von [[vengo]]: [[venga]].
@@ -485,14 +485,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Ich will, dass sie Zeit hat. | Voglio che lei ___ tempo. | abbia / ha / avere | [[avere]]: [[abbia]].
         Ich hoffe, dass du das machst. | Spero che tu lo ___. | faccia / fai / fare | Stamm von [[faccio]]: [[faccia]].
         Was heißt das? | Vuole che io parta. | Er will, dass ich gehe. / Er will gehen. / Ich will, dass er geht. | [[io parta]]: ich soll gehen.` },
-    { id: "se", t: 4, name: "Wenn ich Zeit hätte", kurz: "[[se]] und [[-rei]]", zu: "saetze", wozu: "Möglich oder nur gedacht?", regel: "Möglich: [[se]] und Gegenwart. Nur gedacht: [[se avessi]] und [[-rei]].",
-      tafel: tab("wenn … ; dann …", "[[Se ho tempo,]]|möglich ; [[vengo.]]|komme ich", "[[Se {V:avessi} tempo,]]|nur gedacht ; [[ver{V:rei}.]]|würde ich kommen") + pers(sechs("parle", "parlerei parleresti parlerebbe parleremmo parlereste parlerebbero")),
-      bsp: `Se piove, resto qui. = Wenn es regnet, bleibe ich hier.
+    { id: "se", t: 4, name: "Wenn ich Zeit hätte", short: "[[se]] und [[-rei]]", sheet: "sentences", purpose: "Möglich oder nur gedacht?", rule: "Möglich: [[se]] und Gegenwart. Nur gedacht: [[se avessi]] und [[-rei]].",
+      table: table("wenn … ; dann …", "[[Se ho tempo,]]|möglich ; [[vengo.]]|komme ich", "[[Se {V:avessi} tempo,]]|nur gedacht ; [[ver{V:rei}.]]|würde ich kommen") + persons(six("parle", "parlerei parleresti parlerebbe parleremmo parlereste parlerebbero")),
+      examples: `Se piove, resto qui. = Wenn es regnet, bleibe ich hier.
         Mi {V:piacerebbe} partire. = Ich würde gern wegfahren.
         Se {V:fossi} ricco, non {V:lavorerei}. = Wenn ich reich wäre, würde ich nicht arbeiten.`,
-      deutsch: "[[-rei]] hängt am Stamm der Zukunft: [[sarò, sarei; avrò, avrei; potrò, potrei]]. Die gedachte Form hat [[-ss-]]: [[parlassi, avessi, dormissi]], und bei [[essere]]: [[fossi]]. Nach diesem [[se]] steht nie [[-rei]]. [[se]] heißt „falls“. Für „immer wenn“ und „sobald“ nimmst du [[quando]].",
-      woerter: "se = wenn, falls; restare = bleiben; ricco = reich; i soldi = Geld; potresti = könntest du; potrebbe = könnten Sie; mi piacerebbe = ich würde gern",
-      ueben: `Wenn ich Zeit habe, komme ich. | Se ___ tempo, vengo. | ho / avrei / avessi | Möglich: Gegenwart.
+      note: "[[-rei]] hängt am Stamm der Zukunft: [[sarò, sarei; avrò, avrei; potrò, potrei]]. Die gedachte Form hat [[-ss-]]: [[parlassi, avessi, dormissi]], und bei [[essere]]: [[fossi]]. Nach diesem [[se]] steht nie [[-rei]]. [[se]] heißt „falls“. Für „immer wenn“ und „sobald“ nimmst du [[quando]].",
+      words: "se = wenn, falls; restare = bleiben; ricco = reich; i soldi = Geld; potresti = könntest du; potrebbe = könnten Sie; mi piacerebbe = ich würde gern",
+      practice: `Wenn ich Zeit habe, komme ich. | Se ___ tempo, vengo. | ho / avrei / avessi | Möglich: Gegenwart.
         Wenn ich Zeit hätte, würde ich kommen. | Se ___ tempo, verrei. | avessi / avrei / ho | Nur gedacht: [[avessi]].
         Wenn ich Geld hätte, würde ich ein Haus kaufen. | Se avessi soldi, ___ una casa. | comprerei / comprassi / compro | Im anderen Teil: [[-rei]].
         Ich würde gern nach Rom fahren. | Mi ___ andare a Roma. | piacerebbe / piace / piacerei | „würde gern“: [[mi piacerebbe]].
@@ -502,8 +502,8 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
         Könntest du die Tür schließen? | ___ chiudere la porta? | Potresti / Puoi / Potrai | Höflich: [[potresti]].
         Was heißt das? | Lo farei. | Ich würde es machen. / Ich habe es gemacht. / Ich machte es immer. | [[-rei]]: würde.` },
   ].map(station),
-  // Verb, Stamm (leer = nichts hervorheben), dann sechs Formen: Gegenwart, Imperfekt, Zukunft, würde, Konjunktiv; dann Hilfsverb und dritte Form. Mit verbecc verglichen
-  formen: [
+  // verb, stem (empty = highlight nothing), then six forms: present, imperfect, future, conditional, subjunctive; then helper verb and past participle. Compared with verbecc
+  forms: [
     ["parlare", "parl", "parlo parli parla parliamo parlate parlano", "parlavo parlavi parlava parlavamo parlavate parlavano", "parlerò parlerai parlerà parleremo parlerete parleranno", "parlerei parleresti parlerebbe parleremmo parlereste parlerebbero", "parli parli parli parliamo parliate parlino", "avere", "parlato"],
     ["credere", "cred", "credo credi crede crediamo credete credono", "credevo credevi credeva credevamo credevate credevano", "crederò crederai crederà crederemo crederete crederanno", "crederei crederesti crederebbe crederemmo credereste crederebbero", "creda creda creda crediamo crediate credano", "avere", "creduto"],
     ["dormire", "dorm", "dormo dormi dorme dormiamo dormite dormono", "dormivo dormivi dormiva dormivamo dormivate dormivano", "dormirò dormirai dormirà dormiremo dormirete dormiranno", "dormirei dormiresti dormirebbe dormiremmo dormireste dormirebbero", "dorma dorma dorma dormiamo dormiate dormano", "avere", "dormito"],
@@ -517,30 +517,30 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
     ["volere", "", "voglio vuoi vuole vogliamo volete vogliono", "volevo volevi voleva volevamo volevate volevano", "vorrò vorrai vorrà vorremo vorrete vorranno", "vorrei vorresti vorrebbe vorremmo vorreste vorrebbero", "voglia voglia voglia vogliamo vogliate vogliano", "avere", "voluto"],
     ["dovere", "", "devo devi deve dobbiamo dovete devono", "dovevo dovevi doveva dovevamo dovevate dovevano", "dovrò dovrai dovrà dovremo dovrete dovranno", "dovrei dovresti dovrebbe dovremmo dovreste dovrebbero", "debba debba debba dobbiamo dobbiate debbano", "avere", "dovuto"],
   ],
-  freunde: ["[[caldo]] ; warm, heiß ; kalt", "[[burro]] ; Butter ; Esel", "[[la firma]] ; Unterschrift ; Firma", "[[la camera]] ; Zimmer ; Kamera", "[[il regalo]] ; Geschenk ; Regal", "[[la tasca]] ; Hosentasche ; Tasche", "[[la carta]] ; Papier, Karte ; Ticket", "[[alto]] ; hoch, groß ; alt", "[[la gara]] ; Wettkampf ; Garage", "[[la nonna]] ; Oma ; Nonne", "[[la cantina]] ; Keller ; Kantine"],
-  mitgedacht: ["[[Sono venti anni.]] ; [[{V:Ho} vent’anni.]]", "[[Sono fame.]] ; [[{V:Ho} fame.]]", "[[Mi piace caffè.]] ; [[Mi piace {V:il} caffè.]]", "[[mio libro]] ; [[{V:il} mio libro]]", "[[la mia sorella]] ; [[{V:mia} sorella]]", "[[Ho andato.]] ; [[{V:Sono} andato.]]", "[[Sono nuotato.]] ; [[{V:Ho} nuotato.]]", "[[Aspetto su Anna.]] ; [[Aspetto {V:Anna}.]]", "[[Vado a Italia.]] ; [[Vado {V:in} Italia.]]", "[[se avrei]] ; [[se {V:avessi}]]", "[[Parla più bene.]] ; [[Parla {V:meglio}.]]", "[[per io]] ; [[per {V:me}]]"],
-  // Formen für das Blatt Zeiten: Italienisch in der Ich-Form, dann Deutsch
-  zeitverben: [
+  falseFriends: ["[[caldo]] ; warm, heiß ; kalt", "[[burro]] ; Butter ; Esel", "[[la firma]] ; Unterschrift ; Firma", "[[la camera]] ; Zimmer ; Kamera", "[[il regalo]] ; Geschenk ; Regal", "[[la tasca]] ; Hosentasche ; Tasche", "[[la carta]] ; Papier, Karte ; Ticket", "[[alto]] ; hoch, groß ; alt", "[[la gara]] ; Wettkampf ; Garage", "[[la nonna]] ; Oma ; Nonne", "[[la cantina]] ; Keller ; Kantine"],
+  literal: ["[[Sono venti anni.]] ; [[{V:Ho} vent’anni.]]", "[[Sono fame.]] ; [[{V:Ho} fame.]]", "[[Mi piace caffè.]] ; [[Mi piace {V:il} caffè.]]", "[[mio libro]] ; [[{V:il} mio libro]]", "[[la mia sorella]] ; [[{V:mia} sorella]]", "[[Ho andato.]] ; [[{V:Sono} andato.]]", "[[Sono nuotato.]] ; [[{V:Ho} nuotato.]]", "[[Aspetto su Anna.]] ; [[Aspetto {V:Anna}.]]", "[[Vado a Italia.]] ; [[Vado {V:in} Italia.]]", "[[se avrei]] ; [[se {V:avessi}]]", "[[Parla più bene.]] ; [[Parla {V:meglio}.]]", "[[per io]] ; [[per {V:me}]]"],
+  // forms for the tenses sheet: Italian with io, then German
+  tenseVerbs: [
     ["parlare", "parlo", "parlando", "ho parlato", "parlavo", "avevo parlato", "parlerò", "parlerei", "sprechen", "ich spreche", "ich habe gesprochen", "ich sprach (früher, immer)", "ich hatte gesprochen", "ich werde sprechen", "ich würde sprechen"],
     ["finire", "finisco", "finendo", "ho finito", "finivo", "avevo finito", "finirò", "finirei", "beenden", "ich beende", "ich habe beendet", "ich beendete (früher, immer)", "ich hatte beendet", "ich werde beenden", "ich würde beenden"],
     ["andare", "vado", "andando", "sono andato", "andavo", "ero andato", "andrò", "andrei", "gehen", "ich gehe", "ich bin gegangen", "ich ging (früher, immer)", "ich war gegangen", "ich werde gehen", "ich würde gehen"],
   ],
-  blaetter: ({ G, A, blatt, chips, hin, saetze, liste, raster, personen, txt, ru, strahl, tab, tabArt, satz, wandel, zeilen, paar, verben, hoeren }) => {
-    const h = t => `<h2>${t}</h2>`, wl = s => liste(...zeilen(s).map(paar)), sz = s => saetze(...zeilen(s).map(paar)), t = (...x) => txt(x.join(""));
-    const zeit = (name, wann, bild, satz, de) => `<div class="fall"><i class="A"></i><div><h3>${name}</h3><p>${wann}</p>${txt(strahl(bild))}<p class="ru">${ru(satz)}</p><p class="leise">${de}</p></div></div>`;
-    const spricht = s => `<table class="wort">${verben(s).map(([w, l, d]) => `<tr><td>${ru(w)}<small>${d}</small></td><td><b>${l}</b></td><td>${hoeren(w)}</td></tr>`).join("")}</table>`;
-    const alles = s => s.split("\n").map(z => z.split(" ; ").map(x => x.trim() ? `[[${x}]]` : " ").join(" ; "));
-    const HILFE = { avere: ["ho", "hai", "ha", "abbiamo", "avete", "hanno"], essere: ["sono", "sei", "è", "siamo", "siete", "sono"] };
+  sheets: ({ G, A, sheet, chips, hint, sentences, list, grid, byPerson, text, foreign, timeline, table, styledTable, sentence, change, lines, pair, verbs, listen }) => {
+    const h = t => `<h2>${t}</h2>`, wordList = s => list(...lines(s).map(pair)), sentenceList = s => sentences(...lines(s).map(pair)), t = (...x) => text(x.join(""));
+    const tense = (name, when, drawing, sentence, de) => `<div class="case"><i class="A"></i><div><h3>${name}</h3><p>${when}</p>${text(timeline(drawing))}<p class="sample">${foreign(sentence)}</p><p class="quiet">${de}</p></div></div>`;
+    const soundTable = s => `<table class="words">${verbs(s).map(([w, l, d]) => `<tr><td>${foreign(w)}<small>${d}</small></td><td><b>${l}</b></td><td>${listen(w)}</td></tr>`).join("")}</table>`;
+    const finish = s => s.split("\n").map(z => z.split(" ; ").map(x => x.trim() ? `[[${x}]]` : " ").join(" ; "));
+    const HELPERS = { avere: ["ho", "hai", "ha", "abbiamo", "avete", "hanno"], essere: ["sono", "sei", "è", "siamo", "siete", "sono"] };
     return {
-      verben: ["Verbtabellen", () => { const v = G.formen[A.verb], [, stamm] = v, hilf = v[7], p = v[8], z = A.zeit, f = z === 1 ? HILFE[hilf].map((x, i) => `${x} {V:${hilf === "essere" ? p.slice(0, -1) + (i > 2 ? "i, -e" : "o, -a") : p}}`) : (s => stamm ? sechs(stamm, s) : s.split(" "))(v[[2, 0, 3, 4, 5, 6][z]]);
-        return blatt(h("Such dir ein Verb und eine Zeit aus"), chips("verb", G.formen.map(x => `[[${x[0]}]]`)), chips("zeit", ["Gegenwart", "Perfekt", "Imperfekt", "Zukunft", "würde", "Konjunktiv"]), personen(f))
-        + blatt(h("Die Endungen der Gegenwart"), t(tabArt("eng", " ; [[-are]] ; [[-ere]] ; [[-ire]] ; [[-isc-]]", ...alles("io ; -o ; -o ; -o ; -isco\ntu ; -i ; -i ; -i ; -isci\nlui, lei ; -a ; -e ; -e ; -isce\nnoi ; -iamo ; -iamo ; -iamo ; -iamo\nvoi ; -ate ; -ete ; -ite ; -ite\nloro ; -ano ; -ono ; -ono ; -iscono"))), hin("Mit [[-isc-]] gehen zum Beispiel [[finire, capire, preferire, pulire]] (putzen) und [[spedire]] (schicken)."))
-        + blatt(h("Die Betonung"), t(tab("", "[[pàrlo]] ; [[parliàmo]]", "[[pàrli]] ; [[parlàte]]", "[[pàrla]] ; [[pàrlano]]")), hin("Nur bei [[noi]] und [[voi]] rückt sie nach hinten. Die Striche hier zeigen nur die Betonung, geschrieben werden sie nicht."))
-        + blatt(h("Damit der Klang bleibt"), wl(`cercare, cerchi, cerchiamo = suchen
+      verbs: ["Verbtabellen", () => { const v = G.forms[A.verb], [, stem] = v, helper = v[7], p = v[8], z = A.tense, f = z === 1 ? HELPERS[helper].map((x, i) => `${x} {V:${helper === "essere" ? p.slice(0, -1) + (i > 2 ? "i, -e" : "o, -a") : p}}`) : (s => stem ? six(stem, s) : s.split(" "))(v[[2, 0, 3, 4, 5, 6][z]]);
+        return sheet(h("Such dir ein Verb und eine Zeit aus"), chips("verb", G.forms.map(x => `[[${x[0]}]]`)), chips("tense", ["Gegenwart", "Perfekt", "Imperfekt", "Zukunft", "würde", "Konjunktiv"]), byPerson(f))
+        + sheet(h("Die Endungen der Gegenwart"), t(styledTable("tight", " ; [[-are]] ; [[-ere]] ; [[-ire]] ; [[-isc-]]", ...finish("io ; -o ; -o ; -o ; -isco\ntu ; -i ; -i ; -i ; -isci\nlui, lei ; -a ; -e ; -e ; -isce\nnoi ; -iamo ; -iamo ; -iamo ; -iamo\nvoi ; -ate ; -ete ; -ite ; -ite\nloro ; -ano ; -ono ; -ono ; -iscono"))), hint("Mit [[-isc-]] gehen zum Beispiel [[finire, capire, preferire, pulire]] (putzen) und [[spedire]] (schicken)."))
+        + sheet(h("Die Betonung"), t(table("", "[[pàrlo]] ; [[parliàmo]]", "[[pàrli]] ; [[parlàte]]", "[[pàrla]] ; [[pàrlano]]")), hint("Nur bei [[noi]] und [[voi]] rückt sie nach hinten. Die Striche hier zeigen nur die Betonung, geschrieben werden sie nicht."))
+        + sheet(h("Damit der Klang bleibt"), wordList(`cercare, cerchi, cerchiamo = suchen
           pagare, paghi, paghiamo = zahlen
           mangiare, mangi, mangiamo = essen
-          cominciare, cominci, cominciamo = anfangen`), hin("Auf [[-care]] und [[-gare]] kommt vor i ein h dazu. Auf [[-ciare]] und [[-giare]] bleibt es bei einem i."))
-        + blatt(h("Noch mehr häufige"), wl(`sapere, so, sappiamo = wissen, können
+          cominciare, cominci, cominciamo = anfangen`), hint("Auf [[-care]] und [[-gare]] kommt vor i ein h dazu. Auf [[-ciare]] und [[-giare]] bleibt es bei einem i."))
+        + sheet(h("Noch mehr häufige"), wordList(`sapere, so, sappiamo = wissen, können
           dare, do, diamo = geben
           dire, dico, diciamo = sagen
           bere, bevo, beviamo = trinken
@@ -549,25 +549,25 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           tenere, tengo, teniamo = halten
           salire, salgo, saliamo = hinaufgehen, einsteigen
           scegliere, scelgo, scegliamo = wählen
-          sedersi, mi siedo, ci sediamo = sich setzen`), hin("[[sapere]] ist wissen und etwas gelernt haben: [[So nuotare]]. [[conoscere]] ist Menschen und Orte kennen.")); }],
-      zeiten: ["Die Zeiten", () => { const [g, pr, ger, pp, imp, pqp, fut, cond, , d1, d2, d3, d4, d5, d6] = G.zeitverben[A.zeitverb], hv = x => `{V:${x}}`; return blatt(h("Alle Zeiten an einem Verb"), chips("zeitverb", G.zeitverben.map(v => v[8])),
-        zeit("Gegenwart", "Jetzt, immer oder schon länger. Auch für Pläne", "d20-180", hv(pr), d1),
-        zeit("Gerade dabei", "Wenn du „gerade“ betonen willst", "w90-150", hv(`sto ${ger}`), `${d1} gerade`),
-        zeit("Perfekt", "Was passiert ist: heute, gestern, schon", "p50", hv(pp), d2),
-        zeit("Imperfekt", "Wie es war, was man immer tat", "w20-90", hv(imp), d3),
-        zeit("Vorvergangenheit", "War schon vor etwas anderem vorbei", "p30 p75", hv(pqp), d4),
-        zeit("Zukunft", "Versprechen, Vorhersagen, Vermutungen", "p160", hv(fut), d5 + "@will"),
-        zeit("Würde-Form", "Gedacht, höflich, gewünscht", "p160", hv(cond), d6))
-        + blatt(h("Welche Zeit? Die Signalwörter"), wl(`adesso = jetzt: Gegenwart
+          sedersi, mi siedo, ci sediamo = sich setzen`), hint("[[sapere]] ist wissen und etwas gelernt haben: [[So nuotare]]. [[conoscere]] ist Menschen und Orte kennen.")); }],
+      tenses: ["Die Zeiten", () => { const [g, pr, ger, pp, imp, pqp, fut, cond, , d1, d2, d3, d4, d5, d6] = G.tenseVerbs[A.tenseVerb], hv = x => `{V:${x}}`; return sheet(h("Alle Zeiten an einem Verb"), chips("tenseVerb", G.tenseVerbs.map(v => v[8])),
+        tense("Gegenwart", "Jetzt, immer oder schon länger. Auch für Pläne", "d20-180", hv(pr), d1),
+        tense("Gerade dabei", "Wenn du „gerade“ betonen willst", "w90-150", hv(`sto ${ger}`), `${d1} gerade`),
+        tense("Perfekt", "Was passiert ist: heute, gestern, schon", "p50", hv(pp), d2),
+        tense("Imperfekt", "Wie es war, was man immer tat", "w20-90", hv(imp), d3),
+        tense("Vorvergangenheit", "War schon vor etwas anderem vorbei", "p30 p75", hv(pqp), d4),
+        tense("Zukunft", "Versprechen, Vorhersagen, Vermutungen", "p160", hv(fut), d5 + "@will"),
+        tense("Würde-Form", "Gedacht, höflich, gewünscht", "p160", hv(cond), d6))
+        + sheet(h("Welche Zeit? Die Signalwörter"), wordList(`adesso = jetzt: Gegenwart
           ieri, all’improvviso, già = gestern, plötzlich, schon: Perfekt
           prima, ogni giorno = früher, jeden Tag: Imperfekt
-          più tardi, un giorno = später, eines Tages: Zukunft`), hin("Die Wörter helfen nur, es zählt der Sinn: [[Ieri faceva freddo]] (Hintergrund). [[Lavoro ogni giorno]] ist Gegenwart."))
-        + blatt(h("Seit, gerade, gleich"), sz(`Abito qui {V:da} due anni. = Ich wohne seit zwei Jahren hier.
+          più tardi, un giorno = später, eines Tages: Zukunft`), hint("Die Wörter helfen nur, es zählt der Sinn: [[Ieri faceva freddo]] (Hintergrund). [[Lavoro ogni giorno]] ist Gegenwart."))
+        + sheet(h("Seit, gerade, gleich"), sentenceList(`Abito qui {V:da} due anni. = Ich wohne seit zwei Jahren hier.
           Ho {V:appena} mangiato. = Ich habe gerade gegessen.
-          {V:Sto per} partire. = Ich gehe gleich.`), hin("Dauert etwas noch an, steht wie im Deutschen die Gegenwart."))
-        + blatt(h("In Büchern und im Süden"), hin("In Romanen, und im Süden auch beim Sprechen, steht oft eine eigene Form statt des Perfekts: [[parlò, fu, ebbe, fece]]. Du musst sie nur erkennen: er sprach, er war, er hatte, er machte.")); }],
-      alltag: ["Die wichtigsten Verben", () => blatt(h("Die fünf häufigsten"), t(tabArt("eng", " ; [[essere]] ; [[avere]]", ...alles("io ; sono ; ho\ntu ; sei ; hai\nlui, lei ; è ; ha\nnoi ; siamo ; abbiamo\nvoi ; siete ; avete\nloro ; sono ; hanno")), tabArt("eng", " ; [[andare]] ; [[fare]] ; [[stare]]", ...alles("io ; vado ; faccio ; sto\ntu ; vai ; fai ; stai\nlui, lei ; va ; fa ; sta\nnoi ; andiamo ; facciamo ; stiamo\nvoi ; andate ; fate ; state\nloro ; vanno ; fanno ; stanno"))))
-        + blatt(h("Mit avere, wo wir oft „sein“ sagen"), wl(`avere fame, sete = Hunger, Durst haben
+          {V:Sto per} partire. = Ich gehe gleich.`), hint("Dauert etwas noch an, steht wie im Deutschen die Gegenwart."))
+        + sheet(h("In Büchern und im Süden"), hint("In Romanen, und im Süden auch beim Sprechen, steht oft eine eigene Form statt des Perfekts: [[parlò, fu, ebbe, fece]]. Du musst sie nur erkennen: er sprach, er war, er hatte, er machte.")); }],
+      everyday: ["Die wichtigsten Verben", () => sheet(h("Die fünf häufigsten"), t(styledTable("tight", " ; [[essere]] ; [[avere]]", ...finish("io ; sono ; ho\ntu ; sei ; hai\nlui, lei ; è ; ha\nnoi ; siamo ; abbiamo\nvoi ; siete ; avete\nloro ; sono ; hanno")), styledTable("tight", " ; [[andare]] ; [[fare]] ; [[stare]]", ...finish("io ; vado ; faccio ; sto\ntu ; vai ; fai ; stai\nlui, lei ; va ; fa ; sta\nnoi ; andiamo ; facciamo ; stiamo\nvoi ; andate ; fate ; state\nloro ; vanno ; fanno ; stanno"))))
+        + sheet(h("Mit avere, wo wir oft „sein“ sagen"), wordList(`avere fame, sete = Hunger, Durst haben
           avere caldo, freddo = mir ist warm, kalt
           avere sonno = müde sein
           avere paura di = Angst haben vor
@@ -576,27 +576,27 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           avere voglia di = Lust haben auf
           avere mal di testa = Kopfschmerzen haben
           avere vent’anni = zwanzig sein`))
-        + blatt(h("essere oder stare?"), t(tab("[[essere]] ; [[stare]]", "[[Sono Anna.]]|Ich bin Anna. ; [[Sto bene.]]|Es geht mir gut.", "[[Sono a casa.]]|Ich bin zu Hause. ; [[Sto mangiando.]]|Ich esse gerade.", "[[Sono stanco.]]|Ich bin müde. ; [[Sto a casa.]]|Ich bleibe zu Hause.")), hin("Im Süden hört man [[stare]] auch für „sein“ an einem Ort."))
-        + blatt(h("Mit fare"), wl(`fare colazione = frühstücken
+        + sheet(h("essere oder stare?"), t(table("[[essere]] ; [[stare]]", "[[Sono Anna.]]|Ich bin Anna. ; [[Sto bene.]]|Es geht mir gut.", "[[Sono a casa.]]|Ich bin zu Hause. ; [[Sto mangiando.]]|Ich esse gerade.", "[[Sono stanco.]]|Ich bin müde. ; [[Sto a casa.]]|Ich bleibe zu Hause.")), hint("Im Süden hört man [[stare]] auch für „sein“ an einem Ort."))
+        + sheet(h("Mit fare"), wordList(`fare colazione = frühstücken
           fare la spesa = einkaufen
           fare una passeggiata = spazieren gehen
           fare una domanda = eine Frage stellen
           fa bello, fa freddo = es ist schön, es ist kalt (Wetter)
           fa lo stesso = das ist egal
           far riparare = reparieren lassen`))
-        + blatt(h("Mögen"), sz(`Mi {V:piace} il caffè. = Ich mag Kaffee.
+        + sheet(h("Mögen"), sentenceList(`Mi {V:piace} il caffè. = Ich mag Kaffee.
           Mi {V:piacciono} i cani. = Ich mag Hunde.
           Mi {V:è piaciuto} il film. = Der Film hat mir gefallen.
           {V:Preferisco} il tè. = Ich mag lieber Tee.
-          {V:Vorrei} un caffè. = Ich hätte gern einen Kaffee.`), hin("Zu Menschen: [[Ti amo]] sagt man in der Liebe, [[Ti voglio bene]] zu Familie und Freunden."))
-        + blatt(h("Können, müssen, sollen"), sz(`{V:Posso} venire. = Ich kann kommen.
+          {V:Vorrei} un caffè. = Ich hätte gern einen Kaffee.`), hint("Zu Menschen: [[Ti amo]] sagt man in der Liebe, [[Ti voglio bene]] zu Familie und Freunden."))
+        + sheet(h("Können, müssen, sollen"), sentenceList(`{V:Posso} venire. = Ich kann kommen.
           {V:So} nuotare. = Ich kann schwimmen. (gelernt)
           {V:Devo} partire. = Ich muss gehen.
           {V:Bisogna} pagare. = Man muss zahlen.
           {V:Dovresti} dormire. = Du solltest schlafen.
           {V:Si può} entrare? = Darf man hereinkommen?`))],
-      vergangen: ["Vergangenheit", () => blatt(h("Punkt oder Hintergrund?"), t(strahl("p50", "[[Ieri sono arrivato tardi.]] Gestern kam ich spät an."), strahl("w20-90", "[[Arrivavo sempre tardi.]] Ich kam immer spät."), strahl("w20-100 p60", "[[Dormivo quando sei arrivato.]] Ich schlief, als du kamst.")))
-        + blatt(h("avere oder essere?"), t(tab("[[avere]] ; [[essere]]", "die meisten Verben ; Kommen und Gehen, alle mit [[si]]", "[[ho mangiato]] ; [[sono venuto]]", "[[ho camminato]]|ich bin zu Fuß gegangen ; [[mi sono alzato]]|ich bin aufgestanden", "[[ho nuotato]]|ich bin geschwommen ; [[sono restato]]|ich bin geblieben")), wl(`andare, venire = gehen, kommen
+      past: ["Vergangenheit", () => sheet(h("Punkt oder Hintergrund?"), t(timeline("p50", "[[Ieri sono arrivato tardi.]] Gestern kam ich spät an."), timeline("w20-90", "[[Arrivavo sempre tardi.]] Ich kam immer spät."), timeline("w20-100 p60", "[[Dormivo quando sei arrivato.]] Ich schlief, als du kamst.")))
+        + sheet(h("avere oder essere?"), t(table("[[avere]] ; [[essere]]", "die meisten Verben ; Kommen und Gehen, alle mit [[si]]", "[[ho mangiato]] ; [[sono venuto]]", "[[ho camminato]]|ich bin zu Fuß gegangen ; [[mi sono alzato]]|ich bin aufgestanden", "[[ho nuotato]]|ich bin geschwommen ; [[sono restato]]|ich bin geblieben")), wordList(`andare, venire = gehen, kommen
           arrivare, partire = ankommen, weggehen
           entrare, uscire = hineingehen, hinausgehen
           salire, scendere = hinaufgehen, hinuntergehen
@@ -605,9 +605,9 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           tornare = zurückkehren
           diventare = werden
           essere, stare = sein, bleiben
-          piacere, costare = gefallen, kosten`), hin("Bei [[cominciare]] und [[finire]] kommt es darauf an: [[Il film è finito]] (der Film ist zu Ende), aber [[Ho finito il libro]]. [[potere, volere, dovere]] richten sich nach dem zweiten Verb: [[ho dovuto lavorare, sono dovuto partire]]."))
-        + blatt(h("Wann passt sich die dritte Form an?"), t(tab("", "mit [[essere]] ; [[Anna è venut{f:a}]]", "mit [[avere]] ; [[Anna ha mangiato]]", "[[avere]] nach [[lo, la, li, le]] ; [[l’ho vist{f:a}]]|ich habe sie gesehen")))
-        + blatt(h("Dritte Form: eigene Wege"), wl(`essere, stato = gewesen
+          piacere, costare = gefallen, kosten`), hint("Bei [[cominciare]] und [[finire]] kommt es darauf an: [[Il film è finito]] (der Film ist zu Ende), aber [[Ho finito il libro]]. [[potere, volere, dovere]] richten sich nach dem zweiten Verb: [[ho dovuto lavorare, sono dovuto partire]]."))
+        + sheet(h("Wann passt sich die dritte Form an?"), t(table("", "mit [[essere]] ; [[Anna è venut{f:a}]]", "mit [[avere]] ; [[Anna ha mangiato]]", "[[avere]] nach [[lo, la, li, le]] ; [[l’ho vist{f:a}]]|ich habe sie gesehen")))
+        + sheet(h("Dritte Form: eigene Wege"), wordList(`essere, stato = gewesen
           fare, fatto = gemacht
           dire, detto = gesagt
           scrivere, scritto = geschrieben
@@ -625,82 +625,82 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           rimanere, rimasto = geblieben
           venire, venuto = gekommen
           nascere, nato = geboren`))
-        + blatt(h("Das Imperfekt"), t(tabArt("eng", " ; [[parlare]] ; [[essere]]", ...alles("io ; parla{V:vo} ; {V:ero}\ntu ; parla{V:vi} ; {V:eri}\nlui, lei ; parla{V:va} ; {V:era}\nnoi ; parla{V:vamo} ; {V:eravamo}\nvoi ; parla{V:vate} ; {V:eravate}\nloro ; parla{V:vano} ; {V:erano}"))))
-        + blatt(h("Das Verb ändert seinen Sinn"), t(tab("Hintergrund ; Ereignis", "[[sapevo]]|ich wusste ; [[ho saputo]]|ich erfuhr", "[[conoscevo Anna]]|ich kannte Anna ; [[ho conosciuto Anna]]|ich lernte Anna kennen", "[[doveva venire]]|er sollte kommen ; [[è dovuto partire]]|er musste gehen")))],
-      konjunktiv: ["Der Konjunktiv", () => blatt(h("So entsteht er"), t(tabArt("eng", " ; [[parlare]] ; [[prendere]] ; [[finire]]", ...alles("io, tu, lui ; parl{V:i} ; prend{V:a} ; fin{V:isca}\nnoi ; parl{V:iamo} ; prend{V:iamo} ; fin{V:iamo}\nvoi ; parl{V:iate} ; prend{V:iate} ; fin{V:iate}\nloro ; parl{V:ino} ; prend{V:ano} ; fin{V:iscano}"))), hin("Bei [[noi]] sieht er aus wie die Gegenwart."))
-        + blatt(h("Eigene Formen"), t(tab("", ...alles("essere ; sia, siamo, siano\navere ; abbia, abbiamo, abbiano\nandare ; vada, andiamo, vadano\nfare ; faccia, facciamo, facciano\nstare ; stia, stiamo, stiano\nvenire ; venga, veniamo, vengano\npotere ; possa, possiamo, possano\ndovere ; debba, dobbiamo, debbano\nsapere ; sappia, sappiamo, sappiano"))))
-        + blatt(h("Wann du ihn brauchst"), hin("Nicht was ist, sondern was jemand will, fühlt, meint oder bezweifelt. Meist zwei Personen und [[che]] dazwischen."), sz(`Voglio che tu {V:venga}. = Ich will, dass du kommst. (Wunsch)
+        + sheet(h("Das Imperfekt"), t(styledTable("tight", " ; [[parlare]] ; [[essere]]", ...finish("io ; parla{V:vo} ; {V:ero}\ntu ; parla{V:vi} ; {V:eri}\nlui, lei ; parla{V:va} ; {V:era}\nnoi ; parla{V:vamo} ; {V:eravamo}\nvoi ; parla{V:vate} ; {V:eravate}\nloro ; parla{V:vano} ; {V:erano}"))))
+        + sheet(h("Das Verb ändert seinen Sinn"), t(table("Hintergrund ; Ereignis", "[[sapevo]]|ich wusste ; [[ho saputo]]|ich erfuhr", "[[conoscevo Anna]]|ich kannte Anna ; [[ho conosciuto Anna]]|ich lernte Anna kennen", "[[doveva venire]]|er sollte kommen ; [[è dovuto partire]]|er musste gehen")))],
+      subjunctive: ["Der Konjunktiv", () => sheet(h("So entsteht er"), t(styledTable("tight", " ; [[parlare]] ; [[prendere]] ; [[finire]]", ...finish("io, tu, lui ; parl{V:i} ; prend{V:a} ; fin{V:isca}\nnoi ; parl{V:iamo} ; prend{V:iamo} ; fin{V:iamo}\nvoi ; parl{V:iate} ; prend{V:iate} ; fin{V:iate}\nloro ; parl{V:ino} ; prend{V:ano} ; fin{V:iscano}"))), hint("Bei [[noi]] sieht er aus wie die Gegenwart."))
+        + sheet(h("Eigene Formen"), t(table("", ...finish("essere ; sia, siamo, siano\navere ; abbia, abbiamo, abbiano\nandare ; vada, andiamo, vadano\nfare ; faccia, facciamo, facciano\nstare ; stia, stiamo, stiano\nvenire ; venga, veniamo, vengano\npotere ; possa, possiamo, possano\ndovere ; debba, dobbiamo, debbano\nsapere ; sappia, sappiamo, sappiano"))))
+        + sheet(h("Wann du ihn brauchst"), hint("Nicht was ist, sondern was jemand will, fühlt, meint oder bezweifelt. Meist zwei Personen und [[che]] dazwischen."), sentenceList(`Voglio che tu {V:venga}. = Ich will, dass du kommst. (Wunsch)
           Bisogna che lui {V:parta}. = Er muss gehen. (nötig)
           Sono contento che lei {V:sia} qui. = Ich freue mich, dass sie da ist. (Gefühl)
           Penso che {V:sia} tardi. = Ich glaube, es ist spät. (Meinung)`))
-        + blatt(h("Immer nach diesen Wörtern"), wl(`perché = damit (nicht: weil)
+        + sheet(h("Immer nach diesen Wörtern"), wordList(`perché = damit (nicht: weil)
           prima che = bevor
           senza che = ohne dass
           sebbene = obwohl
-          a meno che = es sei denn`), hin("[[perché]] mit normaler Form ist „weil“, mit Konjunktiv „damit“. Nach [[anche se]] (obwohl, auch wenn) steht die normale Form: [[anche se {V:è} tardi]]. Nur gedacht: [[anche se {V:avessi} tempo]]."))
-        + blatt(h("Hier nicht"), t(tab("normale Form ; Konjunktiv", "[[so che {V:è} qui]] ; [[penso che {V:sia} qui]]", "[[è vero che {V:viene}]] ; [[è possibile che {V:venga}]]", "[[dopo che {V:è} partito]] ; [[prima che {V:parta}]]")), hin("Bei derselben Person nimmst du die Grundform: [[Voglio partire. Prima di partire …]] Beim Sprechen hört man nach [[penso che]] auch die normale Form."))
-        + blatt(h("Für nur Gedachtes"), t(tabArt("eng", " ; [[parlare]] ; [[avere]] ; [[essere]]", ...alles("io, tu ; parla{V:ssi} ; ave{V:ssi} ; {V:fossi}\nlui, lei ; parla{V:sse} ; ave{V:sse} ; {V:fosse}\nnoi ; parla{V:ssimo} ; ave{V:ssimo} ; {V:fossimo}\nvoi ; parla{V:ste} ; ave{V:ste} ; {V:foste}\nloro ; parla{V:ssero} ; ave{V:ssero} ; {V:fossero}"))), sz(`Se {V:avessi} tempo, verrei. = Wenn ich Zeit hätte, würde ich kommen.
+          a meno che = es sei denn`), hint("[[perché]] mit normaler Form ist „weil“, mit Konjunktiv „damit“. Nach [[anche se]] (obwohl, auch wenn) steht die normale Form: [[anche se {V:è} tardi]]. Nur gedacht: [[anche se {V:avessi} tempo]]."))
+        + sheet(h("Hier nicht"), t(table("normale Form ; Konjunktiv", "[[so che {V:è} qui]] ; [[penso che {V:sia} qui]]", "[[è vero che {V:viene}]] ; [[è possibile che {V:venga}]]", "[[dopo che {V:è} partito]] ; [[prima che {V:parta}]]")), hint("Bei derselben Person nimmst du die Grundform: [[Voglio partire. Prima di partire …]] Beim Sprechen hört man nach [[penso che]] auch die normale Form."))
+        + sheet(h("Für nur Gedachtes"), t(styledTable("tight", " ; [[parlare]] ; [[avere]] ; [[essere]]", ...finish("io, tu ; parla{V:ssi} ; ave{V:ssi} ; {V:fossi}\nlui, lei ; parla{V:sse} ; ave{V:sse} ; {V:fosse}\nnoi ; parla{V:ssimo} ; ave{V:ssimo} ; {V:fossimo}\nvoi ; parla{V:ste} ; ave{V:ste} ; {V:foste}\nloro ; parla{V:ssero} ; ave{V:ssero} ; {V:fossero}"))), sentenceList(`Se {V:avessi} tempo, verrei. = Wenn ich Zeit hätte, würde ich kommen.
           Vorrei che tu {V:venissi}. = Ich hätte gern, dass du kommst.`))],
-      befehl: ["Auffordern", () => blatt(h("Ja und nein"), t(tabArt("erste eng", " ; [[parlare]] ; [[prendere]] ; [[finire]]", "du ; [[Parl{V:a}!]] ; [[Prend{V:i}!]] ; [[Fin{V:isci}!]]", "Sie ; [[Parl{V:i}!]] ; [[Prend{V:a}!]] ; [[Fin{V:isca}!]]", "ihr ; [[Parl{V:ate}!]] ; [[Prend{V:ete}!]] ; [[Fin{V:ite}!]]", "wir@auffordern ; [[Parl{V:iamo}!]] ; [[Prend{V:iamo}!]] ; [[Fin{V:iamo}!]]", "nicht (du) ; [[Non parlare!]] ; [[Non prendere!]] ; [[Non finire!]]")), hin("Bei „Sie, ihr, wir“ stellst du bei Nein nur [[non]] davor: [[Non parlate!]]"))
-        + blatt(h("Eigene Formen"), t(tab(" ; du ; Sie", ...alles("essere ; sii ; sia\navere ; abbi ; abbia\nandare ; va’ ; vada\nfare ; fa’ ; faccia\ndire ; di’ ; dica\ndare ; da’ ; dia\nstare ; sta’ ; stia"))), hin("Statt [[va’, fa’, da’, sta’]] sagt man auch [[vai, fai, dai, stai]]."))
-        + blatt(h("Mit mir, es, ihm"), sz(`Da{V:mmelo}! = Gib es mir!
+      commands: ["Auffordern", () => sheet(h("Ja und nein"), t(styledTable("row-heads tight", " ; [[parlare]] ; [[prendere]] ; [[finire]]", "du ; [[Parl{V:a}!]] ; [[Prend{V:i}!]] ; [[Fin{V:isci}!]]", "Sie ; [[Parl{V:i}!]] ; [[Prend{V:a}!]] ; [[Fin{V:isca}!]]", "ihr ; [[Parl{V:ate}!]] ; [[Prend{V:ete}!]] ; [[Fin{V:ite}!]]", "wir@auffordern ; [[Parl{V:iamo}!]] ; [[Prend{V:iamo}!]] ; [[Fin{V:iamo}!]]", "nicht (du) ; [[Non parlare!]] ; [[Non prendere!]] ; [[Non finire!]]")), hint("Bei „Sie, ihr, wir“ stellst du bei Nein nur [[non]] davor: [[Non parlate!]]"))
+        + sheet(h("Eigene Formen"), t(table(" ; du ; Sie", ...finish("essere ; sii ; sia\navere ; abbi ; abbia\nandare ; va’ ; vada\nfare ; fa’ ; faccia\ndire ; di’ ; dica\ndare ; da’ ; dia\nstare ; sta’ ; stia"))), hint("Statt [[va’, fa’, da’, sta’]] sagt man auch [[vai, fai, dai, stai]]."))
+        + sheet(h("Mit mir, es, ihm"), sentenceList(`Da{V:mmelo}! = Gib es mir!
           Non dar{V:melo}! = Gib es mir nicht!
           Siedi{V:ti}! = Setz dich!
           {V:Si} accomodi! = Setzen Sie sich!
-          Guarda{V:lo}! = Schau ihn an!`), hin("Bei „du, ihr, wir“ hängen sie hinten dran, bei „Sie“ stehen sie davor. Nach den kurzen Formen verdoppelt sich der Anfang: [[dimmi, dammi, fallo]], nur bei [[gli]] nicht: [[digli]]."))
-        + blatt(h("Höflicher bitten"), sz(`{V:Potrebbe} ripetere? = Könnten Sie das wiederholen?
+          Guarda{V:lo}! = Schau ihn an!`), hint("Bei „du, ihr, wir“ hängen sie hinten dran, bei „Sie“ stehen sie davor. Nach den kurzen Formen verdoppelt sich der Anfang: [[dimmi, dammi, fallo]], nur bei [[gli]] nicht: [[digli]]."))
+        + sheet(h("Höflicher bitten"), sentenceList(`{V:Potrebbe} ripetere? = Könnten Sie das wiederholen?
           {V:Puoi} aiutarmi? = Kannst du mir helfen?
           {V:Vorrei} un tavolo per due. = Ich hätte gern einen Tisch für zwei.
-          Il conto, {V:per favore}. = Die Rechnung, bitte.`), hin("„Bitte“ beim Fragen ist [[per favore]], als Antwort auf „danke“ ist es [[prego]]."))],
-      nomen: ["Nomen und Artikel", () => blatt(h("Die Artikel"), t(tab(" ; eins ; viele", "er ; [[{m:il} libro]] ; [[{m:i} libri]]", "er, z oder s mit Konsonant ; [[{m:lo} zio]] ; [[{m:gli} zii]]", "er, vor Vokal ; [[{m:l’}amico]] ; [[{m:gli} amici]]", "sie ; [[{f:la} casa]] ; [[{f:le} case]]", "sie, vor Vokal ; [[{f:l’}amica]] ; [[{f:le} amiche]]")), hin("„Ein“ ist männlich [[un]], auch vor Vokal: [[un amico]]. Vor z oder s mit Konsonant [[uno]]. Weiblich [[una]], vor Vokal [[un’]]."))
-        + blatt(h("Etwas, einige"), sz(`Vorrei {V:del} pane. = Ich hätte gern etwas Brot.
+          Il conto, {V:per favore}. = Die Rechnung, bitte.`), hint("„Bitte“ beim Fragen ist [[per favore]], als Antwort auf „danke“ ist es [[prego]]."))],
+      nouns: ["Nomen und Artikel", () => sheet(h("Die Artikel"), t(table(" ; eins ; viele", "er ; [[{m:il} libro]] ; [[{m:i} libri]]", "er, z oder s mit Konsonant ; [[{m:lo} zio]] ; [[{m:gli} zii]]", "er, vor Vokal ; [[{m:l’}amico]] ; [[{m:gli} amici]]", "sie ; [[{f:la} casa]] ; [[{f:le} case]]", "sie, vor Vokal ; [[{f:l’}amica]] ; [[{f:le} amiche]]")), hint("„Ein“ ist männlich [[un]], auch vor Vokal: [[un amico]]. Vor z oder s mit Konsonant [[uno]]. Weiblich [[una]], vor Vokal [[un’]]."))
+        + sheet(h("Etwas, einige"), sentenceList(`Vorrei {V:del} pane. = Ich hätte gern etwas Brot.
           Ho {V:dei} libri. = Ich habe ein paar Bücher.
-          Non ho pane. = Ich habe kein Brot.`), hin("[[del, della, dei]] kannst du auch weglassen: [[Compro pane]]. Mit Nein lässt du es weg."))
-        + blatt(h("Verschmelzen"), t(tabArt("eng", " ; [[il]] ; [[lo]] ; [[la]] ; [[i]] ; [[gli]] ; [[le]]", ...alles("a ; al ; allo ; alla ; ai ; agli ; alle\ndi ; del ; dello ; della ; dei ; degli ; delle\nda ; dal ; dallo ; dalla ; dai ; dagli ; dalle\nin ; nel ; nello ; nella ; nei ; negli ; nelle\nsu ; sul ; sullo ; sulla ; sui ; sugli ; sulle"))), hin("Vor Vokal: [[all’, dell’, dall’, nell’, sull’]]. [[con]] und [[per]] bleiben meist getrennt: [[con il treno]]."))
-        + blatt(h("Männlich oder weiblich?"), t(tab("m:meist männlich ; f:meist weiblich", "[[-o]]: [[il libro]] ; [[-a]]: [[la casa]]", "[[-ore]]: [[il colore]] ; [[-zione, -sione]]: [[la stazione]]", "[[-ema, -amma]]: [[il problema, il programma]] ; [[-tà]]: [[la città]]", "[[-ale]]: [[il giornale]] ; [[-tudine]]: [[l’abitudine]]")), hin("Lern als Ausnahmen: [[la mano, la foto, la moto, l’auto (f)]]."))
-        + blatt(h("Mehrzahl"), t(wandel("il libro ; i libr{V:i} ; Buch", "la casa ; le cas{V:e} ; Haus", "la chiave ; le chiav{V:i} ; Schlüssel", "il problema ; i problem{V:i} ; Problem", "l’amica ; le amic{V:he} ; Freundin", "l’amico ; gli amic{V:i} ; Freund", "l’uovo ; le uov{V:a} ; Ei", "l’uomo ; gli uom{V:ini} ; Mann", "la città ; le città ; Stadt", "il film ; i film ; Film")), hin("Weibliche auf [[-ca, -ga]] bekommen immer [[-che, -ghe]]. Bei [[-co]] gibt es beides: [[amici]], aber [[tedeschi]] (Deutsche)."))
-        + blatt(h("Mit Artikel, anders als im Deutschen"), sz(`Mi piace {V:il} caffè. = Ich mag Kaffee.
+          Non ho pane. = Ich habe kein Brot.`), hint("[[del, della, dei]] kannst du auch weglassen: [[Compro pane]]. Mit Nein lässt du es weg."))
+        + sheet(h("Verschmelzen"), t(styledTable("tight", " ; [[il]] ; [[lo]] ; [[la]] ; [[i]] ; [[gli]] ; [[le]]", ...finish("a ; al ; allo ; alla ; ai ; agli ; alle\ndi ; del ; dello ; della ; dei ; degli ; delle\nda ; dal ; dallo ; dalla ; dai ; dagli ; dalle\nin ; nel ; nello ; nella ; nei ; negli ; nelle\nsu ; sul ; sullo ; sulla ; sui ; sugli ; sulle"))), hint("Vor Vokal: [[all’, dell’, dall’, nell’, sull’]]. [[con]] und [[per]] bleiben meist getrennt: [[con il treno]]."))
+        + sheet(h("Männlich oder weiblich?"), t(table("m:meist männlich ; f:meist weiblich", "[[-o]]: [[il libro]] ; [[-a]]: [[la casa]]", "[[-ore]]: [[il colore]] ; [[-zione, -sione]]: [[la stazione]]", "[[-ema, -amma]]: [[il problema, il programma]] ; [[-tà]]: [[la città]]", "[[-ale]]: [[il giornale]] ; [[-tudine]]: [[l’abitudine]]")), hint("Lern als Ausnahmen: [[la mano, la foto, la moto, l’auto (f)]]."))
+        + sheet(h("Mehrzahl"), t(change("il libro ; i libr{V:i} ; Buch", "la casa ; le cas{V:e} ; Haus", "la chiave ; le chiav{V:i} ; Schlüssel", "il problema ; i problem{V:i} ; Problem", "l’amica ; le amic{V:he} ; Freundin", "l’amico ; gli amic{V:i} ; Freund", "l’uovo ; le uov{V:a} ; Ei", "l’uomo ; gli uom{V:ini} ; Mann", "la città ; le città ; Stadt", "il film ; i film ; Film")), hint("Weibliche auf [[-ca, -ga]] bekommen immer [[-che, -ghe]]. Bei [[-co]] gibt es beides: [[amici]], aber [[tedeschi]] (Deutsche)."))
+        + sheet(h("Mit Artikel, anders als im Deutschen"), sentenceList(`Mi piace {V:il} caffè. = Ich mag Kaffee.
           {V:La} vita è bella. = Das Leben ist schön.
           {V:L’}Italia è bella. = Italien ist schön.
           {V:Il} lunedì lavoro. = Montags arbeite ich.
-          Ha {V:gli} occhi blu. = Er hat blaue Augen.`), hin("Ohne [[il]] ist es ein einzelner Tag: [[Lunedì lavoro]] (am Montag)."))
-        + blatt(h("Von, aus, wessen"), sz(`la macchina {V:di} Anna = Annas Auto
+          Ha {V:gli} occhi blu. = Er hat blaue Augen.`), hint("Ohne [[il]] ist es ein einzelner Tag: [[Lunedì lavoro]] (am Montag)."))
+        + sheet(h("Von, aus, wessen"), sentenceList(`la macchina {V:di} Anna = Annas Auto
           un bicchiere {V:d’}acqua = ein Glas Wasser
           un tavolo {V:di} legno = ein Holztisch
-          gli occhiali {V:da} sole = die Sonnenbrille`), hin("Zusammengesetzte Wörter löst man auf, von hinten nach vorn."))],
-      adjektive: ["Adjektive und Adverbien", () => blatt(h("Endungen"), t(tab(" ; m:er ; f:sie", "eins ; [[ross{m:o}]] ; [[ross{f:a}]]", "viele ; [[ross{m:i}]] ; [[ross{f:e}]]", "eins ; [[grand{m:e}]] ; [[grand{f:e}]]", "viele ; [[grand{m:i}]] ; [[grand{f:i}]]")), hin("Nie ändern sich [[blu, rosa, viola]]. Mit h: [[bianco, bianchi, bianca, bianche; lungo, lunghi]]."))
-        + blatt(h("Davor oder dahinter?"), hin("Die meisten stehen dahinter, Farben und Länder immer. Davor stehen oft kurze, häufige: [[bello, buono, brutto, grande, piccolo, vecchio, nuovo]]."), t(tab("davor ; dahinter", "[[un vecchio amico]]|ein alter Freund (schon lange) ; [[un amico vecchio]]|ein alter Freund (an Jahren)", "[[un grande uomo]]|ein bedeutender Mann ; [[un uomo grande]]|ein großer Mann", "[[un pover’uomo]]|ein armer Kerl ; [[un uomo povero]]|ein Mann ohne Geld")))
-        + blatt(h("bello und buono vor dem Nomen"), t(tab(" ; [[bello]] ; [[buono]]", "[[libro]] ; [[un bel libro]] ; [[un buon libro]]", "[[amico]] ; [[un bell’amico]] ; [[un buon amico]]", "[[studente]] ; [[un bello studente]] ; [[un buono studente]]", "[[casa]] ; [[una bella casa]] ; [[una buona casa]]", "[[libri]] ; [[bei libri]] ; [[buoni libri]]")), hin("[[bello]] richtet sich nach [[il, lo, la]], [[buono]] nach [[un, uno, una]]."))
-        + blatt(h("Vergleichen"), t(tab("", "[[più caro di]]|teurer als ; [[il più caro]]|der teuerste", "[[meno caro di]]|weniger teuer als ; [[il meno caro]]|der billigste", "[[caro come]]|so teuer wie ; [[migliore, meglio]]|besser", "[[peggiore, peggio]]|schlechter ; [[carissimo]]|sehr, sehr teuer")), sz(`Ho {V:tanto} lavoro {V:quanto} te. = Ich habe so viel Arbeit wie du.
+          gli occhiali {V:da} sole = die Sonnenbrille`), hint("Zusammengesetzte Wörter löst man auf, von hinten nach vorn."))],
+      adjectives: ["Adjektive und Adverbien", () => sheet(h("Endungen"), t(table(" ; m:er ; f:sie", "eins ; [[ross{m:o}]] ; [[ross{f:a}]]", "viele ; [[ross{m:i}]] ; [[ross{f:e}]]", "eins ; [[grand{m:e}]] ; [[grand{f:e}]]", "viele ; [[grand{m:i}]] ; [[grand{f:i}]]")), hint("Nie ändern sich [[blu, rosa, viola]]. Mit h: [[bianco, bianchi, bianca, bianche; lungo, lunghi]]."))
+        + sheet(h("Davor oder dahinter?"), hint("Die meisten stehen dahinter, Farben und Länder immer. Davor stehen oft kurze, häufige: [[bello, buono, brutto, grande, piccolo, vecchio, nuovo]]."), t(table("davor ; dahinter", "[[un vecchio amico]]|ein alter Freund (schon lange) ; [[un amico vecchio]]|ein alter Freund (an Jahren)", "[[un grande uomo]]|ein bedeutender Mann ; [[un uomo grande]]|ein großer Mann", "[[un pover’uomo]]|ein armer Kerl ; [[un uomo povero]]|ein Mann ohne Geld")))
+        + sheet(h("bello und buono vor dem Nomen"), t(table(" ; [[bello]] ; [[buono]]", "[[libro]] ; [[un bel libro]] ; [[un buon libro]]", "[[amico]] ; [[un bell’amico]] ; [[un buon amico]]", "[[studente]] ; [[un bello studente]] ; [[un buono studente]]", "[[casa]] ; [[una bella casa]] ; [[una buona casa]]", "[[libri]] ; [[bei libri]] ; [[buoni libri]]")), hint("[[bello]] richtet sich nach [[il, lo, la]], [[buono]] nach [[un, uno, una]]."))
+        + sheet(h("Vergleichen"), t(table("", "[[più caro di]]|teurer als ; [[il più caro]]|der teuerste", "[[meno caro di]]|weniger teuer als ; [[il meno caro]]|der billigste", "[[caro come]]|so teuer wie ; [[migliore, meglio]]|besser", "[[peggiore, peggio]]|schlechter ; [[carissimo]]|sehr, sehr teuer")), sentenceList(`Ho {V:tanto} lavoro {V:quanto} te. = Ich habe so viel Arbeit wie du.
           È la città più bella {V:d’}Italia. = Es ist die schönste Stadt Italiens.
           Mi piace {V:più} il vino {V:che} l’acqua. = Ich mag Wein lieber als Wasser.
           {V:sempre più} caro = immer teurer`))
-        + blatt(h("Wie tut man es?"), t(tab("Wie ist es? ; Wie tut man es?", "[[lenta]]|langsam ; [[lenta{V:mente}]]", "[[facile]]|leicht, einfach ; [[facil{V:mente}]]", "[[buono]]|gut@adjektiv ; [[bene]]|gut", "[[cattivo]]|schlecht ; [[male]]|schlecht@adverb", "[[veloce]]|schnell ; [[velocemente, in fretta]]|schnell")), hin("[[-mente]] kommt an die weibliche Form. Nach [[-le]] und [[-re]] fällt das e weg."))
-        + blatt(h("Sehr, viel, zu viel"), sz(`{V:molto} caro = sehr teuer
+        + sheet(h("Wie tut man es?"), t(table("Wie ist es? ; Wie tut man es?", "[[lenta]]|langsam ; [[lenta{V:mente}]]", "[[facile]]|leicht, einfach ; [[facil{V:mente}]]", "[[buono]]|gut@adjektiv ; [[bene]]|gut", "[[cattivo]]|schlecht ; [[male]]|schlecht@adverb", "[[veloce]]|schnell ; [[velocemente, in fretta]]|schnell")), hint("[[-mente]] kommt an die weibliche Form. Nach [[-le]] und [[-re]] fällt das e weg."))
+        + sheet(h("Sehr, viel, zu viel"), sentenceList(`{V:molto} caro = sehr teuer
           {V:molta} acqua = viel Wasser
           {V:troppo} caro = zu teuer
           {V:troppo} sale = zu viel Salz
           {V:abbastanza} grande = groß genug, ziemlich groß
           {V:un po’ di} latte = ein bisschen Milch
-          {V:poco} tempo = wenig Zeit`), hin("Vor einem Nomen passen sich [[molto, troppo, poco]] an, vor einem Adjektiv nicht: [[molte case, molto belle]].")) + blatt(h("Dieser und welcher"), t(tab(" ; m:er ; f:sie", "dieser ; [[questo, questi]] ; [[questa, queste]]", "der da ; [[quel, quei]] ; [[quella, quelle]]", "welcher? ; [[quale, quali]] ; [[quale, quali]]", "alle ; [[tutti i libri]] ; [[tutte le case]]")), hin("[[quello]] geht wie der Artikel: [[quel libro, quello zio, quell’amico, quegli amici]]."))],
-      pronomen: ["Pronomen", () => blatt(h("Ich, mich, mir"), t(tabArt("eng", "wer? ; wen? ; wem? ; nach per, con", ...alles("io ; mi ; mi ; me\ntu ; ti ; ti ; te\nlui ; lo ; gli ; lui\nlei ; la ; le ; lei\nLei ; La ; Le ; Lei\nnoi ; ci ; ci ; noi\nvoi ; vi ; vi ; voi\nloro ; li, le ; gli ; loro"))), hin("[[Lei]] mit großem L ist das höfliche „Sie“. Für „ihnen“ schreibt man förmlich auch [[loro]] hinter das Verb: [[Scrivo loro]]."))
-        + blatt(h("Zwei zusammen"), t(tab(" ; [[lo]] ; [[la]] ; [[li]] ; [[le]] ; [[ne]]", ...alles("mi ; me lo ; me la ; me li ; me le ; me ne\nti ; te lo ; te la ; te li ; te le ; te ne\ngli, le ; glielo ; gliela ; glieli ; gliele ; gliene\nci ; ce lo ; ce la ; ce li ; ce le ; ce ne\nvi ; ve lo ; ve la ; ve li ; ve le ; ve ne"))), hin("Erst wem, dann was: [[Me lo dai?]] (Gibst du es mir?) An der Grundform hängen beide hinten dran: [[Puoi darmelo?]]"))
-        + blatt(h("Mein, dein, meins"), t(tab(" ; m:il ; f:la ; m:i ; f:le", ...alles("io ; mio ; mia ; miei ; mie\ntu ; tuo ; tua ; tuoi ; tue\nlui, lei ; suo ; sua ; suoi ; sue\nnoi ; nostro ; nostra ; nostri ; nostre\nvoi ; vostro ; vostra ; vostri ; vostre\nloro ; loro ; loro ; loro ; loro"))), sz(`È {V:mio}. = Das gehört mir.
+          {V:poco} tempo = wenig Zeit`), hint("Vor einem Nomen passen sich [[molto, troppo, poco]] an, vor einem Adjektiv nicht: [[molte case, molto belle]].")) + sheet(h("Dieser und welcher"), t(table(" ; m:er ; f:sie", "dieser ; [[questo, questi]] ; [[questa, queste]]", "der da ; [[quel, quei]] ; [[quella, quelle]]", "welcher? ; [[quale, quali]] ; [[quale, quali]]", "alle ; [[tutti i libri]] ; [[tutte le case]]")), hint("[[quello]] geht wie der Artikel: [[quel libro, quello zio, quell’amico, quegli amici]]."))],
+      pronouns: ["Pronomen", () => sheet(h("Ich, mich, mir"), t(styledTable("tight", "wer? ; wen? ; wem? ; nach per, con", ...finish("io ; mi ; mi ; me\ntu ; ti ; ti ; te\nlui ; lo ; gli ; lui\nlei ; la ; le ; lei\nLei ; La ; Le ; Lei\nnoi ; ci ; ci ; noi\nvoi ; vi ; vi ; voi\nloro ; li, le ; gli ; loro"))), hint("[[Lei]] mit großem L ist das höfliche „Sie“. Für „ihnen“ schreibt man förmlich auch [[loro]] hinter das Verb: [[Scrivo loro]]."))
+        + sheet(h("Zwei zusammen"), t(table(" ; [[lo]] ; [[la]] ; [[li]] ; [[le]] ; [[ne]]", ...finish("mi ; me lo ; me la ; me li ; me le ; me ne\nti ; te lo ; te la ; te li ; te le ; te ne\ngli, le ; glielo ; gliela ; glieli ; gliele ; gliene\nci ; ce lo ; ce la ; ce li ; ce le ; ce ne\nvi ; ve lo ; ve la ; ve li ; ve le ; ve ne"))), hint("Erst wem, dann was: [[Me lo dai?]] (Gibst du es mir?) An der Grundform hängen beide hinten dran: [[Puoi darmelo?]]"))
+        + sheet(h("Mein, dein, meins"), t(table(" ; m:il ; f:la ; m:i ; f:le", ...finish("io ; mio ; mia ; miei ; mie\ntu ; tuo ; tua ; tuoi ; tue\nlui, lei ; suo ; sua ; suoi ; sue\nnoi ; nostro ; nostra ; nostri ; nostre\nvoi ; vostro ; vostra ; vostri ; vostre\nloro ; loro ; loro ; loro ; loro"))), sentenceList(`È {V:mio}. = Das gehört mir.
           un {V:mio} amico = ein Freund von mir
-          a casa {V:mia} = bei mir zu Hause`), hin("Ohne Artikel: ein einzelnes Familienmitglied, [[mia madre]]. Mit Artikel: mehrere, [[loro]], und Koseformen wie [[la mia mamma]]."))
-        + blatt(h("Sich"), wl(`alzarsi = aufstehen
+          a casa {V:mia} = bei mir zu Hause`), hint("Ohne Artikel: ein einzelnes Familienmitglied, [[mia madre]]. Mit Artikel: mehrere, [[loro]], und Koseformen wie [[la mia mamma]]."))
+        + sheet(h("Sich"), wordList(`alzarsi = aufstehen
           chiamarsi = heißen
           sedersi, mi siedo = sich setzen
           ricordarsi di = sich erinnern an
           sbrigarsi = sich beeilen
           andarsene, me ne vado = weggehen
           sposarsi = heiraten`))
-        + blatt(h("ci und ne"), sz(`{V:Ci} penso. = Ich denke daran.
+        + sheet(h("ci und ne"), sentenceList(`{V:Ci} penso. = Ich denke daran.
           {V:Ne} ho bisogno. = Ich brauche es.
           {V:Ce ne} sono tre. = Es gibt drei davon.
           Non {V:ci} credo. = Das glaube ich nicht.
-          {V:Ci} vuole un’ora. = Es dauert eine Stunde.`), hin("[[ci]] für [[a]] und Orte, [[ne]] für [[di]] und Mengen."))
-        + blatt(h("Man, jemand, nichts"), wl(`si = man
+          {V:Ci} vuole un’ora. = Es dauert eine Stunde.`), hint("[[ci]] für [[a]] und Orte, [[ne]] für [[di]] und Mengen."))
+        + sheet(h("Man, jemand, nichts"), wordList(`si = man
           qualcuno, nessuno = jemand, niemand
           qualcosa, niente = etwas, nichts
           qualche, alcuni = einige
@@ -708,9 +708,9 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           tutto, tutti = alles, alle
           un altro = ein anderer
           lo stesso = derselbe
-          questo, quello = dieses, das da`), hin("[[qualche]] und [[ogni]] stehen mit der Einzahl: [[qualche libro]] (ein paar Bücher), [[ogni giorno]]."))],
-      praep: ["Präpositionen", () => blatt(h("Städte und Länder"), t(tab(" ; in, nach ; aus", "Stadt ; [[a Roma]] ; [[da Roma]]", "Land ; [[in Italia]] ; [[dall’Italia]]", "Mehrzahl ; [[negli Stati Uniti]] ; [[dagli Stati Uniti]]", "Mensch ; [[da Anna]] ; [[da Anna]]")))
-        + blatt(h("Die häufigsten"), wl(`a = in, nach, um (Uhrzeit)
+          questo, quello = dieses, das da`), hint("[[qualche]] und [[ogni]] stehen mit der Einzahl: [[qualche libro]] (ein paar Bücher), [[ogni giorno]]."))],
+      prepositions: ["Präpositionen", () => sheet(h("Städte und Länder"), t(table(" ; in, nach ; aus", "Stadt ; [[a Roma]] ; [[da Roma]]", "Land ; [[in Italia]] ; [[dall’Italia]]", "Mehrzahl ; [[negli Stati Uniti]] ; [[dagli Stati Uniti]]", "Mensch ; [[da Anna]] ; [[da Anna]]")))
+        + sheet(h("Die häufigsten"), wordList(`a = in, nach, um (Uhrzeit)
           di = von, aus
           da = von, aus, bei, seit
           in = in, mit (Verkehrsmittel)
@@ -720,7 +720,7 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           tra, fra = zwischen, in (Zeit)
           verso = in Richtung, gegen (Uhrzeit)
           contro = gegen`))
-        + blatt(h("Wo genau?"), wl(`davanti a = vor (Ort)
+        + sheet(h("Wo genau?"), wordList(`davanti a = vor (Ort)
           dietro = hinter
           sotto, sopra = unter, über
           accanto a = neben
@@ -730,7 +730,7 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           a destra, a sinistra = rechts, links
           sempre dritto = geradeaus
           fino a = bis@ort`))
-        + blatt(h("Zeit@blatt"), wl(`alle tre = um drei
+        + sheet(h("Zeit@blatt"), wordList(`alle tre = um drei
           lunedì = am Montag
           a maggio, nel 2020 = im Mai, 2020
           in estate, in primavera = im Sommer, im Frühling
@@ -740,14 +740,14 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           da due anni = seit zwei Jahren
           due anni fa = vor zwei Jahren
           tra due anni = in zwei Jahren
-          in due ore = innerhalb von zwei Stunden`), hin("[[tra due ore]] ist der Zeitpunkt, [[in due ore]] die Dauer, die etwas braucht."))
-        + blatt(h("Verkehrsmittel"), wl(`in macchina, in treno = mit dem Auto, mit dem Zug
+          in due ore = innerhalb von zwei Stunden`), hint("[[tra due ore]] ist der Zeitpunkt, [[in due ore]] die Dauer, die etwas braucht."))
+        + sheet(h("Verkehrsmittel"), wordList(`in macchina, in treno = mit dem Auto, mit dem Zug
           a piedi, in bicicletta = zu Fuß, mit dem Fahrrad`))
-        + blatt(h("Verb und Grundform"), t(tab("ohne etwas ; mit [[a]] ; mit [[di]]", "[[voglio partire]] ; [[comincio {V:a} leggere]]|anfangen ; [[cerco {V:di} leggere]]|versuchen", "[[posso partire]] ; [[imparo {V:a} leggere]]|lernen ; [[smetto {V:di} fumare]]|aufhören", "[[mi piace leggere]]|ich lese gern ; [[ti aiuto {V:a} leggere]]|helfen ; [[dimentico {V:di} pagare]]|vergessen")), sz(`{V:per} pagare = um zu zahlen
+        + sheet(h("Verb und Grundform"), t(table("ohne etwas ; mit [[a]] ; mit [[di]]", "[[voglio partire]] ; [[comincio {V:a} leggere]]|anfangen ; [[cerco {V:di} leggere]]|versuchen", "[[posso partire]] ; [[imparo {V:a} leggere]]|lernen ; [[smetto {V:di} fumare]]|aufhören", "[[mi piace leggere]]|ich lese gern ; [[ti aiuto {V:a} leggere]]|helfen ; [[dimentico {V:di} pagare]]|vergessen")), sentenceList(`{V:per} pagare = um zu zahlen
           {V:senza} pagare = ohne zu zahlen
           {V:prima di} pagare = vor dem Zahlen
           mangi{V:ando} = beim Essen`))
-        + blatt(h("Feste Paare"), wl(`pensare a = denken an
+        + sheet(h("Feste Paare"), wordList(`pensare a = denken an
           parlare di = sprechen von
           giocare a calcio = Fußball spielen
           suonare il piano = Klavier spielen
@@ -756,34 +756,34 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           interessarsi di = sich interessieren für
           aspettare, cercare, ascoltare = warten auf, suchen, zuhören (ohne Präposition)
           chiedere a, telefonare a = fragen, anrufen`))],
-      fragen: ["Fragen und Nein", () => blatt(h("Fragewörter"), wl(`chi = wer, wen
+      questions: ["Fragen und Nein", () => sheet(h("Fragewörter"), wordList(`chi = wer, wen
           che cosa, che, cosa = was
           quale, quali = welcher, welche
           dove, da dove = wo, wohin, woher
           quando = wann
           come = wie
           quanto, quanti = wie viel, wie viele
-          perché = warum, weil`), sz(`Che cos’è? = Was ist das?
+          perché = warum, weil`), sentenceList(`Che cos’è? = Was ist das?
           Che cosa succede? = Was passiert?
           Con {V:chi}? Con {V:che cosa}? = Mit wem? Womit?
           Che ore {V:sono}? = Wie spät ist es?
           {V:Quanto} costa? = Wie viel kostet es?
-          {V:Qual} è il tuo numero? = Wie ist deine Nummer?`), hin("Die Person steht meist hinten: [[Dove abita Anna?]] (Wo wohnt Anna?)"))
-        + blatt(h("Verneinen"), t(satz("V:Non ; lavoro", "V:Non ; ho ; mangiato", "V:Non ; mi ; piace")), wl(`non = nicht, kein
+          {V:Qual} è il tuo numero? = Wie ist deine Nummer?`), hint("Die Person steht meist hinten: [[Dove abita Anna?]] (Wo wohnt Anna?)"))
+        + sheet(h("Verneinen"), t(sentence("V:Non ; lavoro", "V:Non ; ho ; mangiato", "V:Non ; mi ; piace")), wordList(`non = nicht, kein
           non … più = nicht mehr
           non … mai = nie
           non … niente = nichts
           non … nessuno = niemand
           non … ancora = noch nicht
           non … né … né = weder noch
-          solo = nur`), hin("Zwei Nein heben sich nicht auf: [[Non vedo nessuno]] (ich sehe niemanden). Stehen [[nessuno]] oder [[niente]] vorn, fällt [[non]] weg: [[Nessuno lo sa.]] (Niemand weiß es.)", "[[mai]] und [[più]] stehen gern in der Mitte: [[Non ho {V:mai} mangiato qui]]."))
-        + blatt(h("Doch, auch, auch nicht"), sz(`Non hai fame? {V:Sì, ho} fame! = Hast du keinen Hunger? Doch!
+          solo = nur`), hint("Zwei Nein heben sich nicht auf: [[Non vedo nessuno]] (ich sehe niemanden). Stehen [[nessuno]] oder [[niente]] vorn, fällt [[non]] weg: [[Nessuno lo sa.]] (Niemand weiß es.)", "[[mai]] und [[più]] stehen gern in der Mitte: [[Non ho {V:mai} mangiato qui]]."))
+        + sheet(h("Doch, auch, auch nicht"), sentenceList(`Non hai fame? {V:Sì, ho} fame! = Hast du keinen Hunger? Doch!
           Mi piace. {V:Anche a me}. = Ich mag das. Ich auch.
           Non mi piace. {V:Neanche a me}. = Ich mag das nicht. Ich auch nicht.
-          Sono stanco. {V:Anch’io}. = Ich bin müde. Ich auch.`)) + blatt(h("Nicht wahr?"), sz(`Fa freddo, {V:no}? = Es ist kalt, oder?
+          Sono stanco. {V:Anch’io}. = Ich bin müde. Ich auch.`)) + sheet(h("Nicht wahr?"), sentenceList(`Fa freddo, {V:no}? = Es ist kalt, oder?
           È buono, {V:vero}? = Das ist gut, nicht wahr?`))],
-      saetze: ["Sätze verbinden", () => blatt(h("Die Reihenfolge"), t(satz("Anna|wer ; V:compra|Verb ; il pane|was ; qui|wo"), satz("Oggi|wann ; Anna|wer ; V:compra|Verb ; il pane|was")), hin("Erst die Person, dann das Verb, auch wenn „heute“ vorn steht. Das Verb wandert nie ans Ende: [[perché {V:ho} fame]] (weil ich Hunger habe). Was neu ist, steht gern hinten: [[È arrivata Anna]]."))
-        + blatt(h("Bindewörter"), wl(`e, o, ma = und, oder, aber
+      sentences: ["Sätze verbinden", () => sheet(h("Die Reihenfolge"), t(sentence("Anna|wer ; V:compra|Verb ; il pane|was ; qui|wo"), sentence("Oggi|wann ; Anna|wer ; V:compra|Verb ; il pane|was")), hint("Erst die Person, dann das Verb, auch wenn „heute“ vorn steht. Das Verb wandert nie ans Ende: [[perché {V:ho} fame]] (weil ich Hunger habe). Was neu ist, steht gern hinten: [[È arrivata Anna]]."))
+        + sheet(h("Bindewörter"), wordList(`e, o, ma = und, oder, aber
           che = dass
           perché = weil
           siccome = da, weil (am Satzanfang)
@@ -792,24 +792,24 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           mentre = während@satz
           quindi, perciò = also, deshalb
           anche se = auch wenn, obwohl
-          prima, poi, infine = zuerst, dann, schließlich`), hin("[[che]] darfst du nie weglassen."))
-        + blatt(h("Der, die, das im Nebensatz"), sz(`la donna {V:che} lavora qui = die Frau, die hier arbeitet
+          prima, poi, infine = zuerst, dann, schließlich`), hint("[[che]] darfst du nie weglassen."))
+        + sheet(h("Der, die, das im Nebensatz"), sentenceList(`la donna {V:che} lavora qui = die Frau, die hier arbeitet
           il libro {V:che} leggo = das Buch, das ich lese
           la città {V:dove} abito = die Stadt, in der ich wohne
           il libro {V:di cui} parlo = das Buch, von dem ich spreche
           l’amico {V:con cui} parlo = der Freund, mit dem ich spreche
-          {V:quello che} voglio = das, was ich will`), hin("Mit Artikel ist [[cui]] „dessen, deren“: [[il ragazzo {V:la cui} madre lavora qui]] (der Junge, dessen Mutter hier arbeitet)."))
-        + blatt(h("Betonen"), sz(`Pago {V:io}. = Ich zahle! (kein anderer)
+          {V:quello che} voglio = das, was ich will`), hint("Mit Artikel ist [[cui]] „dessen, deren“: [[il ragazzo {V:la cui} madre lavora qui]] (der Junge, dessen Mutter hier arbeitet)."))
+        + sheet(h("Betonen"), sentenceList(`Pago {V:io}. = Ich zahle! (kein anderer)
           {V:È} qui {V:che} abito. = Hier wohne ich.
           Il pane {V:lo} compro io. = Das Brot kaufe ich.`))
-        + blatt(h("Wenn und dann"), t(tab(" ; Wenn … ; dann …", "möglich ; [[Se ho tempo,]] ; [[vengo.]]", "nur gedacht ; [[Se {V:avessi} tempo,]] ; [[ver{V:rei}.]]", "verpasst ; [[Se {V:avessi avuto} tempo,]] ; [[{V:sarei venuto}.]]")), hin("Nach diesem [[se]] steht nie [[-rei]]. Zukunft geht: [[Se avrò tempo, verrò]]. Im Alltag hört man für „verpasst“ auch: [[Se avevo tempo, venivo]]."))
-        + blatt(h("Was hat sie gesagt?"), t(wandel("«Sono stanca.» ; Ha detto che {V:era} stanca.", "«Verrò.» ; Ha detto che {V:sarebbe venuta}.")), sz(`Chiede {V:se} vieni. = Er fragt, ob du kommst.
+        + sheet(h("Wenn und dann"), t(table(" ; Wenn … ; dann …", "möglich ; [[Se ho tempo,]] ; [[vengo.]]", "nur gedacht ; [[Se {V:avessi} tempo,]] ; [[ver{V:rei}.]]", "verpasst ; [[Se {V:avessi avuto} tempo,]] ; [[{V:sarei venuto}.]]")), hint("Nach diesem [[se]] steht nie [[-rei]]. Zukunft geht: [[Se avrò tempo, verrò]]. Im Alltag hört man für „verpasst“ auch: [[Se avevo tempo, venivo]]."))
+        + sheet(h("Was hat sie gesagt?"), t(change("«Sono stanca.» ; Ha detto che {V:era} stanca.", "«Verrò.» ; Ha detto che {V:sarebbe venuta}.")), sentenceList(`Chiede {V:se} vieni. = Er fragt, ob du kommst.
           Mi dice {V:di} venire. = Er sagt mir, ich soll kommen.`))
-        + blatt(h("Das Passiv"), sz(`La casa {V:è stata venduta}. = Das Haus ist verkauft worden.
+        + sheet(h("Das Passiv"), sentenceList(`La casa {V:è stata venduta}. = Das Haus ist verkauft worden.
           Il libro {V:è stato scritto} da Anna. = Das Buch wurde von Anna geschrieben.
           Qui {V:si parla} italiano. = Hier wird Italienisch gesprochen.
-          {V:Si vendono} libri. = Es werden Bücher verkauft.`), hin("Im Alltag nimmt man statt des Passivs meist [[si]]. Bei mehreren Dingen steht auch das Verb in der Mehrzahl."))],
-      aussprache: ["Lesen und sprechen", () => blatt(h("Buchstaben und ihr Laut"), spricht(`cena ; c vor e, i ist tsch ; Abendessen
+          {V:Si vendono} libri. = Es werden Bücher verkauft.`), hint("Im Alltag nimmt man statt des Passivs meist [[si]]. Bei mehreren Dingen steht auch das Verb in der Mehrzahl."))],
+      pronunciation: ["Lesen und sprechen", () => sheet(h("Buchstaben und ihr Laut"), soundTable(`cena ; c vor e, i ist tsch ; Abendessen
           chiave ; ch ist k ; Schlüssel
           gelato ; g vor e, i ist dsch ; Eis
           spaghetti ; gh ist g ; Spaghetti
@@ -824,47 +824,47 @@ const PERSONEN = [["io", "ich"], ["tu", "du"], ["lui, lei", "er, sie"], ["noi", 
           vino ; v ist w ; Wein
           acqua ; qu ist ku ; Wasser
           rosa ; s zwischen Vokalen summt meist ; rosa
-          hotel ; h ist stumm ; Hotel`), hin("[[r]] rollt mit der Zungenspitze. e und o sind mal offen, mal geschlossen, das versteht man auch so. Bei [[farmacia]] (Apotheke) hört man das i, weil es betont ist."))
-        + blatt(h("Doppelt gehört doppelt"), t(tab("kurz ; lang", "[[nono]]|neunter ; [[nonno]]|Opa", "[[casa]]|Haus ; [[cassa]]|Kasse", "[[pala]]|Schaufel ; [[palla]]|Ball", "[[capello]]|Haar ; [[cappello]]|Hut", "[[sete]]|Durst ; [[sette]]|sieben")), hin("Bleib einen Moment auf dem doppelten Konsonanten: [[pal-la]]."))
-        + blatt(h("Wo liegt die Betonung?"), t(tabArt("erste", "", "vorletzte Silbe, meistens ; [[amìco, stazióne]]", "letzte, mit Strich geschrieben ; [[citt{V:à}, perch{V:é}, caff{V:è}]]", "drittletzte, mitlernen ; [[tàvolo, màcchina, zùcchero]]", "Verb bei „sie“ (alle) ; [[pàrlano, àbitano]]")), hin("Geschrieben wird der Strich nur auf dem letzten Vokal. Die anderen hier sollen dir nur helfen."))
-        + blatt(h("Kleiner Strich, anderes Wort"), t(tab("mit ; ohne", "[[è]]|ist ; [[e]]|und", "[[sì]]|ja ; [[si]]|sich, man", "[[là]]|dort ; [[la]]|die@artikel", "[[dà]]|gibt ; [[da]]|von, seit", "[[né]]|weder, noch ; [[ne]]|davon", "[[ho, hai, ha, hanno]]|habe, hast, hat, haben ; [[o, ai, a, anno]]|oder, zu den, in, Jahr")))],
-      zahlen: ["Zahlen, Uhrzeit, Datum", () => blatt(h("Null bis hundert"), raster([[0, "zero"], [1, "uno, una"], [2, "due"], [3, "tre"], [4, "quattro"], [5, "cinque"], [6, "sei"], [7, "sette"], [8, "otto"], [9, "nove"], [10, "dieci"], [11, "undici"], [12, "dodici"], [13, "tredici"], [14, "quattordici"], [15, "quindici"], [16, "sedici"], [17, "diciassette"], [18, "diciotto"], [19, "diciannove"], [20, "venti"], [21, "ventuno"], [22, "ventidue"], [23, "ventitré"], [28, "ventotto"], [30, "trenta"], [40, "quaranta"], [50, "cinquanta"], [60, "sessanta"], [70, "settanta"], [80, "ottanta"], [90, "novanta"], [99, "novantanove"], [100, "cento"]]), hin("Erst der Zehner, dann der Einer, zusammengeschrieben. Vor [[uno]] und [[otto]] fällt ein Vokal weg: [[ventuno, ventotto]]."))
-        + blatt(h("Große Zahlen"), wl(`duecento = 200
+          hotel ; h ist stumm ; Hotel`), hint("[[r]] rollt mit der Zungenspitze. e und o sind mal offen, mal geschlossen, das versteht man auch so. Bei [[farmacia]] (Apotheke) hört man das i, weil es betont ist."))
+        + sheet(h("Doppelt gehört doppelt"), t(table("kurz ; lang", "[[nono]]|neunter ; [[nonno]]|Opa", "[[casa]]|Haus ; [[cassa]]|Kasse", "[[pala]]|Schaufel ; [[palla]]|Ball", "[[capello]]|Haar ; [[cappello]]|Hut", "[[sete]]|Durst ; [[sette]]|sieben")), hint("Bleib einen Moment auf dem doppelten Konsonanten: [[pal-la]]."))
+        + sheet(h("Wo liegt die Betonung?"), t(styledTable("row-heads", "", "vorletzte Silbe, meistens ; [[amìco, stazióne]]", "letzte, mit Strich geschrieben ; [[citt{V:à}, perch{V:é}, caff{V:è}]]", "drittletzte, mitlernen ; [[tàvolo, màcchina, zùcchero]]", "Verb bei „sie“ (alle) ; [[pàrlano, àbitano]]")), hint("Geschrieben wird der Strich nur auf dem letzten Vokal. Die anderen hier sollen dir nur helfen."))
+        + sheet(h("Kleiner Strich, anderes Wort"), t(table("mit ; ohne", "[[è]]|ist ; [[e]]|und", "[[sì]]|ja ; [[si]]|sich, man", "[[là]]|dort ; [[la]]|die@artikel", "[[dà]]|gibt ; [[da]]|von, seit", "[[né]]|weder, noch ; [[ne]]|davon", "[[ho, hai, ha, hanno]]|habe, hast, hat, haben ; [[o, ai, a, anno]]|oder, zu den, in, Jahr")))],
+      numbers: ["Zahlen, Uhrzeit, Datum", () => sheet(h("Null bis hundert"), grid([[0, "zero"], [1, "uno, una"], [2, "due"], [3, "tre"], [4, "quattro"], [5, "cinque"], [6, "sei"], [7, "sette"], [8, "otto"], [9, "nove"], [10, "dieci"], [11, "undici"], [12, "dodici"], [13, "tredici"], [14, "quattordici"], [15, "quindici"], [16, "sedici"], [17, "diciassette"], [18, "diciotto"], [19, "diciannove"], [20, "venti"], [21, "ventuno"], [22, "ventidue"], [23, "ventitré"], [28, "ventotto"], [30, "trenta"], [40, "quaranta"], [50, "cinquanta"], [60, "sessanta"], [70, "settanta"], [80, "ottanta"], [90, "novanta"], [99, "novantanove"], [100, "cento"]]), hint("Erst der Zehner, dann der Einer, zusammengeschrieben. Vor [[uno]] und [[otto]] fällt ein Vokal weg: [[ventuno, ventotto]]."))
+        + sheet(h("Große Zahlen"), wordList(`duecento = 200
           mille = 1000 (ohne „ein“)
           duemila = 2000
           un milione di euro = eine Million Euro
           un miliardo = eine Milliarde`))
-        + blatt(h("Der Erste, der Zweite"), wl(`primo, prima = erster, erste
+        + sheet(h("Der Erste, der Zweite"), wordList(`primo, prima = erster, erste
           secondo, terzo = zweiter, dritter
           nono, decimo = neunter, zehnter
           ultimo, ultima = letzter, letzte`))
-        + blatt(h("Uhrzeit"), sz(`Che ore sono? = Wie spät ist es?
+        + sheet(h("Uhrzeit"), sentenceList(`Che ore sono? = Wie spät ist es?
           {V:È} l’una. = Es ist ein Uhr.
           {V:Sono} le due {V:e un quarto}. = Es ist Viertel nach zwei.
           Sono le due {V:e mezza}. = Es ist halb drei!
           Sono le tre {V:meno un quarto}. = Es ist Viertel vor drei.
           mezzogiorno, mezzanotte = Mittag, Mitternacht
-          alle due = um zwei Uhr`), hin("Die Falle: [[le due e mezza]] ist zwei und eine halbe, also halb drei."))
-        + blatt(h("Tage und Monate"), raster([["Mo", "lunedì"], ["Di", "martedì"], ["Mi", "mercoledì"], ["Do", "giovedì"], ["Fr", "venerdì"], ["Sa", "sabato"], ["So", "domenica"]]), "<p>&nbsp;</p>", raster([["Jan", "gennaio"], ["Feb", "febbraio"], ["März", "marzo"], ["Apr", "aprile"], ["Mai", "maggio"], ["Juni", "giugno"], ["Juli", "luglio"], ["Aug", "agosto"], ["Sep", "settembre"], ["Okt", "ottobre"], ["Nov", "novembre"], ["Dez", "dicembre"]]), hin("Alles klein geschrieben, auch Sprachen und Menschen: [[lunedì, maggio, l’italiano, un italiano]]. Bis auf [[domenica]] sind alle Tage männlich."))
-        + blatt(h("Datum"), sz(`il 5 maggio 2024 = der 5. Mai 2024
+          alle due = um zwei Uhr`), hint("Die Falle: [[le due e mezza]] ist zwei und eine halbe, also halb drei."))
+        + sheet(h("Tage und Monate"), grid([["Mo", "lunedì"], ["Di", "martedì"], ["Mi", "mercoledì"], ["Do", "giovedì"], ["Fr", "venerdì"], ["Sa", "sabato"], ["So", "domenica"]]), "<p>&nbsp;</p>", grid([["Jan", "gennaio"], ["Feb", "febbraio"], ["März", "marzo"], ["Apr", "aprile"], ["Mai", "maggio"], ["Juni", "giugno"], ["Juli", "luglio"], ["Aug", "agosto"], ["Sep", "settembre"], ["Okt", "ottobre"], ["Nov", "novembre"], ["Dez", "dicembre"]]), hint("Alles klein geschrieben, auch Sprachen und Menschen: [[lunedì, maggio, l’italiano, un italiano]]. Bis auf [[domenica]] sind alle Tage männlich."))
+        + sheet(h("Datum"), sentenceList(`il 5 maggio 2024 = der 5. Mai 2024
           il primo maggio = der erste Mai
-          Oggi è lunedì. = Heute ist Montag.`), hin("Nur der Erste ist [[primo]], sonst steht die einfache Zahl."))],
-      fallen: ["Typische Fallen", () => blatt(h("Falsche Freunde"), t(tab("Italienisch ; heißt ; und nicht", ...G.freunde)))
-        + blatt(h("Leicht zu verwechseln"), wl(`se, quando = wenn (falls), wenn (immer wenn, sobald)
+          Oggi è lunedì. = Heute ist Montag.`), hint("Nur der Erste ist [[primo]], sonst steht die einfache Zahl."))],
+      traps: ["Typische Fallen", () => sheet(h("Falsche Freunde"), t(table("Italienisch ; heißt ; und nicht", ...G.falseFriends)))
+        + sheet(h("Leicht zu verwechseln"), wordList(`se, quando = wenn (falls), wenn (immer wenn, sobald)
           sapere, conoscere = wissen, kennen
           portare, prendere = bringen, nehmen
           sentire, ascoltare = hören, zuhören
           vedere, guardare = sehen, ansehen
           partire, uscire, andare via = abreisen, ausgehen, weggehen
           giocare, suonare = spielen (Spiel), spielen (Instrument)
-          tempo, volta = Zeit und Wetter, Mal`), hin("[[due volte]] ist „zweimal“, [[una volta]] „einmal“."))
-        + blatt(h("Mitgedacht aus dem Deutschen"), t(tab("So nicht ; Sondern", ...G.mitgedacht)))
-        + blatt(h("Du oder Sie?"), hin("[[tu]] zu Familie, Freunden, Kindern und meist unter Kollegen. [[Lei]] mit der Form von „sie“ (eine Frau) zu Fremden und im Laden, auch zu Männern. Zu mehreren [[voi]]. [[Possiamo darci del tu?]] (Wollen wir uns duzen?)"), sz(`Buongiorno signora. Buonasera signore. = Guten Tag. Guten Abend. (zu einer Frau, zu einem Mann)
+          tempo, volta = Zeit und Wetter, Mal`), hint("[[due volte]] ist „zweimal“, [[una volta]] „einmal“."))
+        + sheet(h("Mitgedacht aus dem Deutschen"), t(table("So nicht ; Sondern", ...G.literal)))
+        + sheet(h("Du oder Sie?"), hint("[[tu]] zu Familie, Freunden, Kindern und meist unter Kollegen. [[Lei]] mit der Form von „sie“ (eine Frau) zu Fremden und im Laden, auch zu Männern. Zu mehreren [[voi]]. [[Possiamo darci del tu?]] (Wollen wir uns duzen?)"), sentenceList(`Buongiorno signora. Buonasera signore. = Guten Tag. Guten Abend. (zu einer Frau, zu einem Mann)
           Ciao! = Hallo! Tschüs! (zu Freunden)
-          Piacere. = Freut mich.`), sz(`Grazie. Prego. = Danke. Bitte, gern.
+          Piacere. = Freut mich.`), sentenceList(`Grazie. Prego. = Danke. Bitte, gern.
           Scusa. Scusi. = Entschuldigung. (zu dir, zu Ihnen)
           Arrivederci. A presto. = Auf Wiedersehen. Bis bald.
-          Non capisco. = Ich verstehe nicht.`), hin("[[Ciao]] passt nur zu Leuten, die du duzt. Sonst: [[Buongiorno, Arrivederci]]."))],
+          Non capisco. = Ich verstehe nicht.`), hint("[[Ciao]] passt nur zu Leuten, die du duzt. Sonst: [[Buongiorno, Arrivederci]]."))],
     };
   },
 };

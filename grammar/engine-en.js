@@ -1,5 +1,5 @@
-// Die festen Texte von motor.js auf Englisch
-(window.GRAMMATIK_TEXTE ??= {})["motor-en"] = {
+// The fixed texts of engine.js in English
+(window.GRAMMAR_TEXTS ??= {})["engine-en"] = {
   "Weg@reiter": "Path", "Übersicht": "Overview", "Zurück": "Back", "Startseite": "Home", "Lateinische Buchstaben": "Latin letters", "abc": "abc", "an@abc": "on", "aus@abc": "off",
   "geschafft": "done", ", geschafft": ", done", "Zum Nachschlagen: {}": "Look it up: {}", "Wörter dazu": "Words you need", "Weiter üben": "Keep practising", "Ausprobieren": "Try it out", "Anhören: {}": "Listen: {}",
   "Station geschafft": "Station done", "Alles auf Anhieb richtig!": "All correct first time!", "{} von {} auf Anhieb richtig, der Rest im zweiten Anlauf": "{} of {} correct first time, the rest on a later try",
