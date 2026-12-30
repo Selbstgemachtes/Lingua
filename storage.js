@@ -12,7 +12,7 @@
    direction               { from, to }
    siteLanguage            { code }
    themeMode               { mode: "light" or "dark", null follows the device }
-   scope                   { mine: 1 = the first card means "my topics", 0 = all words }
+   scope                   { mine: 1 = the first card means "my topics" (also without this document), 0 = all words }
    topic                   { id: the topic chosen last }
    priority                { topic }, whose new words come first everywhere
    challenge               { best: { "<from>-<to>-<seconds>": best score } }

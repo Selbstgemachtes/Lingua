@@ -500,7 +500,8 @@
     mineCache = { b, k, t };
     return t;
   }
-  const firstCard = () => (S.docs.scope?.mine && cards().length ? MINE : "");
+  const mineOnly = () => !!(S.docs.scope?.mine ?? 1); // my own topics, until someone chooses all words
+  const firstCard = () => (mineOnly() && cards().length ? MINE : "");
   // The dice adds a random topic as an extra card. It stays only once someone learns in it.
   let randomTopic = null,
     rolled = [];
@@ -1295,6 +1296,11 @@
     const languages = GRAMMAR_IN[targetLanguage()] || [];
     return languages.includes(siteLanguage()) ? siteLanguage() : languages.includes("en") ? "en" : null;
   }
+  // The same on both main pages, so that nothing jumps when switching between them
+  function mainHeader(heading = "") {
+    const x = T();
+    return `<header class="header">${ICONS.logo}${heading}<div>${iconButton("statistics", "statistics", x.progress)}<button class="pair" data-action="swap" aria-label="${languageName(direction().from)} → ${languageName(direction().to)}. ${x.reverse}" title="${x.reverse}">${direction().from.toUpperCase()}<i>→</i>${direction().to.toUpperCase()}</button>${iconButton("settings", "sliders", x.settings)}</div></header>`;
+  }
   function areaTabs(active) {
     if (!explainedIn()) return "";
     const tabs = [
@@ -1343,7 +1349,7 @@
       ...grammarProgress(target),
       place: view.place || "path",
       css: "grammar/grammar.css",
-      home: ACTIONS.start,
+      title: false,
       go: goInGrammar,
       save({ done, latin }) {
         const before = S.docs[id]?.done || {},
@@ -1417,14 +1423,14 @@
           ...(z ? [[z, topicName(z), counts(z), picture(z)]] : []),
           [REQUEST_CARD, x.add, null, ICONS.plus],
         ];
-      return `<header class="header">${ICONS.logo}<h1 class="visuallyHidden">${x.title}</h1><div>${iconButton("statistics", "statistics", x.progress)}<button class="pair" data-action="swap" aria-label="${languageName(direction().from)} → ${languageName(direction().to)}. ${x.reverse}" title="${x.reverse}">${direction().from.toUpperCase()}<i>→</i>${direction().to.toUpperCase()}</button>${iconButton("settings", "sliders", x.settings)}</div></header>
+      return `${mainHeader(`<h1 class="visuallyHidden">${x.title}</h1>`)}
     ${areaTabs("words")}
     <ul class="carousel">${carousel.map(z => topicCard(...z)).join("")}</ul>
     <div class="score">${carousel.map(([id]) => `${id === REQUEST_CARD ? "" : "<i></i>"}`).join("")}<button data-action="add" aria-label="${x.add}" title="${x.add}"></button><button class="dice" data-action="rollDice" aria-label="${x.dice}" title="${x.dice}">${ICONS.dice}</button></div>
     <nav class="actions"><button data-action="challengeMenu"><span>${ICONS.clock}</span>${x.challenge}</button><button class="play" data-action="play"><span></span><b></b></button><button data-action="wordbook"><span>${ICONS.wordbook}</span>${x.wordbookShort}</button></nav>`;
     },
     grammar() {
-      return `${areaTabs("grammar")}<div id="grammar"><p class="load" role="status">…</p></div>`;
+      return `${mainHeader()}${areaTabs("grammar")}<div id="grammar"><p class="load" role="status">…</p></div>`;
     },
     learn() {
       const x = T(),
@@ -1928,7 +1934,7 @@
     },
     scopeSwitch(b) {
       const m = +b.dataset.id;
-      if (!!m !== !!S.docs.scope?.mine) store("scope", { mine: m });
+      if (!!m !== mineOnly()) store("scope", { mine: m });
       frontCard = "";
       show();
       $(`.scopeSwitch [data-id="${m}"]`).focus({ preventScroll: true });
@@ -1978,7 +1984,7 @@
     swap() {
       const w = direction();
       store("direction", { from: w.to, to: w.from });
-      show();
+      show(view.name === "grammar" ? { name: explainedIn() ? "grammar" : "start" } : undefined);
       $('[data-action="swap"]').focus();
       notify(`${languageName(w.to)} → ${languageName(w.from)}. ${T().perDirection}`);
     },

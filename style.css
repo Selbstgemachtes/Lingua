@@ -236,9 +236,12 @@ summary { padding: 1rem 0; border-top: 1px solid var(--rule); font-size: 1.1rem;
 @media (max-height: 30rem) and (orientation: landscape) { .card > span { padding: 0; } .questionblock { padding-top: .5rem; padding-bottom: .5rem; gap: .2rem; } .questionblock .disc { flex-basis: 5rem; padding: .5rem; margin: 0; } .card .lower { padding-block: .3rem; } .card strong { font-size: 1.8rem; } .card strong.long { font-size: 1.4rem; } .card strong.sentence { font-size: 1.15rem; } }
 
 /* The two areas: words and grammar */
-.areaTabs { display: flex; justify-content: center; gap: 1.6rem; } .areaTabs button { min-height: 2.75rem; padding: 0 .3rem; background: none; border-radius: .5rem; font-size: 1.1rem; font-weight: 600; opacity: .7; }
-.areaTabs [aria-current] { opacity: 1; font-weight: 800; text-decoration: underline; text-decoration-thickness: .2rem; text-underline-offset: .45rem; text-decoration-color: var(--play); }
-#app.grammar { max-width: none; padding: 0; } #app.grammar > .areaTabs { padding-top: calc(.5rem + env(safe-area-inset-top)); } #app.grammar > .middle { margin: 0; } #app.grammar .error { max-width: 30rem; margin: 2rem auto; }
+.areaTabs { flex: none; display: grid; grid-template-columns: 1fr 1fr; width: min(18rem, 72vw); margin: .25rem auto 0; box-shadow: inset 0 -2px var(--mist); }
+.areaTabs button { min-height: 2.75rem; padding: 0 .3rem; background: none; border-radius: 0; font-size: min(1.1rem, 5vw); font-weight: 600; opacity: .75; }
+.areaTabs [aria-current] { opacity: 1; font-weight: 800; box-shadow: inset 0 -4px var(--play); }
+#app.grammar { max-width: none; padding-inline: 0; } #app.grammar > .header { max-width: 32rem; margin-inline: auto; } #app.grammar > .areaTabs { margin-bottom: .75rem; } #app.grammar > .middle { margin: 0 0 .5rem; }
+@media (max-width: 34rem) { #app.grammar > .header { margin-inline: max(1rem, env(safe-area-inset-left)) max(1rem, env(safe-area-inset-right)); } }
+#app.grammar .error { max-width: 30rem; margin: 2rem auto; }
 
 /* Privacy and sources */
 .legal h2 { margin: 1.4rem 0 .3rem; } .legal h2:first-child { margin-top: 0; } .legal p { margin: 0; line-height: 1.5; overflow-wrap: anywhere; } .legal a { color: inherit; }

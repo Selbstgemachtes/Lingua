@@ -4,6 +4,7 @@
      save({ done, latin }) {},           // something changed, please store it
      go(place) {},                       // someone tapped a link; call g.show(place) afterwards
      home() {},                          // if given, the two main pages have a button for it at the top left
+     title: false,                       // the two main pages show no title of their own, because the page around has a header
      missing(text) {} });                // only for tests: a text without a translation
    g.show(place)     place: path, overview, station-3, practice-3 or the name of a sheet
    g.parent(place)   the page one level up (for the back button), null on the main pages
@@ -82,16 +83,17 @@ Object.assign(SHEETS, W.sheets?.(SHEETS));
 const ST = G.stations.map(s => ({ ...s, ...W.stations?.[s.id] })), numberOf = id => ST.findIndex(s => s.id === id) + 1;
 
 /* ---------- Pages ---------- */
+const mainTitle = () => o.title === false ? `<h1 tabindex="-1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">${G.title}</h1>` : header(G.title, "", true);
 const nextStation = () => ST.findIndex(s => !S.done.includes(s.id)) + 1;
 function pathPage() {
   const current = nextStation(), X = [12, 42, 60, 44, 16, 40, 60];
-  return `${header(G.title, "", true)}${tabs("path")}<div class="path">${G.parts.map((t, k) => { const l = ST.map((s, i) => ({ ...s, n: i + 1 })).filter(s => s.t === k), p = l.map((s, i) => [X[i % 7] + 32, i * 88 + 44]);
+  return `${mainTitle()}${tabs("path")}<div class="path">${G.parts.map((t, k) => { const l = ST.map((s, i) => ({ ...s, n: i + 1 })).filter(s => s.t === k), p = l.map((s, i) => [X[i % 7] + 32, i * 88 + 44]);
     const complete = l.every(s => S.done.includes(s.id)); return `<details${complete ? "" : " open"}><summary><h2>${t}</h2>${complete ? `<span class="ok">${CHECK}geschafft</span>` : ""}</summary><div class="trail"><svg viewBox="0 0 160 ${l.length * 88}" preserveAspectRatio="none" style="width:160px;height:${l.length * 88}px" aria-hidden="true"><path d="M${p[0]}${p.slice(1).map(([x, y], i) => `C${p[i][0]} ${p[i][1] + 44} ${x} ${y - 44} ${x} ${y}`).join("")}"/></svg><ol>${l.map((s, i) => { const f = S.done.includes(s.id); return `<li style="--x:${X[i % 7]}px" class="${f ? "done" : s.n === current ? "current" : ""}"><a href="#station-${s.n}"><i>${f ? CHECK : s.n}</i><span><strong>${s.name}${f ? '<span class="visually-hidden">, geschafft</span>' : ""}</strong><small>${text(s.short)}</small></span></a></li>`; }).join("")}</ol></div></details>`; }).join("")}</div>`;
 }
 function overviewPage() {
   const { facts, groups, contrast } = G.overview, k = ([id, sample, name = SHEETS[id][0]]) => sample ? `<li><a href="#${id}"><strong>${name}</strong>${foreignOnly(sample)}</a></li>`
     : `<li class="main-tile"><a href="#${id}"><strong>${name}</strong><span>${CASES.map(c => `<b class="${c.id}">${T(c.name)[0]}</b>`).join("")}</span></a></li>`;
-  return `${header(G.title, "", true)}${tabs("overview")}
+  return `${mainTitle()}${tabs("overview")}
   <section class="facts">${facts.map(([t, l]) => `<p>${t}</p><ul>${l.map(([n, x]) => `<li><b>${n}</b>${x}</li>`).join("")}</ul>`).join("")}</section>
   ${groups.map(([t, l]) => `<section><h2>${t}</h2><ul class="tiles">${l.map(k).join("")}</ul></section>`).join("")}
   <section><h2>${contrast[0]}</h2>${sheet(`<div class="contrast">${contrast.slice(1).map(([t, l]) => `<div><h3>${t}</h3><ul>${l.map(x => `<li>${text(x, foreignOnly)}</li>`).join("")}</ul></div>`).join("")}</div>`)}</section>`;
