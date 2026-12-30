@@ -681,7 +681,7 @@
     round.finished = true;
     for (const k of all) {
       if (!k.s || k.s[1] <= today) round.finished = false; // something new or due is left
-      const member = k.s ? inSet(k.s) : k.w.k in waiting;
+      const member = isMember(k, waiting);
       if (member) taken++;
       if (isDue(k.s, today)) due.push(k);
       else if (member) open.set(k.w.k, k);
@@ -720,6 +720,19 @@
     round.latest = [...round.latest, k.w.k].slice(-3);
     round.seen = [...round.seen, k.w.k].slice(-500);
     return true;
+  }
+  const isMember = (k, waiting = metHere()) => (k.s ? inSet(k.s) : k.w.k in waiting);
+  // All words of the set, to look at before the cards. Free places are filled right away
+  function fillSet(id) {
+    const all = candidates(id),
+      waiting = metHere(),
+      members = all.filter(k => isMember(k, waiting)),
+      fresh = all.filter(k => !k.s && !(k.w.k in waiting));
+    while (members.length < setSize() && fresh.length) members.push(...fresh.splice(fresh.indexOf(drawNew(fresh)), 1));
+    const inRound = k => round?.set.includes(k.w.k),
+      list = [...members.filter(inRound), ...members.filter(k => !inRound(k))].slice(0, setSize());
+    for (const k of list) meet(k.w.k, true); // the list shows the answers
+    return list.sort((a, b) => a.w.r - b.w.r).map(k => k.w);
   }
   const wordOf = k => collection().byKey.get(k);
   function newRound(id) {
@@ -1198,9 +1211,9 @@
   const wordbookView = { swapped: false, covered: false };
   // The wordbook belongs to the card people come from. For the first card it shows everything or one's own topics
   const wordbookTopic = () => (view.topic && topic(view.topic) ? view.topic : firstCard());
-  const listhead = () => {
+  const listhead = (search = true) => {
     const x = T();
-    return `<div class="listhead"><input id="wordsearch" type="search" placeholder="${x.searchLabel}" aria-label="${x.searchLabel}" autocomplete="off" enterkeyhint="search" value="${esc(view.query || "")}">${iconButton("shuffle", "shuffle", x.shuffle, ` aria-pressed="${!!view.mix}"`)}${iconButton("swapColumns", "swap", x.swapColumnsLabel, ` aria-pressed="${wordbookView.swapped}"`)}${iconButton("coverColumn", wordbookView.covered ? "eyeOff" : "eye", x.coverLabel, ` aria-pressed="${wordbookView.covered}"`)}</div>`;
+    return `<div class="listhead">${search ? `<input id="wordsearch" type="search" placeholder="${x.searchLabel}" aria-label="${x.searchLabel}" autocomplete="off" enterkeyhint="search" value="${esc(view.query || "")}">` : ""}${iconButton("shuffle", "shuffle", x.shuffle, ` aria-pressed="${!!view.mix}"`)}${iconButton("swapColumns", "swap", x.swapColumnsLabel, ` aria-pressed="${wordbookView.swapped}"`)}${iconButton("coverColumn", wordbookView.covered ? "eyeOff" : "eye", x.coverLabel, ` aria-pressed="${wordbookView.covered}"`)}</div>`;
   };
   // The same list in the wordbook and on a topic's page (there all words, started ones first)
   function wordbooklist() {
@@ -1689,8 +1702,15 @@
     <div class="stage${w.from === "ru" ? " russianfront" : ""}">${card()}
       ${withRussian() ? `<button class="corner abc" data-action="latin" aria-pressed="${latin()}" aria-label="${x.latin}" title="${x.latin}">abc</button>` : ""}
       ${"speechSynthesis" in window ? `<button class="corner listen" data-action="listen" aria-label="${x.listen}">${ICONS.sound}</button>` : ""}
-      ${Date.now() - answeredAt < UNDO_TIME ? `<button class="justNow" data-action="undoLast">${ICONS.undo}${x.undoLast}</button>` : ""}</div>
+      ${Date.now() - answeredAt < UNDO_TIME ? `<button class="justNow" data-action="undoLast">${ICONS.undo}${x.undoLast}</button>` : ""}
+      ${round.finished ? "" : trail.length === 1 && !flipped ? `<button class="lookFirst" data-action="openSet" aria-label="${x.lookFirst}">${ICONS.wordbook}<span>${x.lookFirst}</span></button>` : `<button class="corner lookAgain" data-action="openSet" aria-label="${x.setTitle}" title="${x.setTitle}">${ICONS.wordbook}</button>`}</div>
     <div class="answer"><button class="miss" data-action="no" aria-label="${x.no}" title="${x.no}">${ICONS.no}</button><button class="hit" data-action="yes" aria-label="${x.yes}" title="${x.yes}">${ICONS.yes}</button></div>`;
+    },
+    // The words of the set side by side: read, cover, then on to the cards. Counts nothing
+    set() {
+      const x = T();
+      return `${header(x.setTitle, "toCards")}<section class="sheet setpage">${listhead(false)}${wordList(view.keys.map(k => ({ w: wordOf(k), s: progressOf(k) })).filter(k => k.w), wordbookView.swapped, wordbookView.covered)}
+    <div class="next"><button class="full" data-action="toCards">${ICONS.play}${x.toCards}</button></div></section>`;
     },
     end() {
       const x = T(),
@@ -1930,6 +1950,7 @@
   function goBack() {
     if (view.name === "start") return;
     if (view.name === "learn") ACTIONS.finish();
+    else if (view.name === "set") ACTIONS.toCards();
     else if (["challenge", "result"].includes(view.name)) ACTIONS.challengeMenu();
     else if (view.name === "request") ACTIONS.requestBack();
     else if (view.name === "grammar" && grammarBack()) return;
@@ -2278,6 +2299,17 @@
     no: () => (flipped ? answers(false) : wave()),
     listen: readAloud,
     undoLast: undoAnswer,
+    openSet() {
+      leaveCard();
+      wordbookView.covered = false; // first read, then cover
+      show({ name: "set", keys: fillSet(round.topic).map(w => w.k) });
+    },
+    toCards() {
+      if (!round) return show({ name: "start" });
+      flipped = false;
+      shownAt = Date.now();
+      show({ name: "learn" });
+    },
     finish() {
       leaveCard();
       show(round.correct + round.wrong ? { name: "end" } : { name: "start" });
