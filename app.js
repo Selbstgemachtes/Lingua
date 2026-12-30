@@ -502,7 +502,7 @@
   }
   const mineOnly = () => !!(S.docs.scope?.mine ?? 1); // my own topics, until someone chooses all words
   const firstCard = () => (mineOnly() && cards().length ? MINE : "");
-  // The dice adds a random topic as an extra card. It stays only once someone learns in it.
+  // The dice adds a random topic as an extra card. It stays once someone keeps it or learns in it.
   let randomTopic = null,
     rolled = [];
   const randomCard = () => (randomTopic && topic(randomTopic) && !cards().includes(randomTopic) ? randomTopic : null);
@@ -1204,7 +1204,7 @@
     }
     const exact = list.some(z => simplify(z.name) === query),
       ownTopic = query && !exact && (!ACCOUNT || ACCOUNT.canRequest());
-    return `${!query && ACCOUNT?.canRequest() ? `<button class="wide requestbutton" data-action="request">${ICONS.plus}${x.somethingSpecific}</button>` : ""}${list.length ? `<ul class="topics">${list.map(({ t, name }) => `<li><button data-action="putCard" data-id="${esc(t.id)}">${picture(t.id)}<span${name.split(/[ -]/).some(z => z.length > 8) ? ' class="narrow"' : ""}>${esc(name)}</span>${present.has(t.id) ? ICONS.yes : ICONS.plus}</button></li>`).join("")}</ul>` : query ? `<p class="quiet empty">${x.noTopic}</p>` : ""}
+    return `${!query && ACCOUNT?.canRequest() ? `<button class="wide requestbutton" data-action="request">${ICONS.plus}${x.somethingSpecific}</button>` : ""}${list.length ? `<ul class="topics">${list.map(({ t, name }) => `<li><button data-action="putCard" data-id="${esc(t.id)}">${picture(t.id)}<span${name.split(/[ -]/).some(z => z.length > 9) ? ' class="narrow"' : ""}>${esc(name)}</span>${present.has(t.id) ? ICONS.yes : ICONS.plus}</button></li>`).join("")}</ul>` : query ? `<p class="quiet empty">${x.noTopic}</p>` : ""}
   ${ownTopic ? `<button class="${list.length ? "" : "full "}wide" data-action="newTopic">${esc(x.requestTopic((view.query || "").trim()))}</button>` : ""}`;
   }
   const longClass = (s, only) => {
@@ -1226,7 +1226,7 @@
   const header = (title, target = "start", right = "") =>
     `<header class="header">${iconButton(target, "back", T().back)}<h1>${title}</h1>${right || "<i></i>"}</header>`;
   const counter = (a, target, middle) =>
-    `<div class="counter">${iconButton(target, "house", T().finish)}<b class="miss" aria-label="${T().missed}: ${a.wrong}">${ICONS.no}${a.wrong}</b><div>${middle}</div><b class="hit" aria-label="${T().known}: ${a.correct}">${a.correct}${ICONS.yes}</b></div>`;
+    `<div class="counter">${iconButton(target, "house", T().finish)}<b class="miss" aria-label="${T().missed}${T().colon}${a.wrong}">${ICONS.no}${a.wrong}</b><div>${middle}</div><b class="hit" aria-label="${T().known}${T().colon}${a.correct}">${a.correct}${ICONS.yes}</b></div>`;
   const missedList = (a, title = T().practiseMore) =>
     a.length
       ? `<section class="sheet loose"><h2>${title}</h2><ul class="words">${a
@@ -1400,7 +1400,7 @@
           ? `<span class="amounts">${v ? `<span class="first" title="${x.priority}">${ICONS.star}</span>` : ""}${l.learned ? `<span><i class="learneddot"></i>${formatNumber(l.learned)}</span>` : ""}${l.learn ? `<span><i class="learningdot"></i>${formatNumber(l.learn)}</span>` : ""}</span>`
           : "";
       const topicCard = (id, name, l, inner, add) =>
-        `<li data-id="${esc(id)}"><button class="topiccard" data-action="choose" data-id="${esc(id)}" aria-label="${esc(name)}${add ? `, ${progressText(l)}` : l ? `, ${progressText(l)}` : ""}"><span class="disc">${inner}</span>${add && cards().length ? "" : `<strong${longClass(name)}>${esc(name)}</strong>`}<span class="lower">${add || (l ? numbers(l, id === priority()) : "")}</span></button>${id && l ? `<button class="corner" data-action="topic" data-id="${esc(id)}" aria-label="${esc(name)}: ${x.viewWords}" title="${x.viewWords}">${ICONS.list}</button><button class="corner removecard" data-action="dropCard" data-id="${esc(id)}" aria-label="${esc(name)}: ${x.dropCard}" title="${x.dropCard}">${ICONS.no}</button>` : ""}${
+        `<li data-id="${esc(id)}"><button class="topiccard" data-action="choose" data-id="${esc(id)}" aria-label="${esc(name)}${add ? `, ${progressText(l)}` : l ? `, ${progressText(l)}` : ""}"><span class="disc">${inner}</span>${add && cards().length ? "" : `<strong${longClass(name)}>${esc(name)}</strong>`}<span class="lower">${add || (l ? numbers(l, id === priority()) : "")}</span></button>${id && l ? `<button class="corner" data-action="topic" data-id="${esc(id)}" aria-label="${esc(name)}${x.colon}${x.viewWords}" title="${x.viewWords}">${ICONS.list}</button><button class="corner removecard" data-action="dropCard" data-id="${esc(id)}" aria-label="${esc(name)}${x.colon}${x.dropCard}" title="${x.dropCard}">${ICONS.no}</button>` : ""}${id && id === randomCard() ? `<button class="keepCard" data-action="keepCard" data-id="${esc(id)}" aria-label="${x.keep}${x.colon}${esc(name)}">${ICONS.plus}${x.keep}</button>` : ""}${
           add && cards().length
             ? `<div class="scopeSwitch" role="group">${[
                 [1, x.myTopics],
@@ -1420,7 +1420,7 @@
             `<span class="amounts">${ability().enough ? `<b>${CEFR[cefrIndex()]}</b>` : ""}${numbers(counts(firstCard()))}</span>`,
           ],
           ...cards().map(id => [id, topicName(id), counts(id), picture(id)]),
-          ...(z ? [[z, topicName(z), counts(z), picture(z)]] : []),
+          ...(z ? [[z, topicName(z), counts(z), `${picture(z)}<i class="diceMark">${ICONS.dice}</i>`]] : []),
           [REQUEST_CARD, x.add, null, ICONS.plus],
         ];
       return `${mainHeader(`<h1 class="visuallyHidden">${x.title}</h1>`)}
@@ -1445,7 +1445,7 @@
     end() {
       const x = T(),
         all = round.correct + round.wrong;
-      return `<div class="big">${ring(round.correct / all, `<b>${round.correct}</b>`)}<h1>${round.finished && !round.free ? x.finished : round.correct * 2 >= all ? x.wellDone : x.keepGoing}</h1><p>${x.ofCards(all)} · ${duration(round.time)}</p></div>
+      return `<div class="big">${ring(round.correct / all, `<b>${round.correct}</b>`)}<h1>${round.finished && !round.free ? x.finished : round.correct * 2 >= all ? x.wellDone : x.keepGoing}</h1><p>${x.ofCards(all, round.correct)} · ${duration(round.time)}</p></div>
     <div class="next"><button class="full" data-action="next">${ICONS.play}${x.learnOn}</button>${iconButton("start", "house", x.done)}</div>${missedList(round.missedWords)}`;
     },
     topic() {
@@ -1516,9 +1516,9 @@
         w = direction(),
         flags = LANGUAGES.map(f => [f, flag(f), languageName(f)]);
       return `${header(x.settings)}<section class="sheet settingslist">
-    <h2>${x.cardShows}: ${languageName(w.from)}</h2>${choices("from", w.from, flags)}
-    <h2>${x.youAnswer}: ${languageName(w.to)}</h2>${choices("to", w.to, flags)}
-    <h2>${x.levelShort}: ${CEFR[cefrIndex()]}</h2>${choices(
+    <h2>${x.cardShows}${x.colon}${languageName(w.from)}</h2>${choices("from", w.from, flags)}
+    <h2>${x.youAnswer}${x.colon}${languageName(w.to)}</h2>${choices("to", w.to, flags)}
+    <h2>${x.levelShort}${x.colon}${CEFR[cefrIndex()]}</h2>${choices(
       "setLevel",
       String(level()),
       x.levels.map((n, i) => [String(i + 1), `${ICONS["level" + (i + 1)]}<span>${n}</span>`]),
@@ -1602,7 +1602,7 @@
       date = t => new Date(t * 864e5).toLocaleDateString(y.place, { day: "numeric", month: "short", timeZone: "UTC" }),
       from = formatNumber(score[0][1]),
       shown = formatNumber(n1);
-    return `<section class="sheet curve"><h2>${y.curve}</h2><svg viewBox="0 0 340 150" role="img" aria-label="${y.curve}: ${date(offset)} ${from}, ${y.todayLabel} ${shown}">
+    return `<section class="sheet curve"><h2>${y.curve}</h2><svg viewBox="0 0 340 150" role="img" aria-label="${y.curve}${y.colon}${date(offset)} ${from}, ${y.todayLabel} ${shown}">
     <path class="area" d="${line}L${X(today)} 124L${X(offset)} 124Z"/><path class="line" d="${line}"/><circle cx="${X(t1)}" cy="${Y(n1)}" r="5"/>
     <text x="332" y="${Y(n1) > 34 ? Y(n1) - 13 : Y(n1) - 12}" text-anchor="end" class="value">${shown}</text>${Math.abs(score[0][1] - n1) > (upper - lower) * 0.2 ? `<text x="8" y="${Y(score[0][1]) - 10}">${from}</text>` : ""}
     <text x="8" y="145">${date(offset)}</text><text x="332" y="145" text-anchor="end">${y.todayLabel}</text></svg></section>`;
@@ -1802,7 +1802,7 @@
       const previous = Object.fromEntries(["levels", "position"].map(id => [id, S.docs[id]]));
       saveLevel(+b.dataset.id);
       again(b);
-      notify(`${T().levelShort}: ${CEFR[cefrIndex()]}`, T().undoLast, () => {
+      notify(`${T().levelShort}${T().colon}${CEFR[cefrIndex()]}`, T().undoLast, () => {
         for (const id in previous) previous[id] ? store(id, previous[id]) : erase(id);
         round = null;
         show();
@@ -1939,12 +1939,20 @@
       show();
       $(`.scopeSwitch [data-id="${m}"]`).focus({ preventScroll: true });
     },
+    // A random card becomes one of the person's own, so the next roll no longer replaces it
+    keepCard(b) {
+      addCard(b.dataset.id);
+      randomTopic = null;
+      frontCard = b.dataset.id;
+      show();
+      $(".carousel .active .topiccard")?.focus({ preventScroll: true });
+    },
     rollDice() {
       const id = rollDice();
       if (!id) return notify(T().haveAll);
       frontCard = id;
       show();
-      notify(`${T().dice}: ${topicName(id)}`);
+      notify(`${T().dice}${T().colon}${topicName(id)}`);
     },
     newTopic() {
       const t = (view.query || "").trim();

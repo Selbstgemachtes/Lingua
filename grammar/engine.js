@@ -33,10 +33,11 @@ const BACK = svg("M15 5l-7 7 7 7"), CHECK = svg("M5 12.500l4.500 4.500L19 7.500"
 // What an explaining language writes entirely itself (stations, replacements) is already finished
 const OWN = new Set(), collect = x => typeof x === "string" ? x.split(/<[^>]*>/).forEach(t => OWN.add(t.trim())) : x && typeof x === "object" && Object.values(x).forEach(collect);
 collect(W.stations); collect(W.replacements);
+const joined = s => s.replace(/(^|[\s(:])-(?=[\p{L}{])/gu, "$1-\u2060");                  // an ending never loses its hyphen at the end of a line
 const T = s => {
   const [, a, k, z] = /^(\s*)([^]*?)(\s*)$/.exec(s); if (!/\p{Script=Latin}{2}/u.test(k.replace(/\[\[.*?\]\]/g, ""))) return s;
   const t = W[k] ?? COMMON?.[k]; if (t === undefined && !OWN.has(k) && o.explain !== G.source) o.missing?.(k);
-  return a + (t ?? k.replace(/@\w+$/, "")) + z;                            // "Weg@reiter": the same text with another meaning
+  return a + joined(t ?? k.replace(/@\w+$/, "")) + z;                            // "Weg@reiter": the same text with another meaning
 };
 const ui = (s, ...x) => T(s).replace(/\{\}/g, () => x.shift());
 // Finished pieces stand between \x02 and \x03 and are not translated again
@@ -47,9 +48,13 @@ const finish = html => eachPiece(html, T).replace(/[\x02\x03]/g, "");
 /* ---------- Showing the language being learnt ---------- */
 const showsLatin = () => !!G.transliterate && S.latin, transliterate = s => G.transliterate(s, o.explain);
 const plain = s => s.replace(/\{\w:([^}]*)\}/g, "$1");
-const foreignOnly = s => fixed(`<span class="foreign${plain(s).length < 14 ? " nowrap" : ""}" lang="${G.id}">${s.replace(/\{(\w):([^}]*)\}/g, '<b class="$1">$2</b>')}</span>`);
-const foreign = s => foreignOnly(s) + (showsLatin() && /[а-яё]/i.test(s) ? " " + fixed(`<span class="latin" lang="${G.id}-Latn">${transliterate(s)}</span>`) : "");
-const text = (s, full = foreign) => eachPiece(s, t => t.trim() ? fixed(T(t).replace(/\[\[(.*?)\]\]/g, (_, x) => full(x))) : t);
+const foreignOnly = s => fixed(`<span class="foreign${plain(s).length < 14 ? " nowrap" : ""}" lang="${G.id}">${joined(s).replace(/\{(\w):([^}]*)\}/g, '<b class="$1">$2</b>')}</span>`);
+const foreign = s => foreignOnly(s) + (showsLatin() && /[а-яё]/i.test(s) ? " " + fixed(`<span class="latin" lang="${G.id}-Latn">${joined(transliterate(s))}</span>`) : "");
+const text = (s, full = foreign, loose = x => x) => eachPiece(s, t => t.trim() ? fixed(T(t).split(/(\[\[.*?\]\])/).map((x, i) => i % 2 ? full(x.slice(2, -2)) : loose(x)).join("")) : t);
+// Running explanations stay free of Latin letters: every word of the other script stands out, and with Latin letters on a tap shows how to read it
+const inline = s => showsLatin() && /[а-яё]/i.test(s) && /\p{L}/u.test(transliterate(s)) ? foreignOnly(s).replace('<span class="foreign', () => `<span role="button" tabindex="0" data-action="peek" data-latin="${joined(transliterate(s))}" class="foreign peek`) : foreignOnly(s);
+const loose = s => G.transliterate ? s.replace(/(?:-\u2060?)?[а-яё][а-яё\u0301\u2060-]*/gi, x => inline(x)) : s;
+const running = s => text(s, inline, loose);
 
 /* ---------- Building blocks ---------- */
 const roundButton = back => back ? `<a class="round" href="#${back}" aria-label="Zurück">${BACK}</a>` : o.home ? `<button class="round" data-action="home" aria-label="Startseite">${HOME}</button>` : "<i></i>";
@@ -58,7 +63,7 @@ const MARKS = { right: svg("M5 12.500l4.500 4.500L19 7.500"), wrong: svg("M7 7l1
 const tabs = active => `<nav class="tabs">${[["path", "Weg@reiter"], ["overview", "Übersicht"]].map(([id, n]) => `<a href="#${id}"${id === active ? ' aria-current="page"' : ""}>${n}</a>`).join("")}</nav>`;
 const chips = (field, names, kind = "chips") => `<div class="${kind}">${names.map((n, i) => `<button data-action="${field}" data-i="${i}" aria-pressed="${A[field] === i}">${text(n, foreignOnly)}</button>`).join("")}</div>`;
 const sheet = (...x) => `<section class="sheet">${x.join("")}</section>`;
-const hint = (...x) => `<div class="hint">${x.map(z => `<p>${text(z)}</p>`).join("")}</div>`;
+const hint = (...x) => `<div class="hint">${x.map(z => `<p>${running(z)}</p>`).join("")}</div>`;
 const CASES = G.cases || [], PERSON_WORDS = G.persons.map(p => p[0]), GLOSSES = G.persons.map(p => p[1]);
 const sentences = (...l) => `<ul class="examples">${l.map(([r, d]) => `<li>${foreign(r)}<small>${d}</small>${listen(r)}</li>`).join("")}</ul>`;
 const list = (...l) => `<table class="words">${l.map(([r, d]) => `<tr><td>${foreign(r)}</td><td>${d}</td></tr>`).join("")}</table>`;
@@ -88,7 +93,7 @@ const nextStation = () => ST.findIndex(s => !S.done.includes(s.id)) + 1;
 function pathPage() {
   const current = nextStation(), X = [12, 42, 60, 44, 16, 40, 60];
   return `${mainTitle()}${tabs("path")}<div class="path">${G.parts.map((t, k) => { const l = ST.map((s, i) => ({ ...s, n: i + 1 })).filter(s => s.t === k), p = l.map((s, i) => [X[i % 7] + 32, i * 88 + 44]);
-    const complete = l.every(s => S.done.includes(s.id)); return `<details${complete ? "" : " open"}><summary><h2>${t}</h2>${complete ? `<span class="ok">${CHECK}geschafft</span>` : ""}</summary><div class="trail"><svg viewBox="0 0 160 ${l.length * 88}" preserveAspectRatio="none" style="width:160px;height:${l.length * 88}px" aria-hidden="true"><path d="M${p[0]}${p.slice(1).map(([x, y], i) => `C${p[i][0]} ${p[i][1] + 44} ${x} ${y - 44} ${x} ${y}`).join("")}"/></svg><ol>${l.map((s, i) => { const f = S.done.includes(s.id); return `<li style="--x:${X[i % 7]}px" class="${f ? "done" : s.n === current ? "current" : ""}"><a href="#station-${s.n}"><i>${f ? CHECK : s.n}</i><span><strong>${s.name}${f ? '<span class="visually-hidden">, geschafft</span>' : ""}</strong><small>${text(s.short)}</small></span></a></li>`; }).join("")}</ol></div></details>`; }).join("")}</div>`;
+    const complete = l.every(s => S.done.includes(s.id)); return `<details${complete ? "" : " open"}><summary><h2>${t}</h2>${complete ? `<span class="ok">${CHECK}geschafft</span>` : ""}</summary><div class="trail"><svg viewBox="0 0 160 ${l.length * 88}" preserveAspectRatio="none" style="width:160px;height:${l.length * 88}px" aria-hidden="true"><path d="M${p[0]}${p.slice(1).map(([x, y], i) => `C${p[i][0]} ${p[i][1] + 44} ${x} ${y - 44} ${x} ${y}`).join("")}"/></svg><ol>${l.map((s, i) => { const f = S.done.includes(s.id); return `<li style="--x:${X[i % 7]}px" class="${f ? "done" : s.n === current ? "current" : ""}"><a href="#station-${s.n}"><i>${f ? CHECK : s.n}</i><span><strong>${s.name}${f ? '<span class="visually-hidden">, geschafft</span>' : ""}</strong><small>${text(s.short, foreignOnly, loose)}</small></span></a></li>`; }).join("")}</ol></div></details>`; }).join("")}</div>`;
 }
 function overviewPage() {
   const { facts, groups, contrast } = G.overview, k = ([id, sample, name = SHEETS[id][0]]) => sample ? `<li><a href="#${id}"><strong>${name}</strong>${foreignOnly(sample)}</a></li>`
@@ -100,7 +105,7 @@ function overviewPage() {
 }
 function station(n) {
   const s = ST[n - 1], more = s.sheet ? `<a class="action secondary" href="#${s.sheet}">${fixed(ui("Zum Nachschlagen: {}", T(SHEETS[s.sheet][0])))}</a>` : "";
-  return `${header(s.name, "path")}${sheet(`${s.purpose ? `<p class="purpose">${text(s.purpose)}</p>` : ""}<p class="rule">${text(s.rule)}</p><div class="board">${text(s.table)}</div>${sentences(...s.examples)}${hint(s.note)}${s.words ? `<h2 class="small">Wörter dazu</h2><ul class="new-words">${s.words.map(([r, d]) => `<li>${foreign(r)}<small>${d}</small></li>`).join("")}</ul>` : ""}`)}<a class="action" href="#practice-${n}">${U?.n === n && U.i ? "Weiter üben" : "Ausprobieren"}</a>${more}`;
+  return `${header(s.name, "path")}${sheet(`${s.purpose ? `<p class="purpose">${running(s.purpose)}</p>` : ""}<p class="rule">${running(s.rule)}</p><div class="board">${text(s.table)}</div>${sentences(...s.examples)}${hint(s.note)}${s.words ? `<h2 class="small">Wörter dazu</h2><ul class="new-words">${s.words.map(([r, d]) => `<li>${foreign(r)}<small>${d}</small></li>`).join("")}</ul>` : ""}`)}<a class="action" href="#practice-${n}">${U?.n === n && U.i ? "Weiter üben" : "Ausprobieren"}</a>${more}`;
 }
 const shuffle = l => l.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
 const DRAW = 5;
@@ -119,7 +124,7 @@ function practice(n) {
   // with ___ in the sentence the choices are words of the language, without ___ meanings, in reading stations sounds
   const p = U.queue[U.i], [question, sentence, [right], tip] = s.practice[U.cards[p]], w = U.choice, answered = w !== null, reading = s.reading, hasGap = sentence.includes("___"), full = sentence.replace("___", () => right), de = text(question, foreignOnly);
   const field = answered ? `<u class="right">${right}</u>` : `<u><span class="visually-hidden">${T("Lücke")}</span>&nbsp;</u>`, options = U.order[p], showOption = x => reading ? fixed(x) : hasGap ? foreign(x) : fixed(T(x)), long = options.some(x => (hasGap || reading ? x : T(x)).length > 13);
-  const shownTip = reading ? text(tip, x => `<b>${foreignOnly(x)}</b>`) : text(tip);
+  const shownTip = reading ? text(tip, x => `<b>${foreignOnly(x)}</b>`, loose) : running(tip);
   return `${header("", `station-${n}`, reading).replace(/<h1.*<\/h1>/, () => `<h1 class="steps" tabindex="-1" aria-label="${fixed(U.i < DRAW ? ui("Aufgabe {} von {}", U.i + 1, DRAW) : T("Wiederholung"))}">${U.results.map((e, i) => `<i class="${e ? "right" : e === 0 ? "wrong" : ""}${i === p && !answered ? " active" : ""}">${e ? MARKS.right : e === 0 ? MARKS.wrong : ""}</i>`).join("")}</h1>`)}
   <div class="gap"><p>${reading ? (answered ? de : "Wie liest man das?") : U.i >= DRAW ? fixed(ui("Noch einmal: {}", de)) : de}</p><strong lang="${G.id}">${fixed(sentence.replace("___", () => field))}</strong>${reading ? (answered ? `<span class="latin">${fixed(right)}</span>` : "") : showsLatin() ? `<span class="latin">${fixed(transliterate(answered ? full : sentence))}</span>` : ""}${answered ? listen(full) : ""}</div>
   <div class="feedback" role="status">${answered ? `<p><b>${w === right ? "Richtig." : "Nicht ganz."}</b> ${shownTip}</p>` : ""}</div>
@@ -148,8 +153,16 @@ function show(fresh) {
 }
 // on the path go straight to the next station
 function scrollToCurrent() { if (!styles.sheet) return; const d = app.querySelector(".current"); if (h === "path" && !scrolls.path && d && d.getBoundingClientRect().bottom > innerHeight * .8) d.scrollIntoView({ block: "center" }); }
+let bubble = null;                                                       // the reading of one tapped word
+const hideBubble = () => { bubble?.el.remove(); bubble = null; };
 const ACTIONS = {
   home() { o.home(); return true; },
+  peek(d, b) {
+    const same = bubble?.word === b; hideBubble(); if (same) return true;
+    const el = document.createElement("div"), at = b.getClientRects()[0], box = app.getBoundingClientRect(); el.className = "bubble"; el.setAttribute("role", "status"); el.lang = `${G.id}-Latn`; app.append(el); el.textContent = d.latin;
+    el.style.left = `${Math.max(8, Math.min(at.left + at.width / 2 - el.offsetWidth / 2, document.documentElement.clientWidth - el.offsetWidth - 8)) - box.left}px`; el.style.top = `${at.top - box.top - el.offsetHeight - 6}px`;
+    bubble = { el, word: b }; return true;
+  },
   latin() { S.latin = !S.latin; save(); },
   n(d) { A.n = Math.min(30, Math.max(1, A.n + +d.i)); },
   answer(d) { const p = U.queue[U.i], right = d.w === ST[U.n - 1].practice[U.cards[p]][2][0]; U.choice = d.w; U.results[p] = right ? (U.results[p] === 0 ? 2 : 1) : 0; if (!right) { U.queue.push(p); U.repeated = p; } },
@@ -161,11 +174,12 @@ let lastTap = 0;                                                           // a 
 app.onclick = e => {
   if (e.target.closest(".action, .answers button")) { if (e.timeStamp - lastTap < 300) { e.preventDefault(); return; } lastTap = e.timeStamp; }
   const a = e.target.closest("a[href^='#']"); if (a) { if (e.ctrlKey || e.metaKey) return; e.preventDefault(); return o.go ? o.go(a.getAttribute("href").slice(1)) : api.show(a.getAttribute("href").slice(1)); }
-  const b = e.target.closest("[data-action]"); if (!b) return;
-  const { action, i } = b.dataset; if (ACTIONS[action] ? ACTIONS[action](b.dataset) === true : void (A[action] = +i)) return;
+  const b = e.target.closest("[data-action]"); if (b?.dataset.action !== "peek") hideBubble(); if (!b) return;
+  const { action, i } = b.dataset; if (ACTIONS[action] ? ACTIONS[action](b.dataset, b) === true : void (A[action] = +i)) return;
   show(false);
   (app.querySelector(action === "answer" ? '[data-action="next"]' : action === "next" || action === "again" ? "h1" : `[data-action="${action}"]${i ? `[data-i="${i}"]` : ""}`))?.focus({ preventScroll: true });
 };
+app.onkeydown = e => { if (e.key === "Escape" && bubble) { hideBubble(); e.stopPropagation(); } if ((e.key === "Enter" || e.key === " ") && e.target.matches("[role=button]")) { e.preventDefault(); e.target.click(); } };
 const voicesChanged = () => { if (findVoice()) show(false); };
 findVoice(); window.speechSynthesis?.addEventListener?.("voiceschanged", voicesChanged);
 const api = {
@@ -174,7 +188,7 @@ const api = {
   update(s) { if (s.done) S.done = s.done.map(String); if (s.latin !== undefined) S.latin = s.latin; show(false); },
   // only for tests: sends every card through the translation once
   check() { ST.forEach(s => s.practice.forEach(([f, sentence, options, tip]) => { text(f); text(tip); if (!sentence.includes("___") && !s.reading) options.forEach(T); })); },
-  close() { window.speechSynthesis?.removeEventListener?.("voiceschanged", voicesChanged); app.onclick = null; app.innerHTML = ""; },
+  close() { window.speechSynthesis?.removeEventListener?.("voiceschanged", voicesChanged); app.onclick = app.onkeydown = null; app.innerHTML = ""; },
 };
 api.show(o.place);
 return api;

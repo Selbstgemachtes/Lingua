@@ -253,7 +253,7 @@
       wrongFile: "Этот файл не является резервной копией этого сайта.",
       app: "Добавить на главный экран как приложение",
       appIos: "Как приложение: нажми внизу «Поделиться», затем «На экран „Домой“».",
-      legal: "Данные и источники",
+      legal: "Приватность и источники",
       requestNeedsAccount: "Запрашивать темы можно с аккаунтом. Новые слова регулярно появляются и без него.",
       requestText:
         "Опиши в нескольких предложениях, в какой ситуации тебе нужен язык. Claude сделает из этого темы для всех, кто здесь учится, и поставит самые нужные слова первыми. Пожалуйста, без имён и личных данных.",
@@ -325,11 +325,11 @@
       requestNeedsAccount: "Avec un compte, tu peux demander des thèmes. De nouveaux mots arrivent aussi régulièrement sans compte.",
       requestText:
         "Décris en quelques phrases dans quelle situation tu as besoin de la langue. Claude en fait des thèmes pour tous ceux qui apprennent ici, avec les mots les plus urgents d'abord. Pas de noms ni d'informations personnelles, s'il te plaît.",
-      requestQuestion: "Pour quoi as-tu besoin de la langue ?",
+      requestQuestion: "Pour quoi as-tu besoin de la langue ?",
       thanks:
-        "Merci ! Claude prépare tes thèmes. Cela prend quelques minutes, tu peux continuer à apprendre. Ensuite, ils seront au début de ta page d'accueil.",
+        "Merci ! Claude prépare tes thèmes. Cela prend quelques minutes, tu peux continuer à apprendre. Ensuite, ils seront au début de ta page d'accueil.",
       requestError: "Le formulaire ne se charge pas pour le moment.",
-      foreignQuestion: "Il y a sur cet appareil une progression qui ne vient pas de ce compte. Est-ce la tienne ?",
+      foreignQuestion: "Il y a sur cet appareil une progression qui ne vient pas de ce compte. Est-ce la tienne ?",
       foreignYes: "Oui, l'ajouter",
       foreignNo: "Non, la garder à part",
       foreignText: "Gardée à part, elle reste sur cet appareil et revient après la déconnexion.",
@@ -337,7 +337,7 @@
       forgotten: "Un mot de passe oublié ne peut pas être réinitialisé. Dans ce cas, crée un nouveau compte. La progression sur cet appareil te suivra.",
       fileSaved: "Le fichier est enregistré.",
       accountCreated: "Ton compte est prêt. Ta progression est enregistrée.",
-      requestArrived: t => `Ta demande est prête : ${t}`,
+      requestArrived: t => `Ta demande est prête : ${t}`,
       requestRefused: "Ta demande n'a pas pu devenir un thème. N'hésite pas à la décrire autrement.",
       requestReady: "Ta demande est prête.",
       requestRunning: "Ta dernière demande est encore en cours.",
@@ -966,7 +966,7 @@
     };
     A.ACTIONS.request = () => newRequest("");
     A.ACTIONS.newTopic = () => newRequest(document.getElementById("topicsearch")?.value.trim() || "");
-    A.ACTIONS.more = b => newRequest(A.T().moreAbout(A.topicName(b.dataset.id)) + ": ");
+    A.ACTIONS.more = b => newRequest(A.T().moreAbout(A.topicName(b.dataset.id)) + A.T().colon);
     A.VIEWS.request = () => {
       const x = X(),
         title = x.requestQuestion;
@@ -1021,7 +1021,7 @@
       logIn: () =>
         `<div class="links">` +
         (CONFIG.firebase && !user ? `<button class="text" data-action="account">${X().haveAccount}</button>` : "") +
-        (user ? "" : `<button class="text" data-action="load">${X().backup}: ${X().openFile}</button>${FILE_INPUT}`) +
+        (user ? "" : `<button class="text" data-action="load">${X().backup}${A.T().colon}${X().openFile}</button>${FILE_INPUT}`) +
         `<button class="text" data-action="legal">${X().legal}</button></div>`,
       begin,
       changed,

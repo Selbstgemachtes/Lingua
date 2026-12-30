@@ -5,7 +5,7 @@
   --sky: light-dark(#ffe6d8, #1c1714); --wave: light-dark(#ffd2b8, #2a201b); --title: light-dark(#0f5560, #ffd9c4); --mist: light-dark(#0f556040, #ffd9c440);
   --surface: light-dark(#fff, #142326); --field: light-dark(#eef5f4, #20363a); --text: light-dark(#12363c, #eef5f4); --quiet: light-dark(#4f666a, #a9bbbc); --line: light-dark(#dfe9e8, #2a4146);
   --teal: light-dark(#0f5560, #17626e); --teal-light: light-dark(#17626e, #217380);
-  --play: #d9653a; --button: light-dark(#bf4f26, #c9592f); --accent: light-dark(#0f5560, #93d3d5); --yes: #8fd6c9; --no: #f4a07a;
+  --play: #d9653a; --button: light-dark(#bf4f26, #bd5029); --accent: light-dark(#0f5560, #93d3d5); --yes: #8fd6c9; --no: #f4a07a;
   --N: light-dark(#d5e4e3, #35545a); --G: light-dark(#ffc7ac, #84401f); --D: light-dark(#fbe08f, #6a5312); --A: light-dark(#a5e2d5, #12665a); --I: light-dark(#e6cdee, #61416f); --P: light-dark(#bcdcf7, #21507a);
 }
 * { box-sizing: border-box; margin: 0; min-width: 0; }
@@ -23,7 +23,7 @@ button { min-height: 2.75rem; padding: .4rem 1.1rem; border: 0; border-radius: 1
 .round { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border-radius: 50%; background: var(--surface); color: var(--accent); } .round svg { width: 1.5rem; }
 .top > i { flex: none; width: 2.75rem; }
 .abc { flex: none; min-width: 2.75rem; padding: .2rem .5rem; font-weight: 750; line-height: 1; background: var(--surface); color: var(--accent); } .abc small { display: block; margin-top: .15rem; font-size: .8rem; font-weight: 500; } .abc[aria-pressed=true] { background: var(--teal); color: #fff; }
-.tabs { display: flex; gap: .3rem; padding: .3rem; border-radius: 2rem; background: var(--wave); }
+.tabs { max-width: 32rem; margin-inline: auto; display: flex; gap: .3rem; padding: .3rem; border-radius: 2rem; background: var(--wave); }
 .tabs a { flex: 1; padding: .65rem; border-radius: 2rem; text-align: center; font-weight: 650; } .tabs [aria-current] { background: var(--teal); color: #fff; }
 
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -47,7 +47,7 @@ u.stress { position: relative; text-decoration: none; } u.stress::after { conten
 .trail li { position: relative; height: 5.5rem; }
 .trail a { display: flex; align-items: center; gap: .9rem; height: 100%; padding-left: var(--x); }
 .trail i { flex: none; display: grid; place-items: center; width: 4rem; height: 4rem; border-radius: 50%; background: var(--teal); color: #fff; font: 800 1.5rem/1 Onest, sans-serif; } .trail i svg { width: 1.9rem; }
-.trail strong { display: block; line-height: 1.2; font-weight: 750; } .trail small { font-size: .9rem; opacity: .85; }
+.trail strong { display: block; line-height: 1.2; font-weight: 750; } .trail small { display: block; margin-top: .15rem; font-size: .9rem; line-height: 1.25; }
 .trail .done i { background: var(--yes); color: #0a4a46; }
 .trail .current i { width: 5rem; height: 5rem; margin-left: -.5rem; background: var(--play); font-size: 1.9rem; box-shadow: 0 0 0 .4rem var(--sky), 0 .7rem 1.5rem .3rem light-dark(#d9653a70, #0008); } .trail .current { margin-right: -.5rem; } .trail .current strong { font-size: 1.25rem; font-weight: 800; }
 
@@ -139,7 +139,15 @@ td .foreign, th .foreign { font-weight: 600; }
 .word-order { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem; padding: .35rem 0; font-size: min(1.05rem, 4.6vw); font-weight: 650; line-height: 1.2; text-align: center; } .word-order > span { padding: .4rem .6rem; border-radius: .8rem; background: var(--surface); } .word-order > .V { border-radius: .8rem !important; box-shadow: inset 0 0 0 2px var(--play); } .word-order small { display: block; font-size: .78em; font-weight: 400; color: var(--quiet); } .sheet > .word-order > span { background: var(--field); }
 .timeline { margin: 0; padding: .3rem 0; text-align: center; } .timeline svg { width: 100%; max-width: 17rem; margin: auto; fill: none; stroke-linecap: round; stroke-linejoin: round; } .timeline .axis { stroke: var(--quiet); stroke-width: 1.5; } .timeline circle { fill: var(--play); } .timeline .thick { stroke: var(--play); stroke-width: 9; } .timeline .wave { stroke: var(--play); stroke-width: 4; } .timeline .dots { stroke: var(--play); stroke-width: 8; stroke-dasharray: .1 20; } .timeline text { fill: var(--quiet); font-size: 9px; font-family: inherit; } .timeline figcaption { font-size: .92rem; } .case .timeline svg { max-width: 12rem; margin: 0; } .case .timeline { padding: 0; }
 .row-heads th { text-align: left; } .tight td, .tight th { font-size: .95rem; }
-/* same script: words of the language being learnt stand out by colour in the explanations */
-[data-script=same] :is(.hint, .rule, .feedback, .trail small, .contrast, figcaption) .foreign { color: light-dark(#a8431d, #f4a07a); font-weight: 650; } [data-script=same] .rule .foreign { font-weight: 750; } .hint .nowrap, .rule .nowrap { white-space: nowrap; }
+/* words of the language being learnt stand out by colour in the explanations */
+#app :is(.hint, .rule, .feedback, .trail small, .contrast, figcaption) .foreign { color: light-dark(#a8431d, #f4a07a); font-weight: 650; } #app .rule .foreign { font-weight: 750; } .hint .nowrap, .rule .nowrap { white-space: nowrap; }
 .contrast li, .facts li { overflow-wrap: anywhere; hyphens: auto; }
 @media (max-width: 370px) { .tight td, .tight th { font-size: min(.85rem, 4.1vw); padding-inline: 1px; } }
+#app .trail small .foreign { color: light-dark(#9a3b17, #f4a07a); }
+#app { padding-top: calc(.4rem + env(safe-area-inset-top)); }   /* .top brings the rest */
+/* Latin letters: always small and teal right below the word, so that they are neither the word nor its meaning */
+[data-script=other] .latin { display: block; color: light-dark(#1d6c74, #93d3d5); } [data-script=other] :is(td, th, li, span) > small { color: var(--text); }
+[data-script=other] :is(.v, .perfective, .gap, .m, .f, .n) .latin, [data-script=other] :is(.m, .f, .n, .perfective) small { color: inherit; } .answers :is(.right, .wrong) .latin { color: inherit !important; }
+#app { position: relative; } .peek { cursor: pointer; text-decoration: underline dotted 1.5px; text-underline-offset: .22em; }
+.bubble { position: absolute; z-index: 3; width: max-content; max-width: min(18rem, 90vw); padding: .35rem .8rem; border-radius: .9rem; background: var(--teal); color: #fff; font-size: 1rem; font-weight: 600; line-height: 1.25; box-shadow: 0 .3rem 1rem #0005; }
+[data-script=other] .prepositions .latin { display: inline; } [data-script=other] .change td small { display: block; } [data-script=other] .change td small::before { content: none; }
