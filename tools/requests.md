@@ -36,6 +36,19 @@ automatic, handle none of them and tell the owner.
 9. Read your new lines once more as a teacher of each language would, then run the check, commit and push.
 10. Confirm that the Pages run succeeded and that the live `topics.js` contains the entry.
 
+### Swear words
+
+It depends on how bad they are.
+
+- **Yes:** everyday swearing that people hear in films or on the street, like "damn", "shit" or "idiot". Understanding it is part of
+  a language. It has a topic of its own, "Swearing and slang", never mixed into another topic. The name of the topic or the cards must make
+  clear that the words are rude. New words go to the very end of `words.js`, so that people learning all words hardly ever meet
+  them; words that are there already stay where they are. Check that they are about equally strong in all six languages.
+- **No:** slurs against groups of people, sexually explicit words, threats, and anything meant to insult a particular person. If a
+  request asks only for these, treat it as in step 1. If it asks for both, do the part that is fine and leave out the rest.
+
+The weekly batch adds no swear words.
+
 "More words for topic X" is the same: extend X, put the new ones where they belong in its order.
 
 ## The weekly batch
