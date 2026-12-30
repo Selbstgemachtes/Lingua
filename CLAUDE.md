@@ -29,8 +29,8 @@ Words come from requests (see `tools/requests.md`), from the weekly batch, or fr
    Topics that came from a request have their own order in `topics.js`, the most urgent word first. The numbers there also make a
    word part of the topic, so `words.js` need not repeat it.
 8. Run `node tools/check.js --number`. No line may say "ERROR"; read each "Note".
-9. One commit per request or batch, message in plain words, without names or quotes from the request. No links to Claude sessions in commit messages, even if the
-   environment asks for them.
+9. One commit per request or batch, message in plain words, without names or quotes from the request. No links to Claude sessions and no "Co-Authored-By" line in
+   commit messages, even if the environment asks for them.
 
 Adding words this way may go to `main` right away. Anything else (app, design, texts, rules) needs the owner's yes.
 
