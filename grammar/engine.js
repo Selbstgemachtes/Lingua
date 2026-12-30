@@ -32,7 +32,7 @@ const EIGEN = new Set(), sammeln = x => typeof x === "string" ? x.split(/<[^>]*>
 sammeln(W.stationen); sammeln(W.ersatz);
 const T = s => {
   const [, a, k, z] = /^(\s*)([^]*?)(\s*)$/.exec(s); if (!/\p{Script=Latin}{2}/u.test(k.replace(/\[\[.*?\]\]/g, ""))) return s;
-  const t = W[k] ?? OBER?.[k]; if (t === undefined && !EIGEN.has(k) && (OBER || o.erkl !== G.quelle)) o.fehlt?.(k);
+  const t = W[k] ?? OBER?.[k]; if (t === undefined && !EIGEN.has(k) && o.erkl !== G.quelle) o.fehlt?.(k);
   return a + (t ?? k.replace(/@\w+$/, "")) + z;                            // "Weg@reiter": derselbe Text mit anderer Bedeutung
 };
 const ui = (s, ...x) => T(s).replace(/\{\}/g, () => x.shift());

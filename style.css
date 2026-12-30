@@ -211,7 +211,7 @@ summary { padding: 1rem 0; border-top: 1px solid var(--rule); font-size: 1.1rem;
 .options button { min-height: min(3.7rem, 9.5vh); font-size: min(1.15rem, 6vw); } .options { gap: min(.6rem, 1.4vh); }
 .hand { flex: none; width: min(3.6rem, 9vh); height: min(3.6rem, 9vh); } .card > span { padding-top: min(3.4rem, 8vh); } .card .disc { width: min(11rem, 24vh, 42vw); padding: min(1.6rem, 3.5vh); }
 .scopeSwitch { left: min(1rem, 16px); right: min(1rem, 16px); bottom: min(1.3rem, 20px); } .scopeSwitch button { min-height: 2.75em; font-size: min(1rem, 4.4vw); } .topiccard .amounts { font-size: min(1.05rem, 4.6vw); } .carousel li:has(.scopeSwitch) .topiccard { padding: min(1.25rem, 20px) min(1.25rem, 20px) min(5.2rem, 88px); }
-.topiccard { container-type: size; } .topiccard .disc { width: min(13.5rem, 100%, 27vh, 64cqh); }
+.topiccard { container-type: size; } .topiccard .disc { width: min(13.5rem, 100%, 27vh, 54cqh); }
 .actions button { font-size: min(.9rem, 4.2vw); } .actions .play { font-size: min(1.1rem, 5vw); }
 /* Landscape: card on the left, buttons on the right */
 @media (max-height: 30rem) and (orientation: landscape) {
@@ -239,3 +239,8 @@ summary { padding: 1rem 0; border-top: 1px solid var(--rule); font-size: 1.1rem;
 .areaTabs { display: flex; justify-content: center; gap: 1.6rem; } .areaTabs button { min-height: 2.75rem; padding: 0 .3rem; background: none; border-radius: .5rem; font-size: 1.1rem; font-weight: 600; opacity: .7; }
 .areaTabs [aria-current] { opacity: 1; font-weight: 800; text-decoration: underline; text-decoration-thickness: .2rem; text-underline-offset: .45rem; text-decoration-color: var(--play); }
 #app.grammar { max-width: none; padding: 0; } #app.grammar > .areaTabs { padding-top: calc(.5rem + env(safe-area-inset-top)); } #app.grammar > .middle { margin: 0; } #app.grammar .error { max-width: 30rem; margin: 2rem auto; }
+
+/* Legal and privacy */
+.legal h2 { margin: 1.4rem 0 .3rem; } .legal h2:first-child { margin-top: 0; } .legal p { margin: 0; line-height: 1.5; overflow-wrap: anywhere; } .legal a { color: inherit; }
+.links { display: flex; flex-wrap: wrap; justify-content: center; } @media (max-height: 640px) { .welcome { gap: .5rem; } .links button { min-height: 2.75rem; padding: .3rem .5rem; font-size: .95rem; } }
+@media (max-height: 600px) { .welcome > .picture { display: none; } }

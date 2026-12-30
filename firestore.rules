@@ -28,5 +28,7 @@ service cloud.firestore {
     }
     // Address of the request form (field "url"), for members only
     match /config/requestForm { allow get: if isMember(); }
+    // Who runs the site (field "text"), shown on its privacy page. Kept here so that it is not in the public repository.
+    match /config/contact { allow get: if true; }
   }
 }

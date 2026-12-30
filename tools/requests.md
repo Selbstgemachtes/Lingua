@@ -44,3 +44,4 @@ automatic, handle none of them and tell the owner.
    still missing: new words of daily life, thin topics, missing everyday phrases.
 2. Add about 30 words where the gaps are biggest, each at the line that fits its usefulness. Fewer good ones are better than 30.
 3. Check, commit and push as above.
+4. Delete every form entry that has been dealt with and is older than 30 days. `legal.js` promises this.

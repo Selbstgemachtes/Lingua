@@ -52,9 +52,8 @@
       wrongFile: "Diese Datei ist keine Sicherung von Lingua.",
       app: "Als App auf den Startbildschirm",
       appIos: "Als App: unten auf Teilen tippen, dann auf „Zum Home-Bildschirm“.",
-      data: "Deine Daten",
-      dataText:
-        "Ohne Konto bleibt alles auf diesem Gerät. Mit Konto speichert Google Firebase deinen Benutzernamen und deinen Lernstand. Wünsche gehen über ein Formular von Tally an Claude, das die Wörter schreibt. Es gibt keine Werbung und keine Besucherstatistik. Mit „Konto löschen“ wird beides gelöscht.",
+      legal: "Impressum und Datenschutz",
+      contactMissing: "Angaben konnten nicht geladen werden.",
       requestNeedsAccount: "Themen wünschen geht mit einem Konto. Neue Wörter kommen auch ohne Konto regelmäßig dazu.",
       requestText:
         "Schreib in ein paar Sätzen, in welcher Lage du die Sprache brauchst. Claude macht daraus Themen für alle, die hier lernen, mit den dringendsten Wörtern zuerst. Bitte keine Namen und nichts Persönliches.",
@@ -121,9 +120,8 @@
       wrongFile: "This file is not a Lingua backup.",
       app: "Add to home screen as an app",
       appIos: "As an app: tap Share at the bottom, then “Add to Home Screen”.",
-      data: "Your data",
-      dataText:
-        "Without an account everything stays on this device. With an account, Google Firebase stores your username and your progress. Word requests go through a Tally form to Claude, which writes the words. There are no ads and no visitor statistics. “Delete account” deletes both.",
+      legal: "Legal and privacy",
+      contactMissing: "The details could not be loaded.",
       requestNeedsAccount: "You can request topics with an account. New words are added regularly even without one.",
       requestText:
         "Describe in a few sentences the situation you need the language for. Claude turns it into topics for everyone who learns here, with the most urgent words first. Please no names and nothing personal.",
@@ -191,9 +189,8 @@
       wrongFile: "Este archivo no es una copia de seguridad de esta página.",
       app: "Añadir a la pantalla de inicio como app",
       appIos: "Como app: toca Compartir abajo y luego «Añadir a pantalla de inicio».",
-      data: "Tus datos",
-      dataText:
-        "Sin cuenta, todo se queda en este dispositivo. Con cuenta, Google Firebase guarda tu nombre de usuario y tu progreso. Las peticiones de palabras llegan mediante un formulario de Tally a Claude, que escribe las palabras. No hay publicidad ni estadísticas de visitas. «Eliminar cuenta» borra ambos.",
+      legal: "Aviso legal y privacidad",
+      contactMissing: "No se han podido cargar los datos.",
       requestNeedsAccount: "Con una cuenta puedes pedir temas. También sin cuenta se añaden palabras nuevas con regularidad.",
       requestText:
         "Describe en unas frases en qué situación necesitas el idioma. Claude lo convierte en temas para todos los que aprenden aquí, con las palabras más urgentes primero. Por favor, sin nombres ni datos personales.",
@@ -259,9 +256,8 @@
       wrongFile: "Этот файл не является резервной копией этого сайта.",
       app: "Добавить на главный экран как приложение",
       appIos: "Как приложение: нажми внизу «Поделиться», затем «На экран „Домой“».",
-      data: "Твои данные",
-      dataText:
-        "Без аккаунта всё остаётся на этом устройстве. С аккаунтом Google Firebase хранит твоё имя пользователя и прогресс. Просьбы о словах через форму Tally получает Claude, который пишет слова. Нет ни рекламы, ни статистики посещений. «Удалить аккаунт» удаляет и то и другое.",
+      legal: "О сайте и данных",
+      contactMissing: "Не удалось загрузить данные.",
       requestNeedsAccount: "Запрашивать темы можно с аккаунтом. Новые слова регулярно появляются и без него.",
       requestText:
         "Опиши в нескольких предложениях, в какой ситуации тебе нужен язык. Claude сделает из этого темы для всех, кто здесь учится, и поставит самые нужные слова первыми. Пожалуйста, без имён и личных данных.",
@@ -329,9 +325,8 @@
       wrongFile: "Ce fichier n'est pas une sauvegarde de ce site.",
       app: "Ajouter à l'écran d'accueil comme application",
       appIos: "Comme application : touche Partager en bas, puis « Sur l'écran d'accueil ».",
-      data: "Tes données",
-      dataText:
-        "Sans compte, tout reste sur cet appareil. Avec un compte, Google Firebase enregistre ton nom d'utilisateur et ta progression. Les demandes de mots passent par un formulaire Tally et arrivent à Claude, qui écrit les mots. Il n'y a ni publicité ni statistiques de visite. « Supprimer le compte » efface les deux.",
+      legal: "Mentions légales",
+      contactMissing: "Impossible de charger les informations.",
       requestNeedsAccount: "Avec un compte, tu peux demander des thèmes. De nouveaux mots arrivent aussi régulièrement sans compte.",
       requestText:
         "Décris en quelques phrases dans quelle situation tu as besoin de la langue. Claude en fait des thèmes pour tous ceux qui apprennent ici, avec les mots les plus urgents d'abord. Pas de noms ni d'informations personnelles, s'il te plaît.",
@@ -399,9 +394,8 @@
       wrongFile: "Questo file non è una copia di sicurezza di questo sito.",
       app: "Aggiungi alla schermata Home come app",
       appIos: "Come app: tocca Condividi in basso, poi «Aggiungi alla schermata Home».",
-      data: "I tuoi dati",
-      dataText:
-        "Senza account tutto resta su questo dispositivo. Con un account, Google Firebase salva il tuo nome utente e i tuoi progressi. Le richieste di parole passano da un modulo di Tally e arrivano a Claude, che scrive le parole. Non ci sono pubblicità né statistiche sulle visite. «Elimina account» cancella entrambi.",
+      legal: "Note legali e privacy",
+      contactMissing: "Impossibile caricare i dati.",
       requestNeedsAccount: "Con un account puoi chiedere argomenti. Nuove parole arrivano regolarmente anche senza account.",
       requestText:
         "Descrivi in poche frasi in quale situazione ti serve la lingua. Claude ne ricava argomenti per tutti quelli che imparano qui, con le parole più urgenti per prime. Per favore, niente nomi né dati personali.",
@@ -813,6 +807,10 @@
           A.show({ name: "start" });
           A.notify(X().loggedOut);
         }),
+      legal() {
+        A.show({ name: "legal" });
+        loadLegal();
+      },
       foreign: b =>
         perform(async () => {
           if (!user) return;
@@ -871,17 +869,42 @@
         A.show();
       },
     });
+    // Rarely needed files, loaded only when they are
+    const loadScript = src =>
+      new Promise((yes, no) => {
+        const s = document.createElement("script");
+        s.src = src;
+        s.onload = yes;
+        s.onerror = no;
+        document.head.append(s);
+      });
     async function fromTrialVersion(docs) {
-      if (!window.LEGACY)
-        await new Promise((yes, no) => {
-          const s = document.createElement("script");
-          s.src = "legacy.js";
-          s.onload = yes;
-          s.onerror = no;
-          document.head.append(s);
-        });
+      if (!window.LEGACY) await loadScript("legacy.js");
       return window.LEGACY(docs, A.wordNumber, A.listLength);
     }
+
+    /* ---------- Legal and privacy: texts in legal.js, who runs the site in config/contact of the database ---------- */
+    let contact = null; // null: not loaded yet, "": failed
+    async function loadLegal() {
+      try {
+        if (!window.LEGAL) await loadScript("legal.js");
+        if (!contact) {
+          const host = CONFIG.emulator ? "http://127.0.0.1:8085" : "https://firestore.googleapis.com";
+          const answer = await fetch(`${host}/v1/projects/${CONFIG.firebase.projectId}/databases/(default)/documents/config/contact`);
+          contact = (await answer.json()).fields?.text?.stringValue || "";
+        }
+      } catch {
+        contact ||= "";
+      }
+      if (A.view() === "legal") A.show();
+    }
+    A.VIEWS.legal = () => {
+      const x = X(),
+        texts = window.LEGAL?.[A.siteLanguage()];
+      const lines = contact === null ? x.moment : contact ? esc(contact).replace(/\\n|\n/g, "<br>") : x.contactMissing;
+      return `${header(x.legal, A.hasDirection() && A.level() ? "settings" : "start")}<section class="sheet legal">${texts ? texts.map(([title, text]) => `<h2>${title}</h2><p>${text === "CONTACT" ? lines : text}</p>`).join("") : `<p role="status">${contact === null ? x.moment : x.error.network}</p>`}</section>`;
+    };
+
     document.addEventListener("change", async e => {
       if (e.target.id !== "file" || !e.target.files[0]) return;
       try {
@@ -1007,8 +1030,10 @@
     let persistAsked = false;
     return {
       logIn: () =>
+        `<div class="links">` +
         (CONFIG.firebase && !user ? `<button class="text" data-action="account">${X().haveAccount}</button>` : "") +
-        (user ? "" : `<button class="text" data-action="load">${X().backup}: ${X().openFile}</button>${FILE_INPUT}`),
+        (user ? "" : `<button class="text" data-action="load">${X().backup}: ${X().openFile}</button>${FILE_INPUT}`) +
+        `<button class="text" data-action="legal">${X().legal}</button></div>`,
       begin,
       changed,
       canRequest: () => !!CONFIG.firebase,
@@ -1023,7 +1048,7 @@
         return `${CONFIG.firebase ? `<h2>${x.account}</h2>${user ? `<button class="row" data-action="account">${esc(name(user))}</button>` : `<div class="two"><button data-action="account" data-id="active">${x.logIn}</button><button data-action="newAccount">${x.fresh}</button></div>`}` : ""}
       ${user ? "" : `<h2>${x.backup}</h2><p class="quiet">${x.backupText}</p><div class="two"><button data-action="save">${x.store}</button><button data-action="load">${x.openFile}</button></div>${FILE_INPUT}`}
       ${asApp() ? "" : installPrompt ? `<button class="row" data-action="asApp">${x.app}</button>` : ios ? `<p class="quiet">${x.appIos}</p>` : ""}
-      <details><summary>${x.data}</summary><p class="quiet">${CONFIG.firebase ? x.dataText : x.dataText.split(/(?<=\.) /)[0]}</p></details>`;
+      <button class="row" data-action="legal">${x.legal}</button>`;
       },
     };
   };

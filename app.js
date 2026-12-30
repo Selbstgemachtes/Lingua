@@ -1290,7 +1290,7 @@
   }
 
   /* ---------- Grammar: an area of its own. Engine and contents live in grammar/ and are loaded only when it is opened ---------- */
-  const GRAMMAR_IN = { ru: ["de", "en"], en: ["de"], es: ["de", "en"], fr: ["de", "en"], it: ["de", "en"] }; // per language: the languages it is explained in
+  const GRAMMAR_IN = { ru: ["de", "en"], en: ["de"], es: ["de", "en"], fr: ["de", "en"], it: ["de", "en"], de: ["en"] }; // per language: the languages it is explained in
   function explainedIn() {
     const languages = GRAMMAR_IN[targetLanguage()] || [];
     return languages.includes(siteLanguage()) ? siteLanguage() : languages.includes("en") ? "en" : null;
