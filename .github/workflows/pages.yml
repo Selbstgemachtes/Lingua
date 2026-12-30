@@ -11,8 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: node werkzeug/pruefen.js
-      - run: mkdir _site && cp -r *.html *.css *.js *.webmanifest bild schrift _site/
+      - run: node tools/check.js
+      - run: mkdir _site && cp -r *.html *.css *.js *.webmanifest img fonts grammar _site/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

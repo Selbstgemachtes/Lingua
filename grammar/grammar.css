@@ -135,7 +135,7 @@ td .z, th .z { font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 :host { --rand: min(1rem, 4vw); } #app { padding-inline: max(var(--rand), env(safe-area-inset-left)); } .blatt { padding-inline: min(1rem, 4vw); } .laute { font-size: min(1rem, 4vw); } .laute li b { font-size: 1.45em; } .laute.fuenf { gap: .2rem; } .tafel { padding-inline: min(.7rem, 2vw); }
 .bau { padding: min(1.25rem, 4.5vw); } .kacheln strong { overflow-wrap: anywhere; hyphens: auto; } .kacheln span { font-size: min(1.15rem, 4.6vw); } .formen li { grid-template-columns: minmax(0, 7.6em) 1fr; font-size: min(1rem, 4.6vw); } .formen li > span:first-child { font-size: .95em; } .formen li > span:last-child { font-size: 1.25em; overflow: visible; }
-.kopf h1 { overflow-wrap: anywhere; hyphens: auto; font-size: min(1.35rem, 6.3vw); }
+.kopf h1 { overflow-wrap: break-word; hyphens: manual; font-size: min(1.35rem, 6.3vw); }
 .vor .latein { display: inline; }
 .satzbau { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem; padding: .35rem 0; font-size: min(1.05rem, 4.6vw); font-weight: 650; line-height: 1.2; text-align: center; } .satzbau > span { padding: .4rem .6rem; border-radius: .8rem; background: var(--grund); } .satzbau > .V { border-radius: .8rem !important; box-shadow: inset 0 0 0 2px var(--play); } .satzbau small { display: block; font-size: .78em; font-weight: 400; color: var(--leise); } .blatt > .satzbau > span { background: var(--feld); }
 .strahl { margin: 0; padding: .3rem 0; text-align: center; } .strahl svg { width: 100%; max-width: 17rem; margin: auto; fill: none; stroke-linecap: round; stroke-linejoin: round; } .strahl .achse { stroke: var(--leise); stroke-width: 1.5; } .strahl circle { fill: var(--play); } .strahl .dick { stroke: var(--play); stroke-width: 9; } .strahl .welle { stroke: var(--play); stroke-width: 4; } .strahl .viele { stroke: var(--play); stroke-width: 8; stroke-dasharray: .1 20; } .strahl text { fill: var(--leise); font-size: 9px; font-family: inherit; } .strahl figcaption { font-size: .92rem; } .fall .strahl svg { max-width: 12rem; margin: 0; } .fall .strahl { padding: 0; }
@@ -143,3 +143,4 @@ td .z, th .z { font-weight: 600; }
 /* gleiche Schrift: Wörter der gelernten Sprache heben sich im Erklärtext durch Farbe ab */
 [data-schrift=gleich] :is(.hin, .regel, .tipp, .pfad small, .gegen, figcaption) .z { color: light-dark(#a8431d, #f4a07a); font-weight: 650; } [data-schrift=gleich] .regel .z { font-weight: 750; } .hin .k, .regel .k { white-space: nowrap; }
 .gegen li, .bau li { overflow-wrap: anywhere; hyphens: auto; }
+@media (max-width: 370px) { .eng td, .eng th { font-size: min(.85rem, 4.1vw); padding-inline: 1px; } }

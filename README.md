@@ -1,23 +1,26 @@
 # Lingua
 
-Vokabeln lernen mit Karteikarten, für das Telefon gemacht: Deutsch, Englisch, Spanisch, Russisch, Französisch, Italienisch. Reines HTML, CSS und
-JavaScript ohne Bau-Schritt. GitHub Actions prüft jeden Push auf `main` und veröffentlicht ihn, sobald der Schalter in `.github/workflows/pages.yml` umgelegt ist.
+Learn vocabulary with flip cards, made for the phone: German, English, Spanish, Russian, French and Italian, with a grammar guide.
+Plain HTML, CSS and JavaScript without a build step. GitHub Actions checks every push to `main` and publishes it once the switch in
+`.github/workflows/pages.yml` is turned on.
 
-| Datei | Inhalt |
+| File | What it holds |
 |---|---|
-| `woerter.js` | gut 19.000 Wörter, die nützlichsten zuerst, mit fester Nummer und Themen |
-| `kontexte.js` | Themen aus Wünschen: Wortnummern, das Dringendste zuerst, und welcher Wunsch welche Themen ergab |
-| `stand.js` | das Speicherformat des Lernstands und seine Regeln, vor Änderungen lesen |
-| `texte.js`, `konto.js` | Texte der Seite in sechs Sprachen |
-| `bilder.js` | die gezeichneten Bilder der Themen |
-| `app.js` | Lernen, Challenge, Wortheft, Erfolge |
-| `konto.js` | Konto, Sicherung, Themen wünschen |
-| `konfig.js` | Angaben zum Firebase-Projekt, ohne sie läuft die Seite ohne Konten |
-| `firestore.rules` | wer in der Datenbank was darf, gilt erst nach dem Einfügen in der Firebase-Konsole |
-| `firebase.js` | gebaut aus `werkzeug/firebase` (`npm i && npm run firebase`), nicht von Hand ändern |
+| `words.js` | about 19,000 words, the most useful first, each with a permanent number and its topics |
+| `topics.js` | topics with their own order, most urgent words first, and which request led to which topics |
+| `storage.js` | the format of the saved progress and its rules, read it before changing anything there |
+| `legacy.js` | translates backup files of the trial version, loaded only when someone opens one |
+| `texts.js`, `account.js` | the texts of the site in six languages |
+| `pictures.js` | the drawings of the topics |
+| `app.js` | learning, challenge, wordbook, progress |
+| `account.js` | account, backup, topic requests |
+| `grammar/` | the grammar guide: engine, one file per language, one per explanation language |
+| `config.js` | details of the Firebase project, without them the site runs without accounts |
+| `firestore.rules` | who may do what in the database, takes effect only once pasted into the Firebase console |
+| `firebase.js` | built from `tools/firebase` (`npm i && npm run firebase`), do not edit by hand |
 
-Ansehen: `python3 -m http.server 8123`. Prüfen: `node werkzeug/pruefen.js`.
+Look at it: `python3 -m http.server 8123`. Check it: `node tools/check.js`.
 
-Die Wörter und Übersetzungen sind selbst geschrieben, nichts ist aus Wörterbüchern übernommen. Welche Wörter
-häufig sind, wurde mit [FrequencyWords](https://github.com/hermitdave/FrequencyWords) von Hermit Dave abgeglichen (Listen aus
-OpenSubtitles 2018, CC BY-SA 4.0). Schrift: Onest (SIL Open Font License).
+The words and translations were written for this site, nothing is taken from dictionaries. Which words are common was compared with
+[FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave (lists from OpenSubtitles 2018, CC BY-SA 4.0).
+Font: Onest (SIL Open Font License).

@@ -19,7 +19,9 @@ const A = { ...G.start };                                                // was 
 let U = null;                                                            // laufende Übung
 const wurzel = wirt.shadowRoot || wirt.attachShadow({ mode: "open" });
 wurzel.innerHTML = `<link rel="stylesheet" href="${o.css || "grammatik.css"}"><main id="app" lang="${o.erkl}" data-schrift="${G.umschrift ? "fremd" : "gleich"}"></main>`;
-const app = wurzel.querySelector("main");
+const app = wurzel.querySelector("main"), stil = wurzel.querySelector("link");
+// erst zeigen und springen, wenn die Gestaltung da ist, sonst stimmen die Höhen nicht
+if (!stil.sheet) { app.style.opacity = 0; stil.onload = stil.onerror = () => { app.style.opacity = ""; springen(); }; }
 
 const svg = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 const ZURUECK = svg("M15 5l-7 7 7 7"), HAKEN = svg("M5 12.500l4.500 4.500L19 7.500"), HEIM = svg("M4 11.500L12 5l8 6.500M6.500 10v9h11v-9");
@@ -138,8 +140,10 @@ function zeigen(neu) {
   const h2 = [...app.querySelectorAll(".blatt > h2")];
   if (b && h2.length > 3) { const nav = document.createElement("nav"); nav.className = "sprung"; nav.setAttribute("aria-label", T("Auf dieser Seite")); h2.forEach(x => { const b = document.createElement("button"); b.textContent = x.textContent; b.onclick = () => x.closest(".blatt").querySelector("h2") === x ? x.closest(".blatt").scrollIntoView({ behavior: "smooth" }) : x.scrollIntoView({ behavior: "smooth" }); nav.append(b); }); app.querySelector(".blatt").before(nav); }
   app.querySelectorAll("table").forEach(t => { const d = document.createElement("div"); d.className = "breiter"; t.replaceWith(d); d.append(t); });
-  if (neu) { scrollTo(0, HAUPT.test(h) ? merk[h] || 0 : 0); if (zuletzt) app.querySelector("h1")?.focus({ preventScroll: true }); zuletzt = h; const d = app.querySelector(".dran"); if (h === "weg" && !merk.weg && d && d.getBoundingClientRect().bottom > innerHeight * .8) d.scrollIntoView({ block: "center" }); }
+  if (neu) { scrollTo(0, HAUPT.test(h) ? merk[h] || 0 : 0); if (zuletzt) app.querySelector("h1")?.focus({ preventScroll: true }); zuletzt = h; springen(); }
 }
+// auf dem Weg gleich zur nächsten Station
+function springen() { if (!stil.sheet) return; const d = app.querySelector(".dran"); if (h === "weg" && !merk.weg && d && d.getBoundingClientRect().bottom > innerHeight * .8) d.scrollIntoView({ block: "center" }); }
 const TU = {
   heim() { o.heim(); return true; },
   latein() { S.latein = !S.latein; merken(); },
@@ -193,3 +197,18 @@ window.GRAMMATIK_MOTOR.bau = (() => {
   const pers = P => f => `<table class="person">${[0, 1, 2].map(i => `<tr>${[i, i + 3].map(k => `<td>[[${P[k][0]}]]<small>${P[k][1]}</small></td><td>[[${f[k]}]]</td>`).join("")}</tr>`).join("")}</table>`;
   return { sechs, pers, tab, tabArt, wandel, satz, strahl, station, zeilen, paar, verben };
 })();
+
+/* The names the site uses for this engine */
+Object.defineProperty(window, "GRAMMAR", { get: () => Object.fromEntries(Object.entries(window.GRAMMATIK || {}).map(([id, g]) => [id, { source: g.quelle }])) });
+window.GRAMMAR_ENGINE = (box, o) => {
+  const inside = place => ({ path: "weg", overview: "uebersicht" })[place] || place.replace(/^practice-/, "ueben-");
+  const outside = place => place && (({ weg: "path", uebersicht: "overview" })[place] || place.replace(/^ueben-/, "practice-"));
+  const engine = window.GRAMMATIK_MOTOR(box, {
+    ziel: o.target, erkl: o.explain, fertig: o.done, latein: o.latin, ort: inside(o.place), css: o.css,
+    heim: o.home, gehe: place => o.go(outside(place)), merken: ({ fertig, latein }) => o.save({ done: fertig, latin: latein }), fehlt: o.missing,
+  });
+  return {
+    show: place => engine.zeigen(inside(place)), parent: place => outside(engine.ueber(inside(place))), place: () => outside(engine.ort()),
+    update: ({ done, latin }) => engine.stand({ fertig: done, latein: latin }), close: engine.zu,
+  };
+};
