@@ -2190,6 +2190,7 @@
       if (id === REQUEST_CARD) return ACTIONS.add();
       startLearning(id);
     },
+    learnOn: () => startLearning(chosenTopic() || ""),
     challengeMenu: () => show({ name: "challengeMenu" }),
     startRun: b => startRun(+b.dataset.id),
     pick: b => pick(+b.dataset.id),
@@ -2422,6 +2423,7 @@
       esc,
       header,
       choices,
+      iconButton,
       ICONS,
       VIEWS,
       ACTIONS,

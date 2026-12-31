@@ -55,11 +55,12 @@
       legal: "Datenschutz und Quellen",
       requestNeedsAccount: "Themen wünschen geht mit einem Konto. Neue Wörter kommen auch ohne Konto regelmäßig dazu.",
       requestText:
-        "Schreib in ein paar Sätzen, in welcher Lage du die Sprache brauchst. Claude macht daraus Themen für alle, die hier lernen, mit den dringendsten Wörtern zuerst. Bitte keine Namen und nichts Persönliches.",
+        "Beschreib in ein paar Sätzen, in welcher Lage du die Sprache brauchst. Daraus entstehen Themen für alle, die hier lernen, mit den dringendsten Wörtern zuerst. Bitte keine Namen und nichts Persönliches.",
       requestTitle: "Thema wünschen",
       requestQuestion: "Wofür brauchst du die Sprache?",
-      thanks:
-        "Danke! Claude stellt deine Themen zusammen. Das dauert einige Minuten, du kannst inzwischen weiterlernen. Danach liegen sie vorn auf deiner Startseite.",
+      requestSent: "Danke! Dein Wunsch wurde abgeschickt.",
+      requestRest: "Du musst nichts weiter tun.",
+      requestWait: "Sobald die Wörter fertig sind, stehen sie vorn auf deiner Startseite.",
       requestError: "Das Formular lässt sich gerade nicht laden.",
       foreignQuestion: "Auf diesem Gerät liegt Fortschritt, der nicht aus diesem Konto kommt. Gehört er dir?",
       foreignYes: "Ja, dazunehmen",
@@ -127,11 +128,12 @@
       legal: "Privacy and sources",
       requestNeedsAccount: "You can request topics with an account. New words are added regularly even without one.",
       requestText:
-        "Describe in a few sentences the situation you need the language for. Claude turns it into topics for everyone who learns here, with the most urgent words first. Please no names and nothing personal.",
+        "Describe in a few sentences the situation you need the language for. It will be turned into topics for everyone who learns here, with the most urgent words first. Please don't include names or anything personal.",
       requestTitle: "Request a topic",
       requestQuestion: "What do you need the language for?",
-      thanks:
-        "Thank you! Claude is putting your topics together. It takes a few minutes, and you can keep learning. After that they are at the front of your start page.",
+      requestSent: "Thank you! Your request has been sent.",
+      requestRest: "There is nothing else you need to do.",
+      requestWait: "As soon as the words are ready, they will be at the front of your start page.",
       requestError: "The form can't be loaded right now.",
       foreignQuestion: "There is progress on this device that doesn't come from this account. Is it yours?",
       foreignYes: "Yes, add it",
@@ -200,11 +202,12 @@
       legal: "Privacidad y fuentes",
       requestNeedsAccount: "Con una cuenta puedes pedir temas. También sin cuenta se añaden palabras nuevas con regularidad.",
       requestText:
-        "Describe en unas frases en qué situación necesitas el idioma. Claude lo convierte en temas para todos los que aprenden aquí, con las palabras más urgentes primero. Por favor, sin nombres ni datos personales.",
+        "Describe en unas frases en qué situación necesitas el idioma. A partir de ahí se crean temas para todos los que aprenden aquí, con las palabras más urgentes primero. Por favor, sin nombres ni datos personales.",
       requestTitle: "Pedir un tema",
       requestQuestion: "¿Para qué necesitas el idioma?",
-      thanks:
-        "¡Gracias! Claude está preparando tus temas. Tarda unos minutos y mientras tanto puedes seguir aprendiendo. Después aparecerán al principio de tu página de inicio.",
+      requestSent: "¡Gracias! Tu petición se ha enviado.",
+      requestRest: "No tienes que hacer nada más.",
+      requestWait: "En cuanto las palabras estén listas, aparecerán al principio de tu página de inicio.",
       requestError: "Ahora no se puede cargar el formulario.",
       foreignQuestion: "En este dispositivo hay un progreso que no viene de esta cuenta. ¿Es tuyo?",
       foreignYes: "Sí, añadirlo",
@@ -271,11 +274,12 @@
       legal: "Приватность и источники",
       requestNeedsAccount: "Запрашивать темы можно с аккаунтом. Новые слова регулярно появляются и без него.",
       requestText:
-        "Опиши в нескольких предложениях, в какой ситуации тебе нужен язык. Claude сделает из этого темы для всех, кто здесь учится, и поставит самые нужные слова первыми. Пожалуйста, без имён и личных данных.",
+        "Опиши в нескольких предложениях, в какой ситуации тебе нужен язык. По этому описанию составляются темы для всех, кто здесь учится: сначала самые нужные слова. Пожалуйста, без имён и личных данных.",
       requestTitle: "Запрос темы",
       requestQuestion: "Для чего тебе нужен язык?",
-      thanks:
-        "Спасибо! Claude составляет твои темы. Это займёт несколько минут, а пока можно учиться дальше. Потом они появятся в начале твоей главной страницы.",
+      requestSent: "Спасибо! Твой запрос отправлен.",
+      requestRest: "Больше ничего делать не нужно.",
+      requestWait: "Как только слова будут готовы, они появятся в начале твоей главной страницы.",
       requestError: "Сейчас форма не загружается.",
       foreignQuestion: "На этом устройстве есть прогресс не из этого аккаунта. Он твой?",
       foreignYes: "Да, добавить",
@@ -344,11 +348,12 @@
       legal: "Confidentialité et sources",
       requestNeedsAccount: "Avec un compte, tu peux demander des thèmes. De nouveaux mots arrivent aussi régulièrement sans compte.",
       requestText:
-        "Décris en quelques phrases dans quelle situation tu as besoin de la langue. Claude en fait des thèmes pour tous ceux qui apprennent ici, avec les mots les plus urgents d'abord. Pas de noms ni d'informations personnelles, s'il te plaît.",
+        "Décris en quelques phrases dans quelle situation tu as besoin de la langue. À partir de ta description, des thèmes sont créés pour tous ceux qui apprennent ici, avec les mots les plus urgents d'abord. Pas de noms ni d'informations personnelles, s'il te plaît.",
       requestTitle: "Demander un thème",
       requestQuestion: "Pour quoi as-tu besoin de la langue ?",
-      thanks:
-        "Merci ! Claude prépare tes thèmes. Cela prend quelques minutes, tu peux continuer à apprendre. Ensuite, ils seront au début de ta page d'accueil.",
+      requestSent: "Merci ! Ta demande a été envoyée.",
+      requestRest: "Tu n'as rien d'autre à faire.",
+      requestWait: "Dès que les mots seront prêts, ils apparaîtront au début de ta page d'accueil.",
       requestError: "Le formulaire ne se charge pas pour le moment.",
       foreignQuestion: "Il y a sur cet appareil une progression qui ne vient pas de ce compte. Est-ce la tienne ?",
       foreignYes: "Oui, l'ajouter",
@@ -417,11 +422,12 @@
       legal: "Privacy e fonti",
       requestNeedsAccount: "Con un account puoi chiedere argomenti. Nuove parole arrivano regolarmente anche senza account.",
       requestText:
-        "Descrivi in poche frasi in quale situazione ti serve la lingua. Claude ne ricava argomenti per tutti quelli che imparano qui, con le parole più urgenti per prime. Per favore, niente nomi né dati personali.",
+        "Descrivi in poche frasi in quale situazione ti serve la lingua. Dalla tua descrizione nascono argomenti per tutti quelli che imparano qui, con le parole più urgenti per prime. Per favore, niente nomi né dati personali.",
       requestTitle: "Richiedi un argomento",
       requestQuestion: "Per cosa ti serve la lingua?",
-      thanks:
-        "Grazie! Claude sta preparando i tuoi argomenti. Ci vuole qualche minuto, intanto puoi continuare a imparare. Poi li trovi all'inizio della tua pagina iniziale.",
+      requestSent: "Grazie! La tua richiesta è stata inviata.",
+      requestRest: "Non devi fare altro.",
+      requestWait: "Appena le parole saranno pronte, le troverai all'inizio della tua pagina iniziale.",
       requestError: "Al momento non è possibile caricare il modulo.",
       foreignQuestion: "Su questo dispositivo ci sono progressi che non vengono da questo account. Sono tuoi?",
       foreignYes: "Sì, aggiungili",
@@ -1176,7 +1182,14 @@
       if (e.origin !== "https://tally.so" || !requestCode || !/Tally\.FormSubmitted/.test(typeof e.data === "string" ? e.data : e.data?.event || "")) return;
       note(requestCode, { sent: Date.now() });
       requestCode = "";
+      if (A.view() === "request") A.show({ name: "requestSent" });
     });
+    // After sending: nothing left to do here, so the way back to learning is the big button
+    A.VIEWS.requestSent = () => {
+      const x = X();
+      return `${header(x.requestTitle)}<section class="sheet sent" role="status"><span>${ICONS.yes}</span><h2>${x.requestSent}</h2><p>${x.requestRest} ${x.requestWait}</p></section>
+    <div class="next"><button class="full" data-action="learnOn">${ICONS.play}${A.T().learnOn}</button>${A.iconButton("start", "house", A.T().done)}</div>`;
+    };
     function collectRequests() {
       const present = window.FULFILLED || {},
         x = X(),
@@ -1277,10 +1290,10 @@
           level: A.level() || 1,
           language: A.siteLanguage(),
           pair: `${w.from}-${w.to}`,
-          thanks: x.thanks,
+          thanks: `${x.requestSent} ${x.requestRest} ${x.requestWait}`, // shown by the form itself, in case this page doesn't hear that it was sent
           code: requestCode,
         });
-      return `${header(x.requestTitle, "requestBack")}<section class="sheet">${formUrl ? "" : `<h2>${title}</h2>`}<p class="quiet">${x.requestText}</p>${openRequests().some(([, b]) => !b.opened) ? `<p class="quiet"><b>${x.requestRunning}</b></p>` : ""}
+      return `${header(x.requestTitle, "requestBack")}${openRequests().some(([, b]) => !b.opened) ? `<div class="underway">${ICONS.clock}<p><b>${x.requestRunning}</b>${x.requestRest}</p></div>` : ""}<section class="sheet">${formUrl ? "" : `<h2>${title}</h2>`}<p class="quiet">${x.requestText}</p>
     ${formUrl ? `<iframe class="form" title="${esc(title)}" src="${esc(`${formUrl}?${q}`)}"></iframe>` : `<p role="status">${formUrl === undefined ? x.moment : x.requestError}</p>`}</section>`;
     };
 
