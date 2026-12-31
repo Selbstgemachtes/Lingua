@@ -1486,8 +1486,8 @@
     part > 0
       ? `<circle class="${kind}" cx="50" cy="50" r="45" pathLength="100" stroke-dasharray="${part * 100} 200" stroke-dashoffset="${-offset * 100}"/>`
       : "";
-  const ring = (part, inner, add = 0) =>
-    `<span class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45"/>${arc(add, part, "extra")}${arc(part, 0, "active")}</svg>${inner}</span>`;
+  const ring = (part, inner) =>
+    `<span class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45"/>${arc(part, 0, "active")}</svg>${inner}</span>`;
   const progressText = l => T().progressText(l.learned, l.learn);
   const header = (title, target = "start", right = "") =>
     `<header class="header">${iconButton(target, "back", T().back)}<h1>${title}</h1>${right || "<i></i>"}</header>`;
@@ -1662,9 +1662,11 @@
     start() {
       if (!hasDirection() || !level()) return welcome();
       const x = T();
+      // Number with its word below, like the tabs of the notebook: no colour to decode
+      const amount = (n, word) => `<span class="amount"><b>${formatNumber(n)}</b>${word}</span>`;
       const numbers = (l, v) =>
         l.learned + l.learn || v
-          ? `<span class="amounts">${v ? `<span class="first" title="${x.priority}">${ICONS.star}</span>` : ""}${l.learned ? `<span><i class="learneddot"></i>${formatNumber(l.learned)}</span>` : ""}${l.learn ? `<span><i class="learningdot"></i>${formatNumber(l.learn)}</span>` : ""}</span>`
+          ? `<span class="amounts">${v ? `<span class="first" title="${x.priority}">${ICONS.star}</span>` : ""}${l.learned ? amount(l.learned, x.learned) : ""}${l.learn ? amount(l.learn, x.learningNow) : ""}</span>`
           : "";
       const topicCard = (id, name, l, inner, add) =>
         `<li data-id="${esc(id)}"><button class="topiccard" data-action="choose" data-id="${esc(id)}" aria-label="${esc(name)}${add ? `, ${progressText(l)}` : l ? `, ${progressText(l)}` : ""}"><span class="disc">${inner}</span>${add && cards().length ? "" : `<strong${longClass(name)}>${esc(name)}</strong>`}<span class="lower">${add || (l ? numbers(l, priorities().includes(id)) : "")}</span></button>${id && l ? `<button class="corner" data-action="topic" data-id="${esc(id)}" aria-label="${esc(name)}${x.colon}${x.viewWords}" title="${x.viewWords}">${ICONS.list}</button><button class="corner removecard" data-action="dropCard" data-id="${esc(id)}" aria-label="${esc(name)}${x.colon}${x.dropCard}" title="${x.dropCard}">${ICONS.no}</button>` : ""}${id && id === randomCard() ? `<button class="keepCard" data-action="keepCard" data-id="${esc(id)}" aria-label="${x.keep}${x.colon}${esc(name)}">${ICONS.plus}${x.keep}</button>` : ""}${
@@ -1684,7 +1686,7 @@
             firstCard() ? x.myTopics : x.allWords,
             counts(firstCard()),
             picture("all"),
-            `<span class="amounts">${ability().enough ? `<b>${CEFR[cefrIndex()]}</b>` : ""}${numbers(counts(firstCard()))}</span>`,
+            `<span class="amounts">${ability().enough ? `<b class="cefr">${CEFR[cefrIndex()]}</b>` : ""}${numbers(counts(firstCard()))}</span>`,
           ],
           ...cards().map(id => [id, topicName(id), counts(id), picture(id)]),
           ...(z ? [[z, topicName(z), counts(z), `${picture(z)}<i class="diceMark">${ICONS.dice}</i>`]] : []),

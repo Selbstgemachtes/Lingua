@@ -54,7 +54,6 @@ button.text { padding-inline: .5rem; background: none; color: inherit; font-weig
 .topiccard .disc { width: min(13.5rem, 100%, 27vh); padding: 12%; background: var(--teal3); }
 .topiccard:has(.disc > svg:not(.picture)) .disc { padding: 26%; }
 .topiccard strong { font-size: 1.75rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.12; text-wrap: balance; } .topiccard strong.long { font-size: 1.45rem; }
-.topiccard .bars { width: 72%; height: .6rem; margin: 0; background: #ffffff38; } .topiccard .bars i { background: #fff; } .topiccard .bars .extra { background: #f4a07a; }
 .disc { flex: none; display: block; border-radius: 50%; background: var(--disc); } .disc svg { width: 100%; }
 .carousel .corner { display: none; top: .9rem; right: .9rem; bottom: auto; background: none; color: #fff; } .carousel .active .corner { display: grid; }
 .score { position: relative; z-index: 1; display: flex; justify-content: center; align-items: center; gap: .5rem; height: 1.5rem; }
@@ -100,7 +99,7 @@ button.text { padding-inline: .5rem; background: none; color: inherit; font-weig
 /* Result, topic, progress */
 .big { display: flex; flex-direction: column; align-items: center; gap: .3rem; margin: .5rem 0 1rem; text-align: center; }
 .ring { position: relative; display: grid; place-items: center; width: 11rem; height: 11rem; margin-bottom: .6rem; border-radius: 50%; }
-.ring > svg:first-child { position: absolute; inset: 0; width: 100%; transform: rotate(-90deg); } .ring circle { fill: var(--teal); stroke: var(--surface); stroke-width: 9; } .ring .active, .ring .extra { fill: none; stroke: var(--learned); } .ring .extra { stroke: #f4a07a; }
+.ring > svg:first-child { position: absolute; inset: 0; width: 100%; transform: rotate(-90deg); } .ring circle { fill: var(--teal); stroke: var(--surface); stroke-width: 9; } .ring .active { fill: none; stroke: var(--learned); }
 .ring .picture { position: relative; width: 52%; } .ring b { position: relative; font-size: 4rem; font-weight: 800; letter-spacing: -.04em; line-height: 1; color: #fff; }
 .next { display: flex; justify-content: center; align-items: center; gap: .6rem; margin-bottom: 1.25rem; }
 .next .full { display: flex; align-items: center; gap: .6rem; min-height: 3.5rem; padding: 0 1.6rem; border-radius: 2rem; font-size: 1.15rem; } .next .full svg { width: 1.5rem; }
@@ -174,8 +173,6 @@ summary { padding: 1rem 0; border-top: 1px solid var(--rule); font-size: 1.1rem;
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 .topiccard { overflow: hidden; } .carousel li + li { margin-left: -.5rem; }
 @media (min-width: 36rem) { .left strong, .right strong { opacity: 1; } }
-/* One colour per state, the same everywhere: learned, learning, new */
-.bars .extra { background: #f4a07a; } .sheet .bars i:not(.extra), .topiccard .bars i:not(.extra) { background: var(--learned); } .topiccard .bars { background: #ffffff38; }
 .big h2 { margin: 0; }
 .actions .play span { position: relative; } .actions em { position: absolute; top: -.1rem; right: -.1rem; min-width: 2.1rem; padding: .3rem .45rem; border-radius: 2rem; background: var(--teal); color: #fff; font-size: 1.05rem; font-style: normal; font-weight: 800; line-height: 1.4; box-shadow: 0 0 0 3px var(--wave); }
 .actions .play svg { margin-left: 0; } .actions .play svg[fill="currentColor"] { margin-left: .45rem; }
@@ -190,8 +187,10 @@ summary { padding: 1rem 0; border-top: 1px solid var(--rule); font-size: 1.1rem;
 .options button { position: relative; } .options button > svg { position: absolute; left: 1.1rem; top: calc(50% - .75rem); width: 1.5rem; } .familiar { display: block; color: var(--muted); opacity: .7; } .familiar svg { width: 1.2rem; margin-left: auto; } .elsewhere { margin-top: .8rem; }
 /* Topics as cards, vocabulary and level */
 .hint { font-size: .62em; font-weight: 500; letter-spacing: 0; opacity: .65; } .words .hint, .options .hint { display: inline; font-size: .85em; }
-.amounts { display: inline-flex; align-items: center; gap: .8rem; font-size: 1.05rem; font-weight: 600; font-variant-numeric: tabular-nums; } .amounts > span { display: flex; align-items: center; gap: .35rem; } .amounts i { width: .7rem; height: .7rem; border-radius: 50%; } .amounts .learneddot { background: var(--learned); } .amounts .learningdot { background: #f4a07a; } .amounts b { padding: .1rem .6rem; border-radius: 1rem; background: #ffffff2e; font-weight: 800; }
-.lower { display: grid; place-items: center; min-height: 1.8rem; }
+/* Learned and still learning are told apart by words. Peach (--no) only ever means "didn't know" */
+.amounts { display: inline-flex; align-items: center; justify-content: center; gap: 1.1rem; } .amounts .first { display: flex; } .amounts .cefr { padding: .1rem .6rem; border-radius: 1rem; background: #ffffff2e; font-weight: 800; }
+.amount { display: grid; justify-items: center; font-size: .85em; font-weight: 500; line-height: 1.2; } .amount b { font-size: 1.5em; font-weight: 800; font-variant-numeric: tabular-nums; }
+.lower { display: grid; place-items: center; min-height: 2.4rem; }
 .ring b.long { font-size: 2.5rem; }
 .small { margin-top: .5rem; font-size: .9rem; }
 .topics { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: 1rem; } .topics button { display: flex; align-items: center; gap: .4rem; width: 100%; height: 100%; min-height: 3.4rem; padding: .35rem .5rem .35rem .35rem; border-radius: 1.8rem; text-align: left; font-size: .88rem; line-height: 1.15; } .topics span { flex: 1; overflow-wrap: break-word; hyphens: manual; } .topics .picture { flex: none; width: 2.6rem; padding: .45rem; border-radius: 50%; background: var(--disc); } .topics svg:last-child { flex: none; width: 1.1rem; color: var(--play); }
@@ -252,7 +251,7 @@ summary { padding: 1rem 0; border-top: 1px solid var(--rule); font-size: 1.1rem;
 #app.grammar .error { max-width: 30rem; margin: 2rem auto; }
 
 /* Gaps and small screens */
-.amounts > .amounts { gap: .8rem; } .header + .sheet { margin-top: .75rem; } .account .secret + .quiet { margin-top: .5rem; } .settingslist .row[data-action=legal] { margin-top: 1.4rem; }
+.header + .sheet { margin-top: .75rem; } .account .secret + .quiet { margin-top: .5rem; } .settingslist .row[data-action=legal] { margin-top: 1.4rem; }
 @media (max-width: 22rem) { .flags button { font-size: .8rem; } .settingslist .choices button { font-size: .88rem; } }
 
 /* Start page in landscape: words and grammar move into the header, the card puts picture and text side by side */
