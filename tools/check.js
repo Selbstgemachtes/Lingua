@@ -83,6 +83,12 @@ for (const [topic, numbers] of members) {
   if (numbers.size < 12) notes.push(`topic ${topic}: only ${numbers.size} words`);
 }
 
+for (const [code, result] of Object.entries(window.RESULTS)) {
+  const [count, ...added] = result.split(" ");
+  if (!window.FULFILLED[code]) errors.push(`topics.js: RESULTS has "${code}", FULFILLED has no topics for it`);
+  else if (!/^\d+$/.test(count) || added.some(topic => !window.FULFILLED[code].split(" ").includes(topic))) errors.push(`topics.js: RESULTS "${code}" must be a number and then topics from its FULFILLED entry`);
+}
+
 // Compared with the last commit: no number may disappear, be used again or suddenly mean another word
 try {
   const before = require("child_process").execFileSync("git", ["-C", root, "show", "HEAD:words.js"], { encoding: "utf8", maxBuffer: 1e8, stdio: ["ignore", "pipe", "ignore"] });
@@ -91,6 +97,18 @@ try {
     if (!now) {
       if (!Object.hasOwn(window.MERGED, number)) errors.push(`number ${number} (${old[0]}) has disappeared. Merged words belong in MERGED`);
     } else if (old.slice(0, 6).filter((x, i) => x !== now[i]).length >= 4) notes.push(`number ${number} was ${old[0]} and is now ${now[0]}: is it really the same word?`);
+  }
+  // A request that isn't committed yet: its result can be counted
+  const inHead = file => require("child_process").execFileSync("git", ["-C", root, "show", `HEAD:${file}`], { encoding: "utf8", maxBuffer: 1e8, stdio: ["ignore", "pipe", "ignore"] });
+  const topicsBefore = {};
+  new Function("window", inHead("topics.js"))(topicsBefore);
+  const oldLines = before.split("\n").filter(line => /^\d+\|/.test(line)).map(line => line.split("|"));
+  const oldNumbers = new Set(oldLines.map(([number]) => number)), oldTopics = new Set([...Object.keys(topicsBefore.TOPIC_ORDER), ...oldLines.flatMap(line => (line[7] || "").split(" "))]);
+  const fresh = Object.entries(window.FULFILLED).filter(([code, topics]) => topics && !Object.hasOwn(topicsBefore.FULFILLED, code));
+  if (fresh.length > 1) notes.push("more than one new request: check their counts in RESULTS by hand");
+  else for (const [code, topics] of fresh) {
+    const expected = [[...byNumber.keys()].filter(number => !oldNumbers.has(number)).length, ...topics.split(" ").filter(topic => topic && !oldTopics.has(topic))].join(" ");
+    if (window.RESULTS[code] !== expected) errors.push(`topics.js: RESULTS needs "${code}": "${expected}"`);
   }
   if (window.NEXT_NUMBER < +before.match(/window\.NEXT_NUMBER = (\d+);/)?.[1]) errors.push("NEXT_NUMBER may never get smaller");
 } catch {

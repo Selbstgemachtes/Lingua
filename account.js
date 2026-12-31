@@ -4,6 +4,7 @@
   const CONFIG = window.CONFIG || {},
     SESSION_KEY = "lingua-account",
     GUEST_KEY = "lingua-guest";
+  const plural = l => window.PLURAL(l);
   const ACCOUNT_TEXTS = {
     de: {
       account: "Konto",
@@ -68,7 +69,12 @@
       forgotten: "Achte auch auf Akzente und Umlaute im Namen. Ein vergessenes Passwort lässt sich nicht zurücksetzen. Leg dann ein neues Konto an. Der Fortschritt auf diesem Gerät kommt mit.",
       fileSaved: "Die Datei ist gespeichert.",
       accountCreated: "Dein Konto ist angelegt. Dein Fortschritt ist gesichert.",
-      requestArrived: t => `Dein Wunsch ist da: ${t}`,
+      resultWords: n => `${n} ${plural("de")(n, "neues Wort", "neue Wörter")}`,
+      resultTopics: n => `${n} ${plural("de")(n, "neues Thema", "neue Themen")}`,
+      resultNew: "neu",
+      resultFront: "Jetzt vorn auf deiner Startseite:",
+      resultNothing: "Alle Wörter dafür gab es hier schon.",
+      resultShow: "Ansehen",
       requestRefused: "Aus deinem Wunsch ließ sich kein Thema machen. Beschreib ihn gern noch einmal anders.",
       requestReady: "Dein Wunsch ist da.",
       requestRunning: "Dein letzter Wunsch ist noch in Arbeit.",
@@ -135,7 +141,12 @@
       forgotten: "Check the accents in the name, too. A forgotten password can't be reset. Create a new account in that case. The progress on this device comes with you.",
       fileSaved: "The file is saved.",
       accountCreated: "Your account is ready. Your progress is saved.",
-      requestArrived: t => `Your request is here: ${t}`,
+      resultWords: n => `${n} ${plural("en")(n, "new word", "new words")}`,
+      resultTopics: n => `${n} ${plural("en")(n, "new topic", "new topics")}`,
+      resultNew: "new",
+      resultFront: "Now at the front of your start page:",
+      resultNothing: "All the words for it were already here.",
+      resultShow: "View",
       requestRefused: "Your request couldn't be turned into a topic. Feel free to describe it differently.",
       requestReady: "Your request is here.",
       requestRunning: "Your last request is still in progress.",
@@ -203,7 +214,12 @@
       forgotten: "Fíjate también en las tildes del nombre. Una contraseña olvidada no se puede restablecer. En ese caso, crea una cuenta nueva. El progreso de este dispositivo se conserva.",
       fileSaved: "El archivo se ha guardado.",
       accountCreated: "Tu cuenta está lista. Tu progreso está guardado.",
-      requestArrived: t => `Tu petición está lista: ${t}`,
+      resultWords: n => `${n} ${plural("es")(n, "palabra nueva", "palabras nuevas")}`,
+      resultTopics: n => `${n} ${plural("es")(n, "tema nuevo", "temas nuevos")}`,
+      resultNew: "nuevo",
+      resultFront: "Ahora al principio de tu página de inicio:",
+      resultNothing: "Todas las palabras necesarias ya estaban aquí.",
+      resultShow: "Ver",
       requestRefused: "No se ha podido convertir tu petición en un tema. Prueba a describirla de otra forma.",
       requestReady: "Tu petición está lista.",
       requestRunning: "Tu última petición todavía está en marcha.",
@@ -269,7 +285,12 @@
       forgotten: "Проверь также буквы ё и й в имени. Забытый пароль нельзя восстановить. В этом случае создай новый аккаунт. Прогресс на этом устройстве сохранится.",
       fileSaved: "Файл сохранён.",
       accountCreated: "Аккаунт создан. Твой прогресс сохранён.",
-      requestArrived: t => `Твой запрос готов: ${t}`,
+      resultWords: n => `${n} ${plural("ru")(n, "новое слово", "новых слова", "новых слов")}`,
+      resultTopics: n => `${n} ${plural("ru")(n, "новая тема", "новые темы", "новых тем")}`,
+      resultNew: "новая",
+      resultFront: "Теперь в начале твоей главной страницы:",
+      resultNothing: "Все нужные слова здесь уже были.",
+      resultShow: "Посмотреть",
       requestRefused: "Из твоего запроса не получилось сделать тему. Попробуй описать его иначе.",
       requestReady: "Твой запрос готов.",
       requestRunning: "Твой последний запрос ещё в работе.",
@@ -337,7 +358,12 @@
       forgotten: "Vérifie aussi les accents du nom. Un mot de passe oublié ne peut pas être réinitialisé. Dans ce cas, crée un nouveau compte. La progression sur cet appareil te suivra.",
       fileSaved: "Le fichier est enregistré.",
       accountCreated: "Ton compte est prêt. Ta progression est enregistrée.",
-      requestArrived: t => `Ta demande est prête : ${t}`,
+      resultWords: n => `${n} ${plural("fr")(n, "nouveau mot", "nouveaux mots")}`,
+      resultTopics: n => `${n} ${plural("fr")(n, "nouveau thème", "nouveaux thèmes")}`,
+      resultNew: "nouveau",
+      resultFront: "Maintenant au début de ta page d'accueil :",
+      resultNothing: "Tous les mots nécessaires étaient déjà là.",
+      resultShow: "Voir",
       requestRefused: "Ta demande n'a pas pu devenir un thème. N'hésite pas à la décrire autrement.",
       requestReady: "Ta demande est prête.",
       requestRunning: "Ta dernière demande est encore en cours.",
@@ -405,7 +431,12 @@
       forgotten: "Controlla anche gli accenti nel nome. Una password dimenticata non si può reimpostare. In quel caso crea un nuovo account. I progressi su questo dispositivo ti seguiranno.",
       fileSaved: "Il file è salvato.",
       accountCreated: "Il tuo account è pronto. I tuoi progressi sono salvati.",
-      requestArrived: t => `La tua richiesta è pronta: ${t}`,
+      resultWords: n => `${n} ${plural("it")(n, "parola nuova", "parole nuove")}`,
+      resultTopics: n => `${n} ${plural("it")(n, "argomento nuovo", "argomenti nuovi")}`,
+      resultNew: "nuovo",
+      resultFront: "Ora all'inizio della tua pagina iniziale:",
+      resultNothing: "Tutte le parole necessarie c'erano già.",
+      resultShow: "Vedi",
       requestRefused: "Dalla tua richiesta non è stato possibile ricavare un argomento. Prova a descriverla in un altro modo.",
       requestReady: "La tua richiesta è pronta.",
       requestRunning: "La tua ultima richiesta è ancora in lavorazione.",
@@ -1135,7 +1166,8 @@
     // Every request gets a random code. topics.js then says which topics came out of it, so that only this page finds its own.
     const randomTopic = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), b => "abcdefghijkmnpqrstuvwxyz23456789"[b % 32]).join("");
     let requestCode = "",
-      checkedAt = 0;
+      checkedAt = 0,
+      result = null;
     const requests = () => Object.entries(S.docs.requests?.list || {}),
       openRequests = () => requests().filter(([, b]) => b && b.topics === undefined && Date.now() - b.sent < 14 * 864e5);
     const note = (k, b) =>
@@ -1147,25 +1179,53 @@
     });
     function collectRequests() {
       const present = window.FULFILLED || {},
-        x = X();
-      let topics = [],
-        empty = false;
+        x = X(),
+        topics = [],
+        added = [],
+        codes = [];
+      let empty = false;
       for (const [k, b] of openRequests())
         if (Object.hasOwn(present, k)) {
           const t = present[k].split(" ").filter(Boolean);
           note(k, { sent: b.sent, topics: present[k] });
-          if (t.length) topics.push(...t);
-          else empty = true;
+          if (t.length) {
+            topics.push(...t);
+            codes.push(k);
+          } else empty = true;
         }
-      const fresh = topics.length && A.requestFulfilled(topics);
-      if (fresh) {
-        if (A.view() === "start") A.show({ name: "start" });
-        A.notify(x.requestArrived(fresh.map(A.topicName).join(", ")), A.T().priority, () => {
-          A.setPriority(fresh[0]);
-          A.show();
-        });
-      } else if (empty) A.notify(x.requestRefused);
+      const front = topics.length && A.requestFulfilled([...new Set(topics)]);
+      if (!front) return empty && A.notify(x.requestRefused);
+      // RESULTS may lack a code: then the page shows the topics without the counts
+      const results = codes.map(k => window.RESULTS?.[k]?.split(" ")).filter(Boolean);
+      for (const [, ...fresh] of results) added.push(...fresh);
+      result = {
+        name: "requestResult",
+        front,
+        added: front.filter(id => added.includes(id)),
+        words: results.length === codes.length ? results.reduce((n, [words]) => n + +words, 0) : null,
+      };
+      if (A.view() === "start") A.show(result);
+      else A.notify(x.requestReady, x.resultShow, A.ACTIONS.requestResult);
     }
+    // What came out of a request: how many words and topics are new, and which cards are in front now
+    A.ACTIONS.requestResult = () => A.show(result);
+    A.VIEWS.requestResult = () => {
+      const x = X(),
+        { front, added, words } = result,
+        sums = [words && x.resultWords(words), added.length && x.resultTopics(added.length)].filter(Boolean);
+      return `${header("")}<div class="big"><h1>${x.requestReady.slice(0, -1)}</h1>${sums.length ? `<p>${sums.join(" · ")}</p>` : words === 0 ? `<p>${x.resultNothing}</p>` : ""}</div>
+    <section class="sheet"><p class="quiet">${x.resultFront}</p><ul class="topics result">${front
+      .map(id => `<li><button data-action="topic" data-id="${A.esc(id)}">${A.picture(id)}<span>${A.esc(A.topicName(id))}</span>${added.includes(id) ? `<b>${x.resultNew}</b>` : ""}</button></li>`)
+      .join("")}</ul>
+    <button class="full wide" data-action="start">${A.T().done}</button><button class="text priority" data-action="resultFirst">${A.ICONS.star}${A.T().priority}</button></section>`;
+    };
+    // Up to three topics can have the star, the best one gets it last
+    A.ACTIONS.resultFirst = () => {
+      const topics = result.front.slice(0, 3).reverse();
+      A.show({ name: "start" });
+      for (const id of topics) A.setPriority(id);
+      A.show();
+    };
     async function lookAgain() {
       if (document.hidden || !openRequests().length || Date.now() - checkedAt < 45e3) return;
       checkedAt = Date.now();

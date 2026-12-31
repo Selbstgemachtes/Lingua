@@ -2,6 +2,7 @@
 {
 const rules = {};
 const n = l => (z, ...f) => { const k = (rules[l] ??= new Intl.PluralRules(l)).select(z); return f[l === "ru" ? { one: 0, few: 1 }[k] ?? 2 : k === "one" ? 0 : 1]; };
+window.PLURAL = n; // for account.js
 const de = n("de"), en = n("en"), es = n("es"), ru = n("ru"), fr = n("fr"), it = n("it");
 window.TEXTS = {
   de: {

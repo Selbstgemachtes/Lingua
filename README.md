@@ -8,7 +8,7 @@ publishes it at https://selbstgemachtes.github.io/Lingua/.
 |---|---|
 | `words.js` | about 19,000 words, the most useful first, each with a permanent number and its topics |
 | `forms/` | declined and conjugated forms, one file per language, only for the search and loaded only then; built by `tools/forms/build.py`, do not edit by hand |
-| `topics.js` | topics with their own order, most urgent words first, and which request led to which topics |
+| `topics.js` | topics with their own order, most urgent words first, which request led to which topics, and what was new |
 | `storage.js` | the format of the saved progress and its rules, read it before changing anything there |
 | `legal.js`, `licenses.txt` | privacy and sources page in six languages, licences of what the site uses |
 | `legacy.js` | translates backup files of the trial version, loaded only when someone opens one |

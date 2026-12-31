@@ -32,7 +32,9 @@ automatic, handle none of them and tell the owner.
    and words. An existing topic without an entry in `TOPIC_ORDER` can stay as it is; add an entry only if its order matters for the situation.
 7. New topics need a name in six languages and a picture, see "Adding words", point 7.
 8. Under `FULFILLED` add `"code": "topic topic"`, the best topic first. The page of the person then puts these cards in front.
-   If `code` is not 12 letters and digits, leave this out. Entries older than six months can go.
+   Under `RESULTS` add `"code": "48 topic"`: how many lines in `words.js` are new because of this request, then those of its topics that
+   are new, if any. The person is shown this. `node tools/check.js` counts it and prints the line to add if it is missing or wrong.
+   If `code` is not 12 letters and digits, leave both out. Entries older than six months can go, from both lists.
 9. Read your new lines once more as a teacher of each language would, then run the check, commit and push.
 10. Confirm that the Pages run succeeded and that the live `topics.js` contains the entry.
 

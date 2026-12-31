@@ -2040,7 +2040,7 @@
   function show(fresh) {
     if (fresh) {
       // Whoever comes back finds the card in front that they left
-      if (ready && view.name === "start" && fresh.name !== "start" && $(".carousel") && !["learn", "topic"].includes(fresh.name)) saveTopic(middle() === REQUEST_CARD ? "" : middle());
+      if (ready && view.name === "start" && fresh.name !== "start" && $(".carousel") && !["learn", "topic", "requestResult"].includes(fresh.name)) saveTopic(middle() === REQUEST_CARD ? "" : middle());
       view = fresh;
       openedAt = Date.now();
       if (Date.now() - storageFull > 4000) $("#notice").hidden = true; // the warning that nothing is saved stays
@@ -2429,6 +2429,7 @@
       level,
       direction,
       topicName,
+      picture,
       LANGUAGES,
       store,
       writeStore,
