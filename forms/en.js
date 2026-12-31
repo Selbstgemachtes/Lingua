@@ -1588,6 +1588,7 @@ id,oes,oing,one`, words: `
 2336|strangers:
 2337|trams:
 2339|toes:
+19271|warmths:
 2340|shower=0
 2341|nephews:
 2342|lifts:
@@ -1920,6 +1921,7 @@ id,oes,oing,one`, words: `
 2736|concentrat=1
 2739|geniuses:
 2742|came:|com=12
+19272|decreas=1
 2743|put=2
 2744|demons:
 2746|look=0
@@ -2134,6 +2136,7 @@ id,oes,oing,one`, words: `
 2944|assistants:
 2945|stor=1
 2947|rules:
+19274|adjust=0
 2949|smell=0
 2950|jewelleries:
 2952|networks:
@@ -2998,6 +3001,7 @@ id,oes,oing,one`, words: `
 3992|wrap=8
 8060|drills:
 8250|interns:
+19275|groups:
 3994|get=2|got:
 3999|spit=10
 4000|look=0
@@ -3367,6 +3371,7 @@ id,oes,oing,one`, words: `
 4423|managers:
 4424|postcards:
 4425|pianos:
+19278|phenomena:
 4427|slam=32
 4428|sweats:
 4431|ants:
@@ -3512,6 +3517,7 @@ id,oes,oing,one`, words: `
 4626|lists:
 4628|burns:
 4629|celebrations:
+19279|slides:
 4630|found=0
 4631|mov=1
 4632|paths:
@@ -3747,6 +3753,7 @@ id,oes,oing,one`, words: `
 4811|passions:
 4812|interrogations:
 4813|knock=0
+19281|calculations:
 4815|beaks:
 4818|perform=0
 4819|flights:
@@ -3825,6 +3832,7 @@ id,oes,oing,one`, words: `
 4917|am:|are:|be=3|is:|was:|were:
 4918|sponges:
 4919|refuses:
+19282|publications:
 4921|instructions:
 4922|populations:
 4923|am:|are:|be=3|is:|was:|were:
@@ -4909,6 +4917,7 @@ id,oes,oing,one`, words: `
 6167|teeth:
 6168|activat=1
 6171|directions:
+19283|figures:
 6172|cancel=17
 6173|equipments:
 6175|pages:
@@ -5292,6 +5301,7 @@ id,oes,oing,one`, words: `
 14470|bugs:
 17717|yoghurts:
 17772|slices:
+19284|voltages:
 14566|debits:
 18058|powders:
 14821|adapters:
@@ -6062,6 +6072,7 @@ id,oes,oing,one`, words: `
 3223|returns:
 3304|guards:
 3335|signs:
+19286|coolings:
 3360|changes:
 3545|autopsies:
 3663|rights:
@@ -6283,6 +6294,7 @@ id,oes,oing,one`, words: `
 7872|joints:
 7873|fascinat=1
 7874|galaxies:
+19287|sets:
 7876|folders:
 7877|penalis=1
 7878|look=0
@@ -6808,6 +6820,7 @@ id,oes,oing,one`, words: `
 18781|dye=22
 18783|bags:
 18846|straws:
+19288|units:
 19134|screenings:
 19151|ports:
 19162|shavers:
@@ -7571,6 +7584,8 @@ id,oes,oing,one`, words: `
 15571|females:
 9504|cavalries:
 9505|interventions:
+19289|voltages:
+19290|sources:
 9506|apocalypses:
 9507|ben=18
 9508|afterlives:
@@ -14002,4 +14017,48 @@ id,oes,oing,one`, words: `
 19262|spyglasses:
 19263|absorbers:
 19264|antifreezes:
+19291|readings:
+19292|devices:
+19293|errors:
+19294|uncertainties:
+19296|set-ups:
+19297|physicists:
+19298|students:
+19299|supervisors:
+19300|journals:
+19301|notebooks:
+19303|currents:
+19304|charges:
+19305|fields:
+19306|conductors:
+19307|conduct=0
+19308|superconductors:
+19309|oscilloscopes:
+19310|noises:
+19311|lenses:
+19312|beams:
+19313|fibres:
+19314|reflections:
+19315|oscillations:
+19317|heats:
+19321|powers:
+19322|momentums:
+19323|momentums:
+19324|interactions:
+19325|quantities:
+19326|laws:
+19327|variables:
+19328|constants:
+19329|approximations:
+19330|derivatives:
+19331|integrals:
+19332|vectors:
+19333|axes:
+19334|points:
+19335|histograms:
+19336|deviations:
+19339|scripts:
+19340|half-lives:
+19342|accelerators:
+19343|neutrinos:
 ` };

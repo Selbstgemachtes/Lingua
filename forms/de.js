@@ -10,8 +10,8 @@ e,en,s
 e,er,ern,es,s
 ,nd,nde,ndem,nden,nder,ndes,st,t,te,ten,test,tet
 er,ere,erest,eret,ernd,erst,ert,erte,erten,ertest,ertet,re,rest,ret
-el,ele,elest,elet,elnd,elst,elt,elte,elten,eltest,eltet,le,lest,let
 m,n,r,s
+el,ele,elest,elet,elnd,elst,elt,elte,elten,eltest,eltet,le,lest,let
 ,e,end,ende,endem,enden,ender,endes,est,et,t,te,ten,test,tet
 ,e,en,est,et,st,t
 e,es,s
@@ -25,10 +25,10 @@ m,n,r
  ab,e ab,en ab,est ab,et ab,st ab,t ab
 en,ums
  ein,e ein,en ein,est ein,et ein,st ein,t ein,te ein,ten ein,test ein,tet ein
+e,en,er,ern,es,s
 ,st,t
 gekommen,gekommene,gekommenem,gekommenen,gekommener,gekommenes,kam,kame,kamen,kamest,kamet,kamst,kamt,komm,komme,kommend,kommende,kommendem,kommenden,kommender,kommendes,kommest,kommet,kommst,kommt,zukommen
  an,e an,en an,est an,et an,st an,t an,te an,ten an,test an,tet an
-e,en,er,ern,es,s
 ,n,st,t
 e,end,ende,endem,enden,ender,endes,est,et,t
  aus,e aus,en aus,est aus,et aus,st aus,t aus
@@ -51,10 +51,10 @@ gemacht,gemachte,gemachtem,gemachten,gemachter,gemachtes,mach,mache,machend,mach
 gezogen,gezogene,gezogenem,gezogenen,gezogener,gezogenes,zieh,ziehe,ziehend,ziehende,ziehendem,ziehenden,ziehender,ziehendes,ziehest,ziehet,ziehst,zieht,zog,zoge,zogen,zogest,zoget,zogst,zogt,zuziehen
 brachte,brachten,brachtest,brachtet,bring,bringe,bringend,bringende,bringendem,bringenden,bringender,bringendes,bringest,bringet,bringst,bringt,gebracht,gebrachte,gebrachtem,gebrachten,gebrachter,gebrachtes,zubringen
 gab,gabe,gaben,gabest,gabet,gabst,gabt,gebe,gebend,gebende,gebendem,gebenden,gebender,gebendes,gebest,gebet,gebt,gegeben,gib,gibst,gibt,zugeben
+genommen,genommene,genommenem,genommenen,genommener,genommenes,nahm,nahme,nahmen,nahmest,nahmet,nahmst,nahmt,nehme,nehmend,nehmende,nehmendem,nehmenden,nehmender,nehmendes,nehmest,nehmet,nehmt,nimm,nimmst,nimmt,zunehmen
 fahr,fahre,fahrend,fahrende,fahrendem,fahrenden,fahrender,fahrendes,fahrest,fahret,fahrst,fahrt,fuhr,fuhre,fuhren,fuhrest,fuhret,fuhrst,fuhrt,gefahren,gefahrene,gefahrenem,gefahrenen,gefahrener,gefahrenes,zufahren
 as,en
 gehalten,gehaltene,gehaltenem,gehaltenen,gehaltener,gehaltenes,halt,halte,haltend,haltende,haltendem,haltenden,haltender,haltendes,haltest,haltet,haltst,hielt,hielte,hielten,hieltest,hieltet,zuhalten
-genommen,genommene,genommenem,genommenen,genommener,genommenes,nahm,nahme,nahmen,nahmest,nahmet,nahmst,nahmt,nehme,nehmend,nehmende,nehmendem,nehmenden,nehmender,nehmendes,nehmest,nehmet,nehmt,nimm,nimmst,nimmt,zunehmen
 er,ern,es,s
 ,d,en,end,et,st
 ,e,en,st,t
@@ -136,6 +136,7 @@ geredet,geredete,geredetem,geredeten,geredeter,geredetes,rede,redend,redende,red
 gespielt,gespielte,gespieltem,gespielten,gespielter,gespieltes,spiel,spiele,spielend,spielende,spielendem,spielenden,spielender,spielendes,spielest,spielet,spielst,spielt,spielte,spielten,spieltest,spieltet,zuspielen
 gerichtet,gerichtete,gerichtetem,gerichteten,gerichteter,gerichtetes,richte,richtend,richtende,richtendem,richtenden,richtender,richtendes,richtest,richtet,richtete,richteten,richtetest,richtetet,zurichten
 leute,leuten,manne,manner,mannern,mannes,manns
+ ab,st ab,t ab
 fuhr,fuhre,fuhrend,fuhrende,fuhrendem,fuhrenden,fuhrender,fuhrendes,fuhrest,fuhret,fuhrst,fuhrt,fuhrte,fuhrten,fuhrtest,fuhrtet,gefuhrt,gefuhrte,gefuhrtem,gefuhrten,gefuhrter,gefuhrtes,zufuhren
 geschnitten,geschnittene,geschnittenem,geschnittenen,geschnittener,geschnittenes,schneide,schneidend,schneidende,schneidendem,schneidenden,schneidender,schneidendes,schneidest,schneidet,schnitt,schnitte,schnitten,schnittest,schnittet,zuschneiden
 ,m,r,s
@@ -165,7 +166,6 @@ eite,eitend,eitende,eitendem,eitenden,eitender,eitendes,eitest,eitet,itt,itte,it
 geworfen,geworfene,geworfenem,geworfenen,geworfener,geworfenes,warf,warfen,warfst,warft,werfe,werfend,werfende,werfendem,werfenden,werfender,werfendes,werfest,werfet,werft,wirf,wirfst,wirft,wurfe,wurfen,wurfest,wurfet,zuwerfen
 geraumt,geraumte,geraumtem,geraumten,geraumter,geraumtes,raum,raume,raumend,raumende,raumendem,raumenden,raumender,raumendes,raumest,raumet,raumst,raumt,raumte,raumten,raumtest,raumtet,zuraumen
 er ab,ere ab,erest ab,eret ab,ern ab,erst ab,ert ab,erte ab,erten ab,ertest ab,ertet ab,re ab,rest ab,ret ab
- ab,st ab,t ab
 ieh,iehe,iehend,iehende,iehendem,iehenden,iehender,iehendes,iehest,iehet,iehst,ieht,og,oge,ogen,ogest,oget,ogst,ogt
 ien,s
 gerissen,gerissene,gerissenem,gerissenen,gerissener,gerissenes,reiss,reisse,reissend,reissende,reissendem,reissenden,reissender,reissendes,reissest,reisset,reisst,riss,risse,rissen,rissest,risset,risst,zureissen
@@ -195,6 +195,7 @@ gestossen,gestossene,gestossenem,gestossenen,gestossener,gestossenes,stiess,stie
  ein,e ein,en ein,est ein,et ein,t ein
  ab,st ab,t ab,te ab,ten ab,test ab,tet ab
 ens,ina
+es,s,ten
 er ein,ere ein,erest ein,eret ein,ern ein,erst ein,ert ein,erte ein,erten ein,ertest ein,ertet ein,re ein,rest ein,ret ein
 ,en,s
 af,afe,afen,afest,afet,afst,aft,effe,effend,effende,effendem,effenden,effender,effendes,effest,effet,efft,iff,iffst,ifft
@@ -244,7 +245,6 @@ brannte,brannten,branntest,branntet,brenn,brenne,brennend,brennende,brennendem,b
 band,bande,banden,bandest,bandet,binde,bindend,bindende,bindendem,bindenden,bindender,bindendes,bindest,bindet,gebunden,gebundene,gebundenem,gebundenen,gebundener,gebundenes,zubinden
 er aus,ere aus,erest aus,eret aus,ern aus,erst aus,ert aus,erte aus,erten aus,ertest aus,ertet aus,re aus,rest aus,ret aus
 flieg,fliege,fliegend,fliegende,fliegendem,fliegenden,fliegender,fliegendes,fliegest,flieget,fliegst,fliegt,flog,floge,flogen,flogest,floget,flogst,flogt,geflogen,geflogene,geflogenem,geflogenen,geflogener,geflogenes,zufliegen
-es,s,ten
 nen,s
  nach,e nach,est nach,et nach,st nach,t nach,te nach,ten nach,test nach,tet nach
 m,n,s
@@ -360,6 +360,7 @@ acht,achte,achten,achtest,achtet,enk,enke,enkend,enkende,enkendem,enkenden,enken
 leute,leuten,manner,mannern,mannes,manns
 andt,andte,andtem,andten,andter,andtes,endet,endete,endetem,endeten,endeter,endetes
 geliefert,gelieferte,geliefertem,gelieferten,gelieferter,geliefertes,liefer,liefere,lieferest,lieferet,liefernd,lieferst,liefert,lieferte,lieferten,liefertest,liefertet,liefre,liefrest,liefret,zuliefern
+e ab,est ab,et ab,t ab
 gehangen,gehangene,gehangenem,gehangenen,gehangener,gehangenes,gehangt,gehangte,gehangtem,gehangten,gehangter,gehangtes,hang,hange,hangend,hangende,hangendem,hangenden,hangender,hangendes,hangest,hanget,hangst,hangt,hangte,hangten,hangtest,hangtet,hing,hinge,hingen,hingest,hinget,hingst,hingt,zuhangen
  voran,e voran,en voran,est voran,et voran,st voran,t voran
  um,st um,t um,te um,ten um,test um,tet um
@@ -425,13 +426,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15|uns:
 16|wasser:n,s
 20|hause=16
-23|gewollt=1|will:,st|woll=146
-24|gekonnt=1|kann:,st|konn=146|— (=147
+23|gewollt=1|will:,st|woll=147
+24|gekonnt=1|kann:,st|konn=147|— (=148
 25|ge=36|ging=13
 26|gekommen=1|kam=13|komm=18
 27|ass=32|ess=30|gegessen=1|iss:,t
 28|getrunken=1|tr:ank,anke,anken,ankest,anket,ankst,ankt,ink,inke,inkend,inkende,inkendem,inkenden,inkender,inkendes,inkest,inket,inkst,inkt
-31|mann=28
+31|mann=25
 32|frauen:
 33|kind=7
 39|brot=0
@@ -446,7 +447,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 59|gesprochen=1|spr=98
 60|verst=44
 61|brauch=2|gebraucht=1
-62|gemocht=1|mag:,st|mo:chte,chten,chtest,chtet,ge,gend,gende,gendem,genden,gender,gendes,gest,get,gt|— (=147
+62|gemocht=1|mag:,st|mo:chte,chten,chtest,chtet,ge,gend,gende,gendem,genden,gender,gendes,gest,get,gt|— (=148
 63|freund=0
 64|muttern:
 65|vater:n,s
@@ -459,18 +460,18 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 82|gesagt=1|sag=2
 85|ihm:
 87|dachte=29|denk=18|gedacht=1
-88|gemusst=1|muss=12|— (=147
+88|gemusst=1|muss=12|— (=148
 89|gewartet=1|warte=8
 96|unsere=4
-97|gab=13|ge=77|gib=25
-100|andere=11
+97|gab=13|ge=77|gib=26
+100|andere=10
 104|fand=41|finde=99|gefunden=1
-105|genommen=1|nahm=13|nehm=30|nimm=25
+105|genommen=1|nahm=13|nehm=30|nimm=26
 106|zeiten:
 108|gesucht=1|such=2
 109|geglaubt=1|glaub=2
 112|geld=7
-113|ding=28
+113|ding=25
 116|gelebt=1|leb=2
 117|gehort=1|hor=2
 118|hande:,n
@@ -484,7 +485,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 131|familien:
 132|geschaut=1|schau=2
 133|bi:n,st|gewesen=1|ist:|sei=56|sind:|war=57
-134|leut=196
+134|leut=197
 137|sicher=3
 138|gesollt=1|soll=2
 139|kopf=0
@@ -497,7 +498,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 147|arbeiten:
 149|turen:
 150|niemande=247
-152|geholfen=1|half=248|helf=30|hilf=25|hulfe=29
+152|geholfen=1|half=248|helf=30|hilf=26|hulfe=29
 153|fr=249|gefragt=1
 155|auge:n,s
 156|geschlafen=1|schl=321
@@ -507,7 +508,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 165|keine=4
 167|jung:en,ens,s
 168|jede=45
-169|an=26|kam=42|komm: an,e an,est an,et an,st an,t an
+169|an=27|kam=42|komm: an,e an,est an,et an,st an,t an
 170|stadte:,n
 171|problem=5
 172|stunden:
@@ -536,14 +537,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 199|alte=78
 200|schon=3
 201|gekannt=1|kannte=29|kenn=2
-203|gesicht=28
+203|gesicht=25
 205|fragen:
 206|minuten:
 209|ideen:
-210|getroffen=1|tr=197
+210|getroffen=1|tr=198
 211|gespielt=1|spiel=2
 213|wetter:n,s
-214|ort=28
+214|ort=25
 215|bett=0
 216|hund=0
 218|geholt=1|hol=2
@@ -560,17 +561,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 230|gelegt=1|leg=2
 231|geschlossen=3
 232|feuer:n,s
-233|land=28
+233|land=25
 234|abend=5
 238|gemeint=1|mein=2
 240|geschmeckt=1|schmeck=2
-242|verg=198
+242|verg=199
 244|geschlossen=1|schl=79
-245|licht=28
+245|licht=25
 246|strassen:
 248|essens:
 249|beide:n,r,s
-251|wort=28
+251|wort=25
 252|polizeien:
 255|arm=0
 257|ende:n,s
@@ -594,7 +595,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 285|kaffees:
 287|babys:
 288|lang=39
-289|an=199|fang=42|fing=42
+289|an=200|fang=42|fing=42
 15006|restaurants:
 290|sekunden:
 291|schulen:
@@ -628,7 +629,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 328|himmel:n,s
 329|telefon=5
 330|voll=3
-331|ein=54|nahm=61|nehm=200|nimm=251
+331|ein=51|nahm=61|nehm=201|nimm=251
 332|buch=7
 333|papier=0
 334|flugzeug=0
@@ -641,10 +642,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 346|gestohlen=1|st=323
 347|auf=80|st=253
 350|wohnungen:
-15019|jahr=0|neue=11
+15019|jahr=0|neue=10
 351|sonnen:
 352|kleidungen:
-353|darf:,st|durf=146|gedurft=1|— (=147
+353|darf:,st|durf=147|gedurft=1|— (=148
 354|buros:
 355|gekostet=1|koste=8
 356|leichte=6
@@ -660,7 +661,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 372|nachricht:
 373|kunden:
 374|finger:n,s
-375|ab=51|fahr=22|fuhr=22
+375|ab=52|fahr=22|fuhr=22
 376|dorf=7
 377|bier=0
 378|bl=60|geblieben=1
@@ -700,7 +701,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 428|gesungen=1|sang=13|sing=18
 429|tees:
 431|friedens:
-432|her=26|kam=201|komm=201
+432|her=27|kam=202|komm=202
 433|bad=7
 434|grossmuttern:
 435|nasen:
@@ -711,7 +712,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 441|gesetze:,n,s
 442|geputzt=1|putz=12
 444|berg=0
-15029|aus=172|sah=31|seh=148|sieh=149
+15029|aus=172|sah=31|seh=149|sieh=150
 445|anruf=0
 446|mond=0
 447|rote=78
@@ -748,7 +749,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 478|bild=7
 480|passier=2
 481|tote=19
-483|fr=198|gefressen=1
+483|fr=199|gefressen=1
 484|richtig=3
 486|fleisch=14
 15034|kennen=254|lern: kennen,e kennen,en kennen,est kennen,et kennen,st kennen,t kennen,te kennen,ten kennen,test kennen,tet kennen
@@ -757,7 +758,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 492|polizisten:
 493|warm=39
 494|toiletten:
-15036|erste=11|lieben:
+15036|erste=10|lieben:
 495|frisch=65
 496|nachbar:n,s
 498|hausaufgaben:
@@ -781,7 +782,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 517|vogel:n,s
 518|flusse:,n,s
 519|froh=3
-520|kam=100|komm=100|zuruck=26
+520|kam=100|komm=100|zuruck=27
 521|ei=55
 522|reich=3
 524|tanze:,n,s
@@ -795,7 +796,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 534|mude=105
 535|dasselbe:|de:mselben,nselben,rselben,sselben|dieselbe:,n
 536|milche:,n
-537|schau=66|zu=202
+537|schau=66|zu=203
 538|gekusst=1|kuss=12
 539|duschen:
 540|tuten:
@@ -817,7 +818,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 563|geschuldet=1|schulde=8
 565|platze:,n,s
 566|gehalten=1|halt=74|hielt=41
-567|kam=101|komm=101|mit=26
+567|kam=101|komm=101|mit=27
 568|lehrer:n,s
 570|dritte=45
 571|geschienen=1|sch=324
@@ -854,7 +855,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 614|tief=3
 619|folg=2|gefolgt=1
 620|schmutzig=3
-624|pizz=52
+624|pizz=53
 625|gehabt=1|ha=38
 626|nachmittag=0
 627|rotwein=0
@@ -862,9 +863,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 632|ehefrauen:
 633|koffer:n,s
 634|schnees:
-635|an=53|halt: an,e an,en an,est an,et an,st an|hielt=173
+635|an=54|halt: an,e an,en an,est an,et an,st an|hielt=173
 636|pflichten:
-637|manche=11
+637|manche=10
 638|fr=249|gefragt=1
 639|moment=0
 640|teller:n,s
@@ -875,7 +876,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 645|grun=3
 646|billig=3
 648|radios:
-649|leck=150
+649|leck=151
 651|farben:
 652|buchstaben:,s
 654|karten:
@@ -922,7 +923,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 718|fern=87|sah=328|seh:e fern,en fern,est fern,et fern,t fern|sieh: fern,e fern,st fern,t fern
 721|suppen:
 723|schatze:,n,s
-725|herein=26|kam: herein,e herein,en herein,est herein,et herein,st herein,t herein|komm: herein,e herein,en herein,est herein,et herein,st herein,t herein
+725|herein=27|kam: herein,e herein,en herein,est herein,et herein,st herein,t herein|komm: herein,e herein,en herein,est herein,et herein,st herein,t herein
 726|erwarte=8
 727|geschichten:
 728|dieb=0
@@ -937,7 +938,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 743|handys:
 745|toll=3
 746|wichtig=3
-750|an=151|rief=42|ruf=42
+750|an=152|rief=42|ruf=42
 751|getragen=1|tr=62
 752|muse=23
 753|aus=48|zieh=31|zog=31
@@ -964,7 +965,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 785|kinos:
 787|verkaufer:n,s
 789|universitaten:
-790|eig=203
+790|eig=204
 791|freitag=0
 792|kartoffeln:
 794|reisepasse:,n,s
@@ -992,7 +993,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 832|obst=14
 835|internets:
 836|onkel:n,s
-837|hin=202|schau: hin,e hin,est hin,et hin,st hin,t hin,te hin,ten hin,test hin,tet hin
+837|hin=203|schau: hin,e hin,est hin,et hin,st hin,t hin,te hin,ten hin,test hin,tet hin
 838|schweinefleisch=14
 839|kassen:
 840|salat=0
@@ -1007,16 +1008,16 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5446|fahr=18|fuhr=13|gefahren=1
 6775|gehabt=1|ha=38
 853|hasslich=3
-855|gewechselt=1|wechs=10
+855|gewechselt=1|wechs=11
 856|gemalt=1|mal=2
 857|bl=60|geblieben=1
-860|kam: wieder,e wieder,en wieder,est wieder,et wieder,st wieder,t wieder|komm: wieder,e wieder,en wieder,est wieder,et wieder,st wieder,t wieder|wieder=26
+860|kam: wieder,e wieder,en wieder,est wieder,et wieder,st wieder,t wieder|komm: wieder,e wieder,en wieder,est wieder,et wieder,st wieder,t wieder|wieder=27
 861|handtuch=7
 862|hellblaue=4
-864|kam=75|komm=75|vor=26
+864|kam=75|komm=75|vor=27
 865|dank=2|gedankt=1
 866|geschossen=1|sch=79
-867|derjenige=11
+867|derjenige=10
 868|verstand=14
 871|punkt=0
 872|stellen:
@@ -1037,22 +1038,22 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 896|bek=256
 897|schmerze:,n,s
 898|u-bahnen:
-899|kam=81|komm=81|weg=26
+899|kam=81|komm=81|weg=27
 904|montag=0
 905|socken:
 906|ge=36|ging=13
-907|hin=26|kam=86|komm=86
+907|hin=27|kam=86|komm=86
 908|lampen:
 909|orangen:
 912|satze:,n,s
-913|heim=26|kam=176|komm=176
+913|heim=27|kam=176|komm=176
 914|alter:n,s
 916|unfall=0
 917|vierte=45
-918|nach=202|schau=102
+918|nach=203|schau=102
 919|stark=39
 921|hochzeiten:
-922|gewechselt=1|wechs=10
+922|gewechselt=1|wechs=11
 929|selbste=4
 930|geoffnet=1|offne=8
 931|sinn=0
@@ -1082,17 +1083,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 966|gehirn=0
 967|mitternachte:,n
 968|bekannte=6
-969|gewachs=204|wachs=12|wuchs=32
-970|irgendwelche=11
+969|gewachs=205|wachs=12|wuchs=32
+970|irgendwelche=10
 971|ein=128|st:eig ein,eige ein,eigen ein,eigest ein,eiget ein,eigst ein,eigt ein,ieg ein,iege ein,iegen ein,iegest ein,ieget ein,iegst ein,iegt ein
-972|geschnitten=1|schn=152
+972|geschnitten=1|schn=153
 973|patienten:
 974|aus=177|such=21
 975|gelogen=1|log=13|lug=18
 978|gekummert=1|kumm=9
 979|stuck=0
 980|gemacht=1|mach=2
-981|stimm=66|zu=205
+981|stimm=66|zu=206
 982|geschickt=1|schick=2
 985|entsch=258
 986|mord=0
@@ -1106,10 +1107,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 997|kranke=19
 998|bat=41|bitte=99|gebeten=1
 999|geburtstag=0
-1001|an:geguckt,geguckte,gegucktem,geguckten,geguckter,gegucktes,guck,gucke,guckend,guckende,guckendem,guckenden,guckender,guckendes,guckest,gucket,guckst,guckt,guckte,guckten,gucktest,gucktet,zugucken|guck=27
+1001|an:geguckt,geguckte,gegucktem,geguckten,geguckter,gegucktes,guck,gucke,guckend,guckende,guckendem,guckenden,guckender,guckendes,guckest,gucket,guckst,guckt,guckte,guckten,gucktest,gucktet,zugucken|guck=28
 1002|befehl=0
 1003|erklar=2
-1008|gab=13|ge=77|gib=25
+1008|gab=13|ge=77|gib=26
 1009|harte=78
 1011|rest=0
 1012|wurste:,n
@@ -1120,7 +1121,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1022|zahnarzte:,n,s
 1023|frei=65
 1024|tomaten:
-1025|feld=28
+1025|feld=25
 1026|ruckens:
 1027|perfekte=6
 1028|versteck=2
@@ -1136,7 +1137,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1042|stift=0
 1043|seltsam=3
 1044|spielfeld=7
-1046|betr=153
+1046|betr=154
 1047|schritt=0
 1048|genannte=4
 1050|gehasst=1|hass=12
@@ -1158,18 +1159,18 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1076|stell=88|vor=40
 1077|gold=14
 1078|donnerstag=0
-1080|beg=206
+1080|beg=207
 1082|durch=71|lass: durch,e durch,est durch,et durch,t durch|liess: durch,e durch,en durch,est durch,et durch,t durch
 1083|beh=178
 1085|geheimnisse:,n,s
 1086|schlag=0
 1087|bananen:
 1088|nachrichten:
-1089|fahr=86|fuhr=86|hin=51
+1089|fahr=86|fuhr=86|hin=52
 1092|verl=330
 1093|dollars:
 1097|fehler:n,s
-1098|genommen=1|nahm=13|nehm=30|nimm=25
+1098|genommen=1|nahm=13|nehm=30|nimm=26
 1101|geh=101|ging=101|mit=33
 1102|beruhr=2
 1104|amusier=2
@@ -1204,7 +1205,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1144|gefallens:
 1145|geworden=1|werde=58|wir:d,st|worden:|wurde=29
 1147|ubernachte=8
-1150|heutzutage=11
+1150|heutzutage=10
 2811|langweilig=3
 3040|mobeln:
 3361|einundzwanzige=4
@@ -1233,7 +1234,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1183|schinkens:
 1185|nudel:
 1186|gesagt=1|sag=2
-1191|fahr=81|fuhr=81|weg=51
+1191|fahr=81|fuhr=81|weg=52
 1194|gekampft=1|kampf=2
 1197|verbr=179
 1200|damalige=4
@@ -1252,7 +1253,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1218|verletzte=4
 1219|erlaub=2
 1220|anwalt=0
-1221|behand=10
+1221|behand=11
 1223|momentane=4
 1225|marze:,n,s
 1226|auf=260|pass=109
@@ -1260,7 +1261,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1230|verstandig=2
 1231|ordnungen:
 1232|einfach=3
-1235|heraus=26|kam=180|komm=180
+1235|heraus=27|kam=180|komm=180
 1238|anzug=0
 1239|komisch=3
 1240|allgemein=3
@@ -1299,9 +1300,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1292|menschenrecht=35
 1295|funfte=45
 15054|fernsehens:
-1299|geschaff=204|sch:aff,affe,affend,affende,affendem,affenden,affender,affendes,affest,affet,affst,afft,affte,afften,afftest,afftet,uf,ufe,ufen,ufest,ufet,ufst,uft
+1299|geschaff=205|sch:aff,affe,affend,affende,affendem,affenden,affender,affendes,affest,affet,affst,afft,affte,afften,afftest,afftet,uf,ufe,ufen,ufest,ufet,ufst,uft
 1301|inseln:
-1305|an=333|probier=27
+1305|an=333|probier=28
 1306|uberleb=2
 1307|ger=89
 1308|geh=176|ging=176|heim=33
@@ -1313,7 +1314,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1319|normal=3
 1322|april=5
 1323|verletz=12
-1324|kam=207|komm=207|rein=26
+1324|kam=208|komm=208|rein=27
 1327|franzosische=4
 1328|geschlagen=1|schl=62
 1329|erdbeeren:
@@ -1332,7 +1333,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1344|sau=252
 1346|gestellt=1|stell=2
 1347|arme=19
-1348|geklingelt=1|kling=10
+1348|geklingelt=1|kling=11
 1349|entscheidungen:
 1350|wunden:
 1352|karotten:
@@ -1340,33 +1341,33 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1354|listen:
 1355|deutsche=19
 1356|deutsche=6
-15055|halbe=11|stunden:
+15055|halbe=10|stunden:
 1358|besetzte=4
 1359|schrecklich=3
 1360|geborene=4
 1362|br:achte hin,achten hin,achtest hin,achtet hin,ing hin,inge hin,ingest hin,inget hin,ingst hin,ingt hin|hin=49
 1364|regeln:
 1365|zukunfte:,n
-1366|gestiegen=1|st=208
+1366|gestiegen=1|st=209
 1369|existier=2
 1372|gel=111
 1374|rindfleisch=14
 1375|an=93|schr:eib an,eibe an,eiben an,eibest an,eibet an,eibst an,eibt an,ieb an,iebe an,ieben an,iebest an,iebet an,iebst an,iebt an
 1378|angelegenheiten:
-1379|fahr: zuruck,e zuruck,est zuruck,et zuruck,st zuruck,t zuruck|fuhr=100|zuruck=51
+1379|fahr: zuruck,e zuruck,est zuruck,et zuruck,st zuruck,t zuruck|fuhr=100|zuruck=52
 1380|rosen:
 1381|rat=0
 1384|punkt=0
 1385|trauben:
 1386|verbrechens:
-1388|kopfschmerz=209
+1388|kopfschmerz=210
 1390|eise:,s
 1391|kennen=254|lern: kennen,e kennen,en kennen,est kennen,et kennen,st kennen,t kennen,te kennen,ten kennen,test kennen,tet kennen
 1392|gehor=2
 1393|gepruft=1|pruf=2
 1395|vertrauens:
 1396|getanzt=1|tanz=12
-1398|weitere=11
+1398|weitere=10
 1400|aus=333|probier=21
 1401|raum=0
 15057|hotelzimmer:n,s
@@ -1398,7 +1399,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1441|leichen:
 3025|gezahlt=1|zahl=2
 5003|geputzt=1|putz=12
-15305|erste=11|stock=28
+15305|erste=10|stock=25
 15338|gelernt=1|lern=2
 6759|apps:
 7897|dunkelblaue=4
@@ -1447,8 +1448,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1497|verspate=8
 1498|bedurfnisse:,n,s
 1499|begleite=8
-1500|ruckenschmerz=209
-1501|an=54|nahm=42|nehm:e an,est an,et an,t an|nimm=255
+1500|ruckenschmerz=210
+1501|an=51|nahm=42|nehm:e an,est an,et an,t an|nimm=255
 1502|grossstadte:,n
 1503|fand: statt,e statt,en statt,est statt,et statt|finde: statt,n statt,st statt,t statt|statt=126
 1505|hollen:
@@ -1458,7 +1459,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1510|br=98|gebrochen=1
 1511|chancen:
 1512|funktionier=2
-1513|gesprungen=1|spr=154
+1513|gesprungen=1|spr=155
 1514|ab=263|bieg=22|bog=22
 1515|zeichens:
 1516|arbeit: weiter,e weiter,est weiter,et weiter,ete weiter,eten weiter,etest weiter,etet weiter|weiter=335
@@ -1488,17 +1489,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1546|hinein=71|lass: hinein,e hinein,est hinein,et hinein,t hinein|liess: hinein,e hinein,en hinein,est hinein,et hinein,t hinein
 1548|ehrlich=3
 1549|gekommen=1|kam=13|komm=18
-1550|bereite=210|zu=332
+1550|bereite=211|zu=332
 1552|an:gelogen,gelogene,gelogenem,gelogenen,gelogener,gelogenes,log,loge,logen,logest,loget,logst,logt,lug,luge,lugend,lugende,lugendem,lugenden,lugender,lugendes,lugest,luget,lugst,lugt,zulugen|log=42|lug=42
 1553|dach=7
-1554|gef=155
+1554|gef=156
 1558|ankunfte:,n
 1559|feind=0
 1560|beruf=0
 1561|dazu=254|lern: dazu,e dazu,est dazu,et dazu,st dazu,t dazu,te dazu,ten dazu,test dazu,tet dazu
-1563|erste=11|hilfen:
+1563|erste=10|hilfen:
 1564|geruch=0
-1567|mit=54|nahm=101|nehm=336|nimm: mit,st mit,t mit
+1567|mit=51|nahm=101|nehm=336|nimm: mit,st mit,t mit
 1568|versaum=2
 1569|cousins:
 1570|verh=178
@@ -1512,14 +1513,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1583|getraumt=1|traum=2
 1584|geschrien=1|schr=338
 1585|strand=0
-1586|hin=339|krieg=211
+1586|hin=339|krieg=212
 1587|november:n,s
 1588|erf=340
 1589|gehalten=1|halt=74|hielt=41
 1591|uberraschte=6
 1592|beantworte=8
 1595|gereicht=1|reich=2
-1596|durch=46|mach=156
+1596|durch=46|mach=157
 15068|sowase=4
 1597|ermoglich=2
 1598|glase=16
@@ -1533,7 +1534,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1610|lass: los,e los,est los,et los,t los|liess=341|los=71
 1611|best=44
 1612|dau=9|gedauert=1
-1613|ubern=212
+1613|ubern=213
 1614|grab=7
 1616|getan:|tat=342|tu:,e,end,st,t
 1617|altstadte:,n
@@ -1548,7 +1549,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1627|knie:n,s
 1628|geschenkt=1|schenk=2
 1629|gedanken:,s
-1630|geh=207|ging=207|rein=33
+1630|geh=208|ging=208|rein=33
 1631|blinde=6
 1632|gase:,n,s
 1633|gesamte=4
@@ -1556,24 +1557,24 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1636|gehabt=1|ha=38
 1637|gehor=2
 1638|leb=343|zusammen:gelebt,gelebte,gelebtem,gelebten,gelebter,gelebtes,leb,lebe,lebend,lebende,lebendem,lebenden,lebender,lebendes,lebest,lebet,lebt,lebte,lebten,lebtest,lebtet,zuleben
-1639|geworfen=1|warf=248|werf=30|wirf=25|wurfe=29
+1639|geworfen=1|warf=248|werf=30|wirf=26|wurfe=29
 1640|schlimm=3
-1642|las: weiter,e weiter,en weiter,est weiter,et weiter,t weiter|les:e weiter,est weiter,et weiter,t weiter|lies: weiter,t weiter|weiter=157
-1643|hoch=26|kam=103|komm=103
+1642|las: weiter,e weiter,en weiter,est weiter,et weiter,t weiter|les:e weiter,est weiter,et weiter,t weiter|lies: weiter,t weiter|weiter=158
+1643|hoch=27|kam=103|komm=103
 15071|nachtisch=0
 1646|spruch=0
 1649|grad=0
 1651|offentlich=3
 1652|halften:
 1653|verschw=108
-15072|letzte=11|moment=0
-1659|behand=10
+15072|letzte=10|moment=0
+1659|behand=11
 1660|berichte=8
 1662|schnitt=0
 1664|kameras:
 1667|bl=60|geblieben=1
-1669|durch=26|kam=72|komm=72
-1670|meer=0|schwarze=11
+1669|durch=27|kam=72|komm=72
+1670|meer=0|schwarze=10
 1671|krankenschwestern:
 1672|schlosse=16
 1673|grossen:
@@ -1581,10 +1582,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1675|motor=5
 1676|auf=80|st=253
 1677|gerade=105
-1679|ab=213|schick=83
+1679|ab=214|schick=83
 15073|gerufen=1|rief=13|ruf=18
 1680|marken:
-1681|sah=158|seh=214|sieh=183|zu=172
+1681|sah=159|seh=215|sieh=183|zu=172
 1683|kusse:,n,s
 1684|klug=39
 1685|stolze=6
@@ -1594,7 +1595,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1689|stimmen:
 1690|br=98|gebrochen=1
 1691|bevorzug=2
-1692|auf=53|halt=344|hielt: auf,e auf,en auf,est auf,et auf
+1692|auf=54|halt=344|hielt: auf,e auf,en auf,est auf,et auf
 1693|univers=23
 1694|auf=84|schl:ag auf,age auf,agen auf,agest auf,aget auf,agst auf,agt auf,ug auf,uge auf,ugen auf,ugest auf,uget auf,ugst auf,ugt auf
 1697|kaputte=6
@@ -1609,10 +1610,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1707|uberquer=2
 1709|verabredungen:
 1712|geworden=1|werde=58|wir:d,st|worden:|wurde=29
-1713|schau: vorbei,e vorbei,en vorbei,est vorbei,et vorbei,st vorbei,t vorbei,te vorbei,ten vorbei,test vorbei,tet vorbei|vorbei=202
+1713|schau: vorbei,e vorbei,en vorbei,est vorbei,et vorbei,st vorbei,t vorbei,te vorbei,ten vorbei,test vorbei,tet vorbei|vorbei=203
 1714|gewettet=1|wette=8
 1715|heutig=3
-1716|mit=133|spiel=215
+1716|mit=133|spiel=216
 1717|ausgaben:
 1719|br=123|gebracht=1
 1721|formen:
@@ -1635,12 +1636,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1729|geh=103|ging=103|hoch=33
 1732|ergebnisse:,n,s
 1733|warf: weg,en weg,st weg,t weg|we:ggeworfen,ggeworfene,ggeworfenem,ggeworfenen,ggeworfener,ggeworfenes,gwarf,gwarfen,gwarfst,gwarft,gwerfe,gwerfend,gwerfende,gwerfendem,gwerfenden,gwerfender,gwerfendes,gwerfest,gwerfet,gwerft,gwirf,gwirfst,gwirft,gwurfe,gwurfen,gwurfest,gwurfet,gzuwerfen,rfe weg,rfen weg,rfest weg,rfet weg,rft weg|wirf=347|wurfe: weg,n weg,st weg,t weg
-1735|aus=50|gab=31|geb=148|gib=149
+1735|aus=50|gab=31|geb=149|gib=150
 1736|br:achte heim,achten heim,achtest heim,achtet heim,ing heim,inge heim,ingen heim,ingest heim,inget heim,ingst heim,ingt heim|heim=49
 1737|mitglied=7
 1738|geteilt=1|teil=2
 1741|verletz=12
-15077|grosse=11|lieben:
+15077|grosse=10|lieben:
 1743|direktor:en,s
 1744|zimmernummern:
 1748|schattens:
@@ -1667,7 +1668,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1773|fei=9|gefeiert=1
 1775|zweifel:n,s
 1777|schonheiten:
-1778|getroffen=1|tr=197
+1778|getroffen=1|tr=198
 1779|abmachungen:
 1780|bete=8|gebetet=1
 1781|gehabt=1|ha=38
@@ -1686,10 +1687,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1799|reiche=19
 1800|genannt=1|nannte=29|nenn=18
 1801|fenster:n,s
-1802|genommen=1|nahm=13|nehm=30|nimm=25
+1802|genommen=1|nahm=13|nehm=30|nimm=26
 1803|mitten:
 1805|br=123|gebracht=1
-1808|schwarze=11|tees:
+1808|schwarze=10|tees:
 1809|dreh=95|um=181
 1811|fr=69|gefroren=1
 1815|gesagt=1|sag=2
@@ -1697,7 +1698,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3952|gezeichnet=1|zeichne=8
 1816|bo:ote,oten,otes,ots,te,ten
 15085|gerausch=0
-1817|geschmack=28
+1817|geschmack=25
 1818|br:achte um,achten um,achtest um,achtet um,ing um,inge um,ingen um,ingest um,inget um,ingst um,ingt um|um=49
 1819|beiss=47|biss=32|gebissen=1
 1820|rollen:
@@ -1728,11 +1729,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1854|durstig=3
 1856|wirkungen:
 1857|unterschied=0
-1859|ein=216|schalte=90
+1859|ein=217|schalte=90
 1862|gehort=1|hor=2
 1864|helden:
 1866|beruhig=2
-1867|gezwungen=1|zw=154
+1867|gezwungen=1|zw=155
 1868|piloten:
 1869|fliegen:
 1870|zerbr=107
@@ -1742,7 +1743,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1874|schuldig=3
 1875|pflanzen:
 1878|ratten:
-1879|auf=50|gab=43|geb=217|gib=348
+1879|auf=50|gab=43|geb=218|gib=348
 1882|krebse:,n,s
 1883|arbeitsreiche=4
 1885|wunsch=0
@@ -1756,7 +1757,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1894|ehemalige=4
 1895|vermiss=12
 1896|erfahrungen:
-1897|kam=159|komm=159|vorbei=26
+1897|kam=160|komm=160|vorbei=27
 1898|gepackt=1|pack=2
 1899|neuigkeiten:
 1900|raum=0
@@ -1778,7 +1779,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5490|regenschirm=0
 5639|gunstig=3
 5821|getrieben=1|tr=60
-5956|stille=11|wasser:n,s
+5956|stille=10|wasser:n,s
 6349|kalender:n,s
 16025|zehnte=45
 16179|e-mail-adressen:
@@ -1787,14 +1788,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15091|bat=41|bitte=99|gebeten=1
 1912|geschmerzt=1|schmerz=12
 1913|zieh=268|zog=268|zusammen=48
-1914|an=218|reis=269
+1914|an=219|reis=269
 1915|gelegenheiten:
 1916|schlosse=16
 1917|geheilt=1|heil=2
 1918|bade=8|gebadet=1
 1919|hof=0
-15093|gebroch=203
-1921|geist=28
+15093|gebroch=204
+1921|geist=25
 1922|personlich=3
 15095|gefragt=3
 1926|entk=256
@@ -1804,7 +1805,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1931|publik=185
 1933|positionen:
 1934|uberzeug=2
-1935|da=219|sass: da,e da,en da,est da,et da,t da|sitz: da,e da,est da,et da,t da
+1935|da=220|sass: da,e da,en da,est da,et da,t da|sitz: da,e da,est da,et da,t da
 1937|posten:
 1938|gelassen=1|lass=47|liess=32
 1939|gewirkt=1|wirk=2
@@ -1812,7 +1813,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1942|versprechens:
 1943|kampf=0
 1947|fahr=18|fuhr=13|gefahren=1
-1948|gelachelt=1|lach=10
+1948|gelachelt=1|lach=11
 1950|berucksichtig=2
 1952|franzosen:
 1953|gare=4
@@ -1829,21 +1830,21 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1963|verantwortlich=3
 1965|verlobte=4
 1966|gegriffen=1|gr=113
-1967|gab=13|ge=77|gib=25
+1967|gab=13|ge=77|gib=26
 1968|flugel:n,s
 1970|um=48|zieh=63|zog=63
 1971|gespeichert=1|speich=9
-1972|gab=158|geb=214|gib=183|zu=50
+1972|gab=159|geb=215|gib=183|zu=50
 1973|geliefert=1|lief=9
 1974|verabschiede=8
 1976|bequem=3
 1978|kusten:
 1979|sorgen:
-15102|erste=11|wort=0
+15102|erste=10|wort=0
 1980|besetz=12
 1981|beerdigungen:
 1982|krankenwagens:
-1983|rief=100|ruf=100|zuruck=151
+1983|rief=100|ruf=100|zuruck=152
 1984|reden:
 1985|engel:n,s
 1986|deck=2|gedeckt=1
@@ -1852,9 +1853,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1990|ge=36|ging=13
 1991|geh=124|ging=124|nach=33
 1992|moglichkeiten:
-1993|anruf=0|verpasste=11
+1993|anruf=0|verpasste=10
 1994|br:achte weg,achten weg,achtest weg,achtet weg,ing weg,inge weg,ingen weg,ingest weg,inget weg,ingst weg,ingt weg|weg=49
-1996|genommen=1|nahm=13|nehm=30|nimm=25
+1996|genommen=1|nahm=13|nehm=30|nimm=26
 1997|freiheiten:
 4145|scheren:
 1998|energien:
@@ -1863,19 +1864,19 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2004|versicherungen:
 2006|sicherheitsdienst=0
 2007|private=6
-2011|aus=216|schalte=34
+2011|aus=217|schalte=34
 2012|meinungen:
 2014|braute:,n
 2015|mahlzeiten:
 15103|verletzungen:
 2017|erlaubte=4
 2018|gemein=3
-2019|nahm=81|nehm:e weg,en weg,est weg,et weg,t weg|nimm=347|weg=54
+2019|nahm=81|nehm:e weg,en weg,est weg,et weg,t weg|nimm=347|weg=51
 2021|schreibtisch=0
 2022|ausgezeichnete=4
 2023|verteidigungen:
 2024|verm=258
-2026|los=213|schick: los,e los,est los,et los,st los,t los,te los,ten los,test los,tet los
+2026|los=214|schick: los,e los,est los,et los,st los,t los,te los,ten los,test los,tet los
 2028|einsatze:,n,s
 2029|tausch=95|um=270
 2030|gluck=14
@@ -1884,7 +1885,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2035|geleitet=1|leite=8
 2037|sag=66|zu=94
 2038|projekt=0
-2039|grune=11|tees:
+2039|grune=10|tees:
 2040|druck=0
 2041|produkt=0
 2044|bestellungen:
@@ -1899,10 +1900,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2055|verursach=2
 2056|verschwende=8
 2057|geschoben=1|sch=271
-2058|geh=159|ging=159|vorbei=33
+2058|geh=160|ging=160|vorbei=33
 2059|hinfahrten:
 2060|ein=350|kauf=24
-2062|fahr=176|fuhr=176|heim=51
+2062|fahr=176|fuhr=176|heim=52
 2063|monster:n,s
 2066|grase=16
 2067|flieger:n,s
@@ -1914,7 +1915,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2075|genahert=1|nah=9
 2076|gemacht=1|mach=2
 2077|abteilungen:
-2079|aus=26|kam=31|komm=31
+2079|aus=27|kam=31|komm=31
 2080|versich=9
 2081|zentr=23
 2082|gedachtnisse:,n,s
@@ -1929,7 +1930,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4546|pfirsich=0
 5268|praktisch=3
 5273|marmeladen:
-5276|back=2|buk=13|geback=204
+5276|back=2|buk=13|geback=205
 5370|kaputt=46|mach: kaputt,e kaputt,en kaputt,est kaputt,et kaputt,st kaputt,t kaputt,te kaputt,ten kaputt,test kaputt,tet kaputt
 2089|schl:ag vor,age vor,agen vor,agest vor,aget vor,agst vor,agt vor,ug vor,uge vor,ugen vor,ugest vor,uget vor,ugst vor,ugt vor|vor=84
 2090|ein:geschlafen,geschlafene,geschlafenem,geschlafenen,geschlafener,geschlafenes,schlaf,schlafe,schlafend,schlafende,schlafendem,schlafenden,schlafender,schlafendes,schlafest,schlafet,schlafst,schlaft,schlief,schliefe,schliefen,schliefest,schliefet,schliefst,schlieft,zuschlafen|schl:af ein,afe ein,afen ein,afest ein,afet ein,afst ein,aft ein,ief ein,iefe ein,iefen ein,iefest ein,iefet ein,iefst ein,ieft ein
@@ -1946,7 +1947,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2105|fahrer:n,s
 2106|erfolg=0
 2107|tor=0
-2108|geklungen=1|kl=154
+2108|geklungen=1|kl=155
 2109|fakt:en,s
 2112|gelohnt=1|lohn=2
 2114|puppen:
@@ -1957,7 +1958,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2119|italienische=4
 2120|wert=0
 2121|eisens:
-2122|auf=54|nahm=43|nehm=217|nimm=348
+2122|auf=51|nahm=43|nehm=218|nimm=348
 2123|gespurt=1|spur=2
 2124|sonnenschein=14
 2125|dat=23
@@ -1988,7 +1989,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2159|tatort=0
 2161|untersuch=2
 2162|turm=0
-2164|ass=132|auf:ass,asse,assen,assest,asset,asst,esse,essend,essende,essendem,essenden,essender,essendes,essest,esset,esst,gegessen,gegessene,gegessenem,gegessenen,gegessener,gegessenes,iss,isst,zuessen|ess=217|iss: auf,t auf
+2164|ass=132|auf:ass,asse,assen,assest,asset,asst,esse,essend,essende,essendem,essenden,essender,essendes,essest,esset,esst,gegessen,gegessene,gegessenem,gegessenen,gegessener,gegessenes,iss,isst,zuessen|ess=218|iss: auf,t auf
 2165|sonderangebot=0
 2166|tritt=0
 2168|zins:,es
@@ -1997,7 +1998,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2172|staub=0
 2173|fallen:
 2174|betr:af,afe,afen,afest,afet,afst,aft,effe,effend,effende,effendem,effenden,effender,effendes,effest,effet,efft,iff,iffst,ifft,offen
-2175|aus=272|half: aus,en aus,st aus,t aus|helf=148|hilf=149|hulfe=353
+2175|aus=272|half: aus,en aus,st aus,t aus|helf=149|hilf=150|hulfe=353
 2176|schadens:
 2177|verbrecher:n,s
 2178|palast=0
@@ -2013,7 +2014,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2191|folgen:
 2192|viren:
 2194|verl=106
-2195|dates:|erste=11
+2195|dates:|erste=10
 2196|geschlossen=1|schl=79
 2199|mieten:
 2200|gesprengt=1|spreng=2
@@ -2038,7 +2039,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2222|half: mit,en mit,st mit,t mit|helf=336|hilf: mit,e mit,st mit,t mit|hulfe: mit,n mit,st mit,t mit|mit:geholfen,geholfene,geholfenem,geholfenen,geholfener,geholfenes,half,halfen,halfst,halft,helfe,helfend,helfende,helfendem,helfenden,helfender,helfendes,helfest,helfet,helft,hilf,hilfe,hilfst,hilft,hulfe,hulfen,hulfest,hulfet,zuhelfen
 2223|realitaten:
 2224|arztinnen:
-2226|aus=26|kam=31|komm=31
+2226|aus=27|kam=31|komm=31
 2227|geheimdienst=0
 15118|ge=36|ging=13
 2228|verdachtige=19
@@ -2068,11 +2069,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2255|gelang=2
 2256|beruhmte=6
 2257|noten:
-2259|gezweifelt=1|zweif=10
+2259|gezweifelt=1|zweif=11
 2260|schwul=3
 2261|spatestense=4
 2262|untersuchungen:
-2264|bezweif=10
+2264|bezweif=11
 2265|gemacht=1|mach=2
 2266|machtig=3
 2267|anklagen:
@@ -2158,7 +2159,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2359|beteilig=2
 2360|auf:geweckt,geweckte,gewecktem,geweckten,geweckter,gewecktes,weck,wecke,weckend,weckende,weckendem,weckenden,weckender,weckendes,weckest,wecket,weckst,weckt,weckte,weckten,wecktest,wecktet,zuwecken|weck=17
 2361|geschaftliche=4
-2362|geregelt=1|reg=10
+2362|geregelt=1|reg=11
 2364|todlich=3
 2365|nordseen:
 2367|rein=3
@@ -2176,7 +2177,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4995|geschneit=1|schnei=2
 5027|ab=274|spul=15
 5066|vorspeisen:
-5128|aus=220|full=21
+5128|aus=221|full=21
 5145|sanger:n,s
 5191|wirtschaften:
 5352|klassenzimmer:n,s
@@ -2217,7 +2218,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2379|erlaubnisse:,n
 2380|bezahl=2
 2381|uberg=275
-2382|aus=218|reis=160
+2382|aus=219|reis=161
 2384|bekannte=19
 2385|komplizierte=6
 2388|wellen:
@@ -2236,13 +2237,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2403|kostlich=3
 2404|arztbesuch=0
 2407|verruckte=19
-2408|gestritten=1|str=161
+2408|gestritten=1|str=162
 2409|gegenden:
 2411|freuden:
 2412|verkehr=0
 2413|nationalpark=5
 2414|vor=48|zieh=75|zog=75
-2415|genommen=1|nahm=13|nehm=30|nimm=25
+2415|genommen=1|nahm=13|nehm=30|nimm=26
 2417|verl=69
 2418|kafig=5
 2419|schichten:
@@ -2255,7 +2256,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2429|anwesende=4
 2431|abendbrot=0
 2432|angehorige=19
-2433|hinaus=162|warf: hinaus,en hinaus,st hinaus,t hinaus|werf:e hinaus,en hinaus,est hinaus,et hinaus,t hinaus|wirf: hinaus,st hinaus,t hinaus|wurfe: hinaus,n hinaus,st hinaus,t hinaus
+2433|hinaus=163|warf: hinaus,en hinaus,st hinaus,t hinaus|werf:e hinaus,en hinaus,est hinaus,et hinaus,t hinaus|wirf: hinaus,st hinaus,t hinaus|wurfe: hinaus,n hinaus,st hinaus,t hinaus
 2436|hin=59|setz: hin,e hin,en hin,est hin,et hin,t hin,te hin,ten hin,test hin,tet hin
 2437|operier=2
 2438|durch:frag,frage,fragend,fragende,fragendem,fragenden,fragender,fragendes,fragest,fraget,fragst,fragt,fragte,fragten,fragtest,fragtet,frug,fruge,frugen,frugest,fruget,frugst,frugt,gefragt,gefragte,gefragtem,gefragten,gefragter,gefragtes,zufragen|fr:ag durch,age durch,agest durch,aget durch,agst durch,agt durch,agte durch,agten durch,agtest durch,agtet durch,ug durch,uge durch,ugen durch,ugest durch,uget durch,ugst durch,ugt durch
@@ -2272,7 +2273,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2451|lass=276|liess=276|zuruck=71
 2452|zonen:
 2453|absichten:
-2454|ein=87|sah=61|seh=200|sieh: ein,e ein,st ein,t ein
+2454|ein=87|sah=61|seh=201|sieh: ein,e ein,st ein,t ein
 2455|sand=0
 2456|sieg=0
 2457|verantwortungen:
@@ -2281,12 +2282,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2460|zelt=0
 2461|verlieb=2
 2463|beurteil=2
-2464|auf=221|heb=43|hob=43|hube=277
+2464|auf=222|heb=43|hob=43|hube=277
 2465|ausland=14
 2466|mause:,n
 2467|speziell=3
 2468|leitern:
-2469|fahr=159|fuhr=159|vorbei=51
+2469|fahr=160|fuhr=160|vorbei=52
 5880|versch=271
 2470|klubs:
 2472|abendkleid=7
@@ -2294,7 +2295,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2475|klar=46|mach: klar,e klar,en klar,est klar,et klar,st klar,t klar,te klar,ten klar,test klar,tet klar
 2476|auf:gehangt,gehangte,gehangtem,gehangten,gehangter,gehangtes,hang,hange,hangend,hangende,hangendem,hangenden,hangender,hangendes,hangest,hanget,hangst,hangt,hangte,hangten,hangtest,hangtet,zuhangen|hang=17
 2477|heim=0
-2478|bereit=53|halt: bereit,e bereit,est bereit,et bereit,st bereit|hielt: bereit,e bereit,en bereit,est bereit,et bereit
+2478|bereit=54|halt: bereit,e bereit,est bereit,et bereit,st bereit|hielt: bereit,e bereit,en bereit,est bereit,et bereit
 2479|brautigam=5
 2480|knopf=0
 2481|schuld:
@@ -2326,12 +2327,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2510|keller:n,s
 2511|kontakt=0
 2512|eng=3
-2513|getroffen=1|tr=197
+2513|getroffen=1|tr=198
 2514|direkte=6
 2515|fall: hinein,e hinein,est hinein,et hinein,st hinein,t hinein|fiel=186|hinein=82
 2516|alleinstehende=4
 2517|bi:n,st|gewesen=1|ist:|sei=56|sind:|war=57
-2518|zieh: zu,e zu,est zu,et zu,st zu,t zu|zog=158|zu=48
+2518|zieh: zu,e zu,est zu,et zu,st zu,t zu|zog=159|zu=48
 2519|bewegungen:
 2521|jahrhundert=5
 2523|wunder:n,s
@@ -2358,13 +2359,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2554|bestatig=2
 2555|blick=2|geblickt=1
 2556|fand: wieder,e wieder,en wieder,est wieder,et wieder|finde: wieder,n wieder,st wieder,t wieder|wieder=126
-2560|ang=10|geangelt=1
+2560|ang=11|geangelt=1
 2561|karton=5
 2562|auswahlen:
 2563|himmel:n,s
 5754|notwendig=3
 15137|hausschlussel:n,s
-2564|zahl=222|zuruck=115
+2564|zahl=223|zuruck=115
 2566|kartenspiel=0
 2568|bereu=2
 2570|tunnel:n,s
@@ -2384,12 +2385,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2585|sexy=3
 2587|passagier=5
 2589|sagen:
-2590|geschwiegen=1|schw=208
+2590|geschwiegen=1|schw=209
 2591|burgermeister:n,s
 2592|erf=108
 2593|akten:
 2595|gesteckt=1|st=355
-2596|kam=158|komm=158|zu=26
+2596|kam=159|komm=159|zu=27
 2597|attraktiv=3
 2598|vermute=8
 2600|koch=0
@@ -2420,12 +2421,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2631|weissbrot=0
 2632|gelernt=1|lern=2
 2633|serien:
-2634|aus=51|fahr=31|fuhr=31
+2634|aus=52|fahr=31|fuhr=31
 2635|tempel:n,s
 2636|riskier=2
 2637|fort=33|geh=278|ging=278
 2640|artikel:n,s
-2641|gekonnt=1|kann:,st|konn=146|— (=147
+2641|gekonnt=1|kann:,st|konn=147|— (=148
 2643|abfahrten:
 15142|seen:
 2644|berechtig=2
@@ -2454,11 +2455,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2661|freu=20|gefreut=1
 2662|ab=46|mach=83
 2663|wechsel:n,s
-2665|hin=37|leg=211
+2665|hin=37|leg=212
 2666|munzen:
 2667|haustier=0
 2668|kerzen:
-2670|getreten=1|tr=153
+2670|getreten=1|tr=154
 2671|ordentlich=3
 2672|gefangene=19
 2673|notausgang=0
@@ -2478,7 +2479,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2691|bewirk=2
 2692|gest=44
 2694|gehoben=1|heb=18|hob=13|hube=29
-15144|aus=172|sah=31|seh=148|sieh=149
+15144|aus=172|sah=31|seh=149|sieh=150
 2695|sandwich=0
 2696|ignorier=2
 2697|bestellungen:
@@ -2490,7 +2491,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2704|trainier=2
 2705|parfums:
 2706|schadel:n,s
-2707|raum=223|weg=163
+2707|raum=224|weg=164
 2708|arbeitsplatze:,n,s
 2709|eifersuchtig=3
 2710|gew=358|wandte=29|wend=68
@@ -2507,7 +2508,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2726|juden:
 2727|geburtstagsfeiern:
 2728|sunden:
-2730|ab=359|lief=164
+2730|ab=359|lief=165
 2731|waren:
 2732|bewach=2
 2733|bilde=8|gebildet=1
@@ -2517,34 +2518,35 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2737|medizinen:
 2739|genies:
 2741|amerikanische=4
-2742|heran=26|kam: heran,e heran,en heran,est heran,et heran,st heran,t heran|komm: heran,e heran,en heran,est heran,et heran,st heran,t heran
-2743|hin=40|stell=211
+2742|heran=27|kam: heran,e heran,en heran,est heran,et heran,st heran,t heran|komm: heran,e heran,en heran,est heran,et heran,st heran,t heran
+19272|ab=51|nahm=22|nehm=360|nimm=136
+2743|hin=40|stell=212
 2744|damon:en,s
 2746|untersuch=2
-2748|gab=13|ge=77|gib=25
+2748|gab=13|ge=77|gib=26
 2749|gehabt=1|ha=38
-2750|heraus=54|nahm=180|nehm:e heraus,en heraus,est heraus,et heraus,t heraus|nimm: heraus,st heraus,t heraus
-2752|an=333|probier=27
-5543|bug=10|gebugelt=1
+2750|heraus=51|nahm=180|nehm:e heraus,en heraus,est heraus,et heraus,t heraus|nimm: heraus,st heraus,t heraus
+2752|an=333|probier=28
+5543|bug=11|gebugelt=1
 5562|unterkunfte:,n
 5620|geklettert=1|klett=9
 5683|mikrowellen:
 6088|busfahrer:n,s
 2753|nichten:
 2754|entpupp=2
-2755|ab=54|nahm=22|nehm:e ab,est ab,et ab,t ab|nimm=165
-2758|ab=50|gab=22|geb=224|gib=165
+2755|ab=51|nahm=22|nehm=360|nimm=136
+2758|ab=50|gab=22|geb=225|gib=136
 2759|bonbons:
 2760|verhind=9
 2762|temperaturen:
 2763|dunkelheiten:
 2765|eistees:
-2766|auf=136|fuhr=117
+2766|auf=137|fuhr=117
 2767|schachteln:
 2768|banden:
 2769|vollstandig=3
-2770|nahm: teil,e teil,en teil,est teil,et teil,st teil,t teil|nehm:e teil,en teil,est teil,et teil,t teil|nimm: teil,st teil,t teil|teil=54
-2771|ab=360|hang=15|hing=22
+2770|nahm: teil,e teil,en teil,est teil,et teil,st teil,t teil|nehm:e teil,en teil,est teil,et teil,t teil|nimm: teil,st teil,t teil|teil=51
+2771|ab=361|hang=15|hing=22
 2773|pra:ktiken,xen
 2774|benzin=5
 2775|pflichtgefuhl=0
@@ -2563,11 +2565,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2789|gesungen=1|sang=13|sing=18
 2790|jugendliche=19
 2791|fremde=6
-2792|ben=212
+2792|ben=213
 2793|meister:n,s
 2795|spieler:n,s
 2796|wachter:n,s
-2797|ge:gangen voran,h voran,he voran,hest voran,het voran,hst voran,ht voran|ging=361|voran=33
+2797|ge:gangen voran,h voran,he voran,hest voran,het voran,hst voran,ht voran|ging=362|voran=33
 2799|prufungen:
 2800|gelenkt=1|lenk=2
 2801|schutze:,n,s
@@ -2596,9 +2598,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2828|anrecht=0
 2829|aussehens:
 2830|sturze:,n,s
-2831|schalte: um,n um,st um,t um,te um,ten um,test um,tet um|um=216
+2831|schalte: um,n um,st um,t um,te um,ten um,test um,tet um|um=217
 2832|fall=86|fiel=86|hin=82
-2833|durch=51|fahr=72|fuhr=72
+2833|durch=52|fahr=72|fuhr=72
 2834|geworden=1|werde=58|wir:d,st|worden:|wurde=29
 2835|zwilling=5
 2836|gegrundet=1|grunde=8
@@ -2650,7 +2652,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7891|links:
 7965|alltag=0
 8083|uberw=182
-8299|unsich=150
+8299|unsich=151
 15438|fuhl: wohl,e wohl,en wohl,est wohl,et wohl,st wohl,t wohl,te wohl,ten wohl,test wohl,tet wohl|wohl:fuhl,fuhle,fuhlend,fuhlende,fuhlendem,fuhlenden,fuhlender,fuhlendes,fuhlest,fuhlet,fuhlst,fuhlt,fuhlte,fuhlten,fuhltest,fuhltet,gefuhlt,gefuhlte,gefuhltem,gefuhlten,gefuhlter,gefuhltes,zufuhlen
 8368|websites:
 15441|bestell=2
@@ -2659,7 +2661,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9283|verlang=9
 9441|gemutlich=3
 9444|personalausweise:,n,s
-15565|heisse=11|schokoladen:
+15565|heisse=10|schokoladen:
 9490|alphabet=0
 15598|siebte=45
 10070|erlebnisse:,n,s
@@ -2677,7 +2679,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2853|betr:og,oge,ogen,ogest,oget,ogst,ogt,ug,uge,ugend,ugende,ugendem,ugenden,ugender,ugendes,ugest,uget,ugst,ugt
 2854|besitzer:n,s
 2855|treffpunkt=0
-2856|kleide=362|um:gekleidet,gekleidete,gekleidetem,gekleideten,gekleideter,gekleidetes,kleide,kleidend,kleidende,kleidendem,kleidenden,kleidender,kleidendes,kleidest,kleidet,kleidete,kleideten,kleidetest,kleidetet,zukleiden
+2856|kleide=363|um:gekleidet,gekleidete,gekleidetem,gekleideten,gekleideter,gekleidetes,kleide,kleidend,kleidende,kleidendem,kleidenden,kleidender,kleidendes,kleidest,kleidet,kleidete,kleideten,kleidetest,kleidetet,zukleiden
 2916|empfang=0
 2857|angenehm=3
 2859|an:gezundet,gezundete,gezundetem,gezundeten,gezundeter,gezundetes,zunde,zundend,zundende,zundendem,zundenden,zundender,zundendes,zundest,zundet,zundete,zundeten,zundetest,zundetet,zuzunden|zunde=64
@@ -2692,12 +2694,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2869|begegnungen:
 15153|gemacht=1|mach=2
 2871|hohlen:
-2877|ab=221|heb=22|hob=22|hube=281
+2877|ab=222|heb=22|hob=22|hube=281
 2878|empf:ang,ange,angend,angende,angendem,angenden,angender,angendes,angest,anget,angst,angt,ing,inge,ingen,ingest,inget,ingst,ingt
 2879|entfern=2
 2880|lebenslange=4
 2881|tiger:n,s
-2882|genommen=1|nahm=13|nehm=30|nimm=25
+2882|genommen=1|nahm=13|nehm=30|nimm=26
 2883|wissenschaften:
 2884|gerucht=0
 2885|ein=125|hol=24
@@ -2720,17 +2722,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2903|gemerkt=1|merk=2
 2904|enkel:n,s
 2905|unterbr=107
-2906|gehang=204|hang=2|hing=13
+2906|gehang=205|hang=2|hing=13
 2907|fauste:,n
 2908|sackgassen:
 2909|pulse:,n,s
 2910|begruss=282
-2912|halt=363|hielt: hoch,e hoch,en hoch,est hoch,et hoch|hoch=53
-2913|dreh=156|durch=181
+2912|halt=364|hielt: hoch,e hoch,en hoch,est hoch,et hoch|hoch=54
+2913|dreh=157|durch=181
 2914|lacherlich=3
 2915|gewundert=1|wund=9
 2917|talent=0
-2918|ha:b vor,be vor,ben vor,best vor,bet vor,bt vor,st vor,t vor,tte vor,tten vor,ttest vor,ttet vor|vor=364
+2918|ha:b vor,be vor,ben vor,best vor,bet vor,bt vor,st vor,t vor,tte vor,tten vor,ttest vor,ttet vor|vor=365
 2919|kenntnis:,sen
 2921|berufliche=4
 2922|pfund=0
@@ -2741,11 +2743,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2927|bedroh=2
 2928|mannlich=3
 2929|unterstutzungen:
-2930|frei=53|halt: frei,e frei,en frei,est frei,et frei,st frei|hielt: frei,e frei,en frei,est frei,et frei
+2930|frei=54|halt: frei,e frei,en frei,est frei,et frei,st frei|hielt: frei,e frei,en frei,est frei,et frei
 2931|gesalzen=1|salz=12
 2932|sossen:
 2933|taub=3
-15157|gab=13|ge=77|gib=25
+15157|gab=13|ge=77|gib=26
 2934|sozial=3
 2935|doppelzimmer:n,s
 2936|gewohn=2
@@ -2755,18 +2757,19 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2939|krankenpfleger:n,s
 2940|metall=0
 2941|zellen:
-2942|heim=365|kehr=366
+2942|heim=366|kehr=367
 2943|lehrerinnen:
 2944|assistenten:
 2945|auf:bewahr,bewahre,bewahrend,bewahrende,bewahrendem,bewahrenden,bewahrender,bewahrendes,bewahrest,bewahret,bewahrst,bewahrt,bewahrte,bewahrten,bewahrtest,bewahrtet,zubewahren|bewahr=17
 2947|spielregeln:
 2948|startklare=4
+19274|ein=40|stell=24
 2949|dufte=8|geduftet=1
 2950|schmuck=0
 2952|netzwerk=0
 2954|anschlusse:,n,s
 2955|grosselter:,s
-2956|gab=75|geb=225|gib=283|vor=50
+2956|gab=75|geb=226|gib=283|vor=50
 2959|geburtstagsgeschenk=0
 2960|ge=36|ging=13
 2961|mauern:
@@ -2787,7 +2790,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 2978|bei=49|br:achte bei,achten bei,achtest bei,achtet bei,ing bei,inge bei,ingen bei,ingest bei,inget bei,ingst bei,ingt bei
 2979|pensionen:
 2981|dienstreisen:
-2982|gehang=204|hang=2|hing=13
+2982|gehang=205|hang=2|hing=13
 2983|best=44
 2984|erhoh=2
 2989|zellen:
@@ -2804,7 +2807,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3001|gesenkt=1|senk=2
 3002|rezept=0
 3003|an:biete,bietend,bietende,bietendem,bietenden,bietender,bietendes,bietest,bietet,bot,bote,boten,botest,botet,geboten,gebotene,gebotenem,gebotenen,gebotener,gebotenes,zubieten|biete=127|bot=173
-3004|wandte=367|wend: zu,e zu,en zu,est zu,et zu,ete zu,eten zu,etest zu,etet zu|zu=226
+3004|wandte=368|wend: zu,e zu,en zu,est zu,et zu,ete zu,eten zu,etest zu,etet zu|zu=227
 3005|baldig=3
 3006|gastgeber:n,s
 3007|aschen:
@@ -2818,17 +2821,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3017|unbekannte=6
 3018|hilfreich=3
 3019|vertr=62
-3020|herum=67|lauf: herum,e herum,est herum,et herum,st herum,t herum|lief=227
-3022|geschwommen=1|schw=368
+3020|herum=67|lauf: herum,e herum,est herum,et herum,st herum,t herum|lief=228
+3022|geschwommen=1|schw=369
 3023|geordnet=1|ordne=8
 3024|bef:ahl,ahle,ahlen,ahlest,ahlet,ahlst,ahlt,ehle,ehlend,ehlende,ehlendem,ehlenden,ehlender,ehlendes,ehlest,ehlet,ehlt,iehl,iehlst,iehlt,ohlen
-3026|ab=137|schn:eide ab,eiden ab,eidest ab,eidet ab,itt ab,itte ab,itten ab,ittest ab,ittet ab
+3026|ab=138|schn:eide ab,eiden ab,eidest ab,eidet ab,itt ab,itte ab,itten ab,ittest ab,ittet ab
 3027|verpflichte=8
 3028|lenkrad=7
 3029|ortlich=3
 3030|verlang=2
 3032|geliehen=1|leih=18|lieh=13
-3033|beg=228
+3033|beg=229
 3034|daumens:
 3035|wahl:
 3037|mitarbeiter:n,s
@@ -2839,13 +2842,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3039|fair=3
 3041|durchschnittlich=3
 3042|schmutze:,s
-3043|ertr=369
-3045|vertr=153
+3043|ertr=370
+3045|vertr=154
 3046|wissenschaftler:n,s
-3047|heraus=40|stell=370
+3047|heraus=40|stell=371
 3049|krankenversicherungen:
 3050|verspiel=2
-3052|krieg=371|mit=339
+3052|krieg=372|mit=339
 3053|veranderungen:
 3054|kilometer:n,s
 3055|fadens:
@@ -2855,12 +2858,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3059|verdorben=3
 3060|entschlossen=3
 3062|sichtweisen:
-3063|band=28
+3063|band=25
 3064|kaufhause=16
-3065|kehr: wieder,e wieder,en wieder,est wieder,et wieder,st wieder,t wieder,te wieder,ten wieder,test wieder,tet wieder|wieder=365
+3065|kehr: wieder,e wieder,en wieder,est wieder,et wieder,st wieder,t wieder,te wieder,ten wieder,test wieder,tet wieder|wieder=366
 3066|lauf=124|lief=124|nach=67
 3067|anfuhrer:n,s
-3068|verschw=208
+3068|verschw=209
 3069|pass=343|zusammen=260
 3070|illegale=4
 3071|professor:en,s
@@ -2881,7 +2884,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3091|gestrichen=1|str=116
 15166|geraumt=1|raum=2
 3092|schuhgrossen:
-3093|ermitt=10
+3093|ermitt=11
 3094|ruinier=2
 3096|nutzlose=6
 3097|weihnachtsbaum=0
@@ -2916,7 +2919,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3127|enten:
 3130|ab=94|sag=15
 3132|kissens:
-3133|leg=223|weg=37
+3133|leg=224|weg=37
 6255|meeresfruchten:
 6433|aufmerksam=3
 3134|bereich=5
@@ -2931,9 +2934,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3146|herzinfarkt=0
 3147|gehalten=1|halt=74|hielt=41
 3148|hammer:n,s
-3149|ein=372|sperr=24
+3149|ein=373|sperr=24
 3150|vorhang=0
-3151|durch=136|fuhr=156
+3151|durch=137|fuhr=157
 3153|blick=0
 3154|verb=285
 3155|uniformen:
@@ -2985,16 +2988,16 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3217|stadtplan=0
 3218|hutten:
 3219|personals:
-3220|verschiedene=11
+3220|verschiedene=10
 3221|nationen:
 3222|hin=97|weis=287|wies=287
 3224|mull:es,s
-15168|erste=138|schritt=35
-3225|fahr=278|fort=51|fuhr=278
+15168|erste=139|schritt=35
+3225|fahr=278|fort=52|fuhr=278
 3226|rest=0
 3227|appetit=14
 3228|niedlich=3
-3229|an=46|mach=27
+3229|an=46|mach=28
 3230|erz=166
 3231|haarschnitt=0
 3232|cafes:
@@ -3026,13 +3029,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3267|batterien:
 3270|sklaven:
 3271|eindruck=0
-3272|genommen=1|nahm=13|nehm=30|nimm=25
+3272|genommen=1|nahm=13|nehm=30|nimm=26
 3273|erschrockene=4
 3274|behaupte=8
 3275|wurzeln:
 3276|bedeutungen:
 3277|hauptstadte:,n
-3278|fahr=229|fuhr=229|los=51
+3278|fahr=230|fuhr=230|los=52
 3279|insekt=0
 3280|folgen:
 3281|worterbuch=7
@@ -3057,7 +3060,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3305|wal=0
 3307|plastiks:
 3308|abenteuer:n,s
-3310|getreten=1|tr=153
+3310|getreten=1|tr=154
 3312|wissenschaftlich=3
 3313|besieg=2
 3314|ver:buss,busse,bussen,bussend,bussest,busset,busst,busste,bussten,busstest,busstet,dank,danke,dankend,dankende,dankendem,dankenden,dankender,dankendes,dankest,danket,dankst,dankt,dankte,dankten,danktest,danktet
@@ -3120,7 +3123,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9233|schalter:n,s
 9244|bewolkte=4
 9669|textnachrichten:
-9710|an=230|melde=64
+9710|an=231|melde=64
 15605|besuch=2
 15613|arzttermin=0
 10133|schultaschen:
@@ -3134,7 +3137,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3333|techniken:
 3334|auf=87|sah=43|seh:e auf,est auf,et auf,t auf|sieh: auf,e auf,st auf,t auf
 3336|reservier=2
-3337|blick=222|zuruck=373
+3337|blick=223|zuruck=374
 3338|bi:n,st|gewesen=1|ist:|sei=56|sind:|war=57
 3339|beschwer=2
 3340|schmerzhafte=6
@@ -3157,7 +3160,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3364|fruchte:,n
 3365|recherchier=2
 3366|br:achte heraus,achten heraus,achtest heraus,achtet heraus,ing heraus,inge heraus,ingen heraus,ingest heraus,inget heraus,ingst heraus,ingt heraus|heraus=49
-3367|vorbei=48|zieh: vorbei,e vorbei,est vorbei,et vorbei,st vorbei,t vorbei|zog=159
+3367|vorbei=48|zieh: vorbei,e vorbei,est vorbei,et vorbei,st vorbei,t vorbei|zog=160
 3369|zugriff=0
 3370|griff=0
 3372|entspannte=4
@@ -3173,10 +3176,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3384|fern:gehalten,gehaltene,gehaltenem,gehaltenen,gehaltener,gehaltenes,halt,halte,haltend,haltende,haltendem,haltenden,haltender,haltendes,haltest,haltet,haltst,haltt,hielt,hielte,hielten,hieltest,hieltet,hieltst,hieltt,zuhalten|halt=328|hielt=328
 3387|enttausch=2
 3388|fingernagel:n,s
-15172|kalte=11|krieg=0
+15172|kalte=10|krieg=0
 3389|milliarden:
-15173|erste=11|klassen:
-3390|verd=231
+15173|erste=10|klassen:
+3390|verd=232
 19270|reservierte=4
 3391|los:geworden,gewordene,gewordenem,gewordenen,gewordener,gewordenes,ward,warden,wardest,wardet,wardst,werd,werd',werde,werdend,werdende,werdendem,werdenden,werdender,werdendes,werdest,werdet,wird,wirst,worden,wurde,wurden,wurdest,wurdet|ward: los,en los,est los,et los,st los|werd: los,' los,e los,en los,est los,et los|wir:d los,st los|wurde: los,n los,st los,t los
 3392|versetz=12
@@ -3198,7 +3201,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3410|vermisste=4
 3413|liebhaber:n,s
 3414|geisel:n,s
-3415|gab=13|ge=77|gib=25
+3415|gab=13|ge=77|gib=26
 3416|bewaffnet=3
 3417|listen:
 3418|schrei=0
@@ -3206,7 +3209,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3421|dergleichene=4
 6881|toaster:n,s
 3422|schecks:
-3423|ab=163|raum=15
+3423|ab=164|raum=15
 3425|ufer:n,s
 3426|angebrannte=4
 3427|verband=0
@@ -3235,13 +3238,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3457|staatsanwalt=0
 3459|kommandanten:
 3460|verzweifelt=3
-3462|fest=53|halt: fest,e fest,en fest,est fest,et fest,st fest|hielt: fest,e fest,en fest,est fest,et fest
+3462|fest=54|halt: fest,e fest,en fest,est fest,et fest,st fest|hielt: fest,e fest,en fest,est fest,et fest
 3463|sekretar=5
 3464|ein=267|reich=24
-3465|online=11
+3465|online=10
 3467|gehabt=1|ha=38
 3468|empf=108
-3471|warf: zu,en zu,st zu,t zu|werf=214|wirf=183|wurfe=367|zu=162
+3471|warf: zu,en zu,st zu,t zu|werf=215|wirf=183|wurfe=368|zu=163
 3472|zigarren:
 3473|umstand=0
 3474|auf=97|weis=132|wies=132
@@ -3251,8 +3254,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3480|bereite=8
 3482|gescheitert=1|scheit=9
 3484|zeitraum=0
-3485|halt: zusammen,e zusammen,en zusammen,est zusammen,et zusammen,st zusammen|hielt: zusammen,e zusammen,en zusammen,est zusammen,et zusammen|zusammen=53
-3486|herum=219|sass: herum,e herum,en herum,est herum,et herum,t herum|sitz: herum,e herum,en herum,est herum,et herum,t herum
+3485|halt: zusammen,e zusammen,en zusammen,est zusammen,et zusammen,st zusammen|hielt: zusammen,e zusammen,en zusammen,est zusammen,et zusammen|zusammen=54
+3486|herum=220|sass: herum,e herum,en herum,est herum,et herum,t herum|sitz: herum,e herum,en herum,est herum,et herum,t herum
 3487|mitbewohner:n,s
 3488|auf=37|leg=17
 3489|kurven:
@@ -3288,7 +3291,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3524|winkel:n,s
 3525|kassenbons:
 3526|dosen:
-3527|gepinkelt=1|pink=10
+3527|gepinkelt=1|pink=11
 3528|kakaos:
 3530|uberst=44
 3531|storende=4
@@ -3316,13 +3319,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3556|journalisten:
 3557|lebewesens:
 3558|verschl=321
-3559|an=216|schalte=64
+3559|an=217|schalte=64
 3560|hohen:
 3561|kapier=2
-3562|geh=229|ging=229|los=33
+3562|geh=230|ging=230|los=33
 3563|fall: hinunter,e hinunter,est hinunter,et hinunter,st hinunter,t hinunter|fiel: hinunter,e hinunter,en hinunter,est hinunter,et hinunter,st hinunter,t hinunter|hinunter=82
 3565|bewund=9
-15187|klassen:|zweite=11
+15187|klassen:|zweite=10
 3566|hinein:gesteckt,gesteckte,gestecktem,gesteckten,gesteckter,gestecktes,stak,stake,staken,stakest,staket,stakst,stakt,steck,stecke,steckend,steckende,steckendem,steckenden,steckender,steckendes,steckest,stecket,steckst,steckt,steckte,steckten,stecktest,stecktet,zustecken|st:ak hinein,ake hinein,aken hinein,akest hinein,aket hinein,akst hinein,akt hinein,eck hinein,ecke hinein,eckest hinein,ecket hinein,eckst hinein,eckt hinein,eckte hinein,eckten hinein,ecktest hinein,ecktet hinein
 3567|quittungen:
 3568|erb=2|geerbt=1
@@ -3332,7 +3335,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3574|blinde=19
 3575|geraten=1|rat=74|riet=41
 15189|aus=46|mach=21
-3577|ab=218|reis=96
+3577|ab=219|reis=96
 3578|wirklichkeiten:
 3579|vermiete=8
 3580|selbstbewusste=4
@@ -3340,9 +3343,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3582|torten:
 3583|schluck=0
 3584|vereinbar=2
-3585|versamm=10
+3585|versamm=11
 3587|korrekte=6
-3588|entg=228
+3588|entg=229
 3589|auf=286|reg=17
 3590|rathause=16
 3591|frohlich=3
@@ -3368,11 +3371,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3611|blutungen:
 3612|gerichtet=1|richte=8
 3613|ringens:
-3614|ein=218|reis=118
+3614|ein=219|reis=118
 3615|muhen:
 3616|emotionen:
 3617|fug: hinzu,e hinzu,en hinzu,est hinzu,et hinzu,st hinzu,t hinzu,te hinzu,ten hinzu,test hinzu,tet hinzu|hinzu=290
-3618|kam=268|komm=268|zusammen=26
+3618|kam=268|komm=268|zusammen=27
 3619|betrieb=0
 3621|unglucklich=3
 3622|taube:n,r
@@ -3382,7 +3385,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3627|bl:eib stehen,eibe stehen,eiben stehen,eibest stehen,eibet stehen,eibst stehen,eibt stehen,ieb stehen,iebe stehen,ieben stehen,iebest stehen,iebet stehen,iebst stehen,iebt stehen|stehen:bleib,bleibe,bleibend,bleibende,bleibendem,bleibenden,bleibender,bleibendes,bleibest,bleibet,bleibst,bleibt,blieb,bliebe,blieben,bliebest,bliebet,bliebst,bliebt,geblieben,zubleiben
 3628|werkstatten:
 3629|kundendienst:e,e  ,en,es,s
-3631|an:gelachelt,gelachelte,gelacheltem,gelachelten,gelachelter,gelacheltes,lachel,lachele,lachelest,lachelet,lachelnd,lachelst,lachelt,lachelte,lachelten,lacheltest,lacheltet,lachle,lachlest,lachlet,zulacheln|lach=232
+3631|an:gelachelt,gelachelte,gelacheltem,gelachelten,gelachelter,gelacheltes,lachel,lachele,lachelest,lachelet,lachelnd,lachelst,lachelt,lachelte,lachelten,lacheltest,lacheltet,lachle,lachlest,lachlet,zulacheln|lach=233
 3634|geh=63|ging=63|um:gangen,gegangen,geh,gehe,gehend,gehende,gehendem,gehenden,gehender,gehendes,gehest,gehet,gehst,geht,ging,ginge,gingen,gingest,ginget,gingst,gingt,zugehen
 3635|verlieb=2
 3636|minen:
@@ -3409,7 +3412,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3665|organisationen:
 3666|dampf=0
 3667|gewehr=0
-3668|genommen=1|nahm=13|nehm=30|nimm=25
+3668|genommen=1|nahm=13|nehm=30|nimm=26
 3669|adern:
 3670|kindermadchens:
 3671|stamm=0
@@ -3426,7 +3429,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3684|blockier=2
 3685|lieblingsfilm=0
 3687|tabletten:
-3688|erl=152
+3688|erl=153
 3689|kommissar=5
 3690|wangen:
 3691|entst=44
@@ -3434,7 +3437,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3694|proben:
 3695|geweht=1|weh=2
 3696|dachte: nach,n nach,st nach,t nach|denk=124|nach=189
-3698|halt: zu,e zu,est zu,et zu,st zu|hielt: zu,e zu,en zu,est zu,et zu|zu=53
+3698|halt: zu,e zu,est zu,et zu,st zu|hielt: zu,e zu,en zu,est zu,et zu|zu=54
 3699|verrater:n,s
 3700|getankt=1|tank=2
 3701|spritzen:
@@ -3453,10 +3456,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3713|depressionen:
 3714|aussenseiten:
 3716|hauptstrassen:
-3717|verg=228
-3718|an=202|schau=27
+3717|verg=229
+3718|an=203|schau=28
 3719|frei=71|lass: frei,e frei,en frei,est frei,et frei,t frei|liess: frei,e frei,en frei,est frei,et frei,t frei
-3720|entwick=10
+3720|entwick=11
 3721|zugang=0
 3722|kredit=0
 3723|garantien:
@@ -3474,17 +3477,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3738|seestern=0
 3739|jurys:
 3740|einzelzimmer:n,s
-3741|an=130|schl=374
+3741|an=130|schl=375
 3742|cocktails:
 3744|taillen:
 3746|kokain:es,s
 3747|tuchtig=3
 3748|arbeiter:n,s
-3749|an:gemerkt,gemerkte,gemerktem,gemerkten,gemerkter,gemerktes,merk,merke,merkend,merkende,merkendem,merkenden,merkender,merkendes,merkest,merket,merkst,merkt,merkte,merkten,merktest,merktet,zumerken|merk=27
+3749|an:gemerkt,gemerkte,gemerktem,gemerkten,gemerkter,gemerktes,merk,merke,merkend,merkende,merkendem,merkenden,merkender,merkendes,merkest,merket,merkst,merkt,merkte,merkten,merktest,merktet,zumerken|merk=28
 3750|galaxien:
 3752|trainings:
 3753|verbrannte=4
-3755|fahr=129|fuhr=129|weiter=51
+3755|fahr=129|fuhr=129|weiter=52
 3756|einzelheiten:
 3757|datenbanken:
 3758|tumor=5
@@ -3514,21 +3517,21 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3783|an:geschrien,geschriene,geschrienem,geschrienen,geschriener,geschrienes,schrei,schreie,schreiend,schreiende,schreiendem,schreienden,schreiender,schreiendes,schreiest,schreiet,schreist,schreit,schrie,schriee,schrieen,schrieest,schrieet,schrien,schriest,schriet,zuschreien|schr:ei an,eie an,eiest an,eiet an,eist an,eit an,ie an,iee an,ieen an,ieest an,ieet an,ien an,iest an,iet an
 3784|zeichnungen:
 3785|geschmolzen=1|schm:elze,elzend,elzende,elzendem,elzenden,elzender,elzendes,elzest,elzet,elzt,ilz,ilzt,olz,olze,olzen,olzest,olzet,olzt
-3786|mittlere=11
+3786|mittlere=10
 3787|bilderrahmens:
 3788|kunstwerk=0
 3789|sanfte=6
 3790|interviews:
 3791|versag=2
 3792|gezeltet=1|zelte=8
-3793|finger:n,s|kleine=11
+3793|finger:n,s|kleine=10
 3794|aussergewohnlich=3
 3795|schuppens:
 3796|aussagen:
 3797|hin=172|sah=86|seh=288|sieh=289
 748|lebensjahr=0
 777|st:iess zu,iesse zu,iessen zu,iessest zu,iesset zu,iesst zu,oss zu,osse zu,ossen zu,ossest zu,osset zu,osst zu|zu=191
-1351|gab=201|geb:e her,en her,est her,et her,t her|gib: her,st her,t her|her=50
+1351|gab=202|geb:e her,en her,est her,et her,t her|gib: her,st her,t her|her=50
 1574|ab=181|dreh=15
 1655|gehor=0
 1860|such=266|weiter=177
@@ -3536,7 +3539,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7009|herkunfte:,n
 7785|aufsatze:,n,s
 7823|jahrliche=4
-7866|europaische=11|unionen:
+7866|europaische=10|unionen:
 7889|abitur=5
 7945|himbeeren:
 15410|grossteil=0
@@ -3546,7 +3549,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8103|fliessend=3
 8211|ungeschickte=4
 8287|unbequem=3
-8341|gab=13|ge=77|gib=25
+8341|gab=13|ge=77|gib=26
 8347|einwanderer:n,s
 8350|bettwaschen:
 8452|thermometer:n,s
@@ -3556,7 +3559,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15463|geshoppt=1|shopp=2
 15466|getragen=1|tr=62
 8581|an:gekreuzt,gekreuzte,gekreuztem,gekreuzten,gekreuzter,gekreuztes,kreuz,kreuze,kreuzend,kreuzende,kreuzendem,kreuzenden,kreuzender,kreuzendes,kreuzest,kreuzet,kreuzt,kreuzte,kreuzten,kreuztest,kreuztet,zukreuzen|kreuz=292
-8603|recyc=10
+8603|recyc=11
 8649|klos:
 8737|realistisch=3
 8766|automaten:
@@ -3598,13 +3601,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3799|grosszugig=3
 3801|gestammt=1|stamm=2
 3802|gemeistert=1|meist=9
-3803|gab=13|ge=77|gib=25
+3803|gab=13|ge=77|gib=26
 3804|esel:n,s
 3805|geworden=1|werde=58|wir:d,st|worden:|wurde=29
 3806|bisse:,n,s
-15204|reihe=11
+15204|reihe=10
 3807|riesig=3
-3808|fest=233|steck=293
+3808|fest=234|steck=293
 3809|gebrauch=0
 3810|internationale=4
 3811|kommandier=2
@@ -3622,7 +3625,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3825|gebiet=0
 3826|meeresspiegel:n,s
 3827|vereinsam=20
-3829|ab:gesichert,gesicherte,gesichertem,gesicherten,gesicherter,gesichertes,sicher,sichere,sicherest,sicheret,sichernd,sicherst,sichert,sicherte,sicherten,sichertest,sichertet,sichre,sichrest,sichret,zusichern|sich=164
+3829|ab:gesichert,gesicherte,gesichertem,gesicherten,gesicherter,gesichertes,sicher,sichere,sicherest,sicheret,sichernd,sicherst,sichert,sicherte,sicherten,sichertest,sichertet,sichre,sichrest,sichret,zusichern|sich=165
 3831|wohnungssuchen:
 3832|heran:gewachsen,gewachsene,gewachsenem,gewachsenen,gewachsener,gewachsenes,wachs,wachse,wachsend,wachsende,wachsendem,wachsenden,wachsender,wachsendes,wachsest,wachset,wachst,wuchs,wuchse,wuchsen,wuchsest,wuchset,wuchst,zuwachsen|wachs: heran,e heran,en heran,est heran,et heran,t heran|wuchs: heran,e heran,en heran,est heran,et heran,t heran
 3833|besorg=2
@@ -3634,8 +3637,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3840|schminken:
 3841|beginn=0
 3842|meilen:
-3843|entgegen=54|nahm=375|nehm:e entgegen,est entgegen,et entgegen,t entgegen|nimm: entgegen,st entgegen,t entgegen
-3844|auf=139|br:ach auf,ache auf,achen auf,achest auf,achet auf,achst auf,acht auf,eche auf,echen auf,echest auf,echet auf,echt auf,ich auf,ichst auf,icht auf
+3843|entgegen=51|nahm=376|nehm:e entgegen,est entgegen,et entgegen,t entgegen|nimm: entgegen,st entgegen,t entgegen
+3844|auf=140|br:ach auf,ache auf,achen auf,achest auf,achet auf,achst auf,acht auf,eche auf,echen auf,echest auf,echet auf,echt auf,ich auf,ichst auf,icht auf
 3845|gestunken=1|st:ank,anke,anken,ankest,anket,ankst,ankt,ink,inke,inkend,inkende,inkendem,inkenden,inkender,inkendes,inkest,inket,inkst,inkt
 3846|rassen:
 3847|mittelpunkt=0
@@ -3667,7 +3670,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3880|kohlen:
 3881|einflusse:,n,s
 3882|erziel=2
-3883|gewurfelt=1|wurf=10
+3883|gewurfelt=1|wurf=11
 3885|chinesische=4
 3886|ab=168|reiss=73|riss=73
 3887|schriftsteller:n,s
@@ -3709,12 +3712,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3927|hoch=48|zieh: hoch,e hoch,est hoch,et hoch,st hoch,t hoch|zog=103
 3928|wertlose=6
 3929|wecker:n,s
-3930|geprugelt=1|prug=10
+3930|geprugelt=1|prug=11
 3931|gewissens:
 3932|stornier=2
 3933|hundinnen:
 3935|ford=9|gefordert=1
-3937|ahn=10|geahnelt=1
+3937|ahn=11|geahnelt=1
 3938|umg=275
 3939|ast=0
 3940|blonde=6
@@ -3758,12 +3761,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8060|bohrmaschinen:
 8250|praktikanten:
 3993|datenschutze:,s
-3994|heraus=125|hol=370
+19275|arbeitsgruppen:
+3994|heraus=125|hol=371
 3996|erstaunlich=3
 3997|lederne=4
 3998|beeindruckte=4
 3999|gespuckt=1|spuck=2
-4000|auf=373|blick=117
+4000|auf=374|blick=117
 4002|burge:,n
 4003|begr=113
 4004|verweig=9
@@ -3771,7 +3775,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15209|gehalten=1|halt=74|hielt=41
 4006|garantier=2
 4007|pilze:,n,s
-4009|mach=215|mit=46
+4009|mach=216|mit=46
 4010|verdacht=0
 4012|gewinkt=1|wink=2
 4013|handel:n,s
@@ -3795,8 +3799,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4034|aus:geschlafen,geschlafene,geschlafenem,geschlafenen,geschlafener,geschlafenes,schlaf,schlafe,schlafend,schlafende,schlafendem,schlafenden,schlafender,schlafendes,schlafest,schlafet,schlafst,schlaft,schlief,schliefe,schliefen,schliefest,schliefet,schliefst,schlieft,zuschlafen|schl:af aus,afe aus,afen aus,afest aus,afet aus,afst aus,aft aus,ief aus,iefe aus,iefen aus,iefest aus,iefet aus,iefst aus,ieft aus
 4035|absolute=4
 4036|knaller:n,s
-4037|gesunde=11|menschenverstand=14
-4039|barg=13|berg=30|birg=25|geborgen=1
+4037|gesunde=10|menschenverstand=14
+4039|barg=13|berg=30|birg=26|geborgen=1
 4040|kreaturen:
 4041|suchtig=3
 4043|personlichkeiten:
@@ -3810,12 +3814,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4052|stufen:
 4054|badewannen:
 4056|gehandhabt=1|handhab=2
-4057|aus=26|kam=31|komm=31
+4057|aus=27|kam=31|komm=31
 4059|aus=48|zieh=31|zog=31
 4060|reizend=3
 4061|arbeit: schwarz,e schwarz,est schwarz,et schwarz,ete schwarz,eten schwarz,etest schwarz,etet schwarz|schwarz=335
 4062|markier=2
-4063|halt: zuruck,e zuruck,en zuruck,est zuruck,et zuruck,st zuruck|hielt: zuruck,e zuruck,en zuruck,est zuruck,et zuruck|zuruck=53
+4063|halt: zuruck,e zuruck,en zuruck,est zuruck,et zuruck,st zuruck|hielt: zuruck,e zuruck,en zuruck,est zuruck,et zuruck|zuruck=54
 4064|bedau=9
 4065|freu=20|gefreut=1
 4066|geordert=1|ord=9
@@ -3824,7 +3828,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4069|pfeifen:
 4071|fantasien:
 4072|handtaschen:
-4073|aus=136|fuhr=21
+4073|aus=137|fuhr=21
 4074|betroffene=4
 4076|tattoos:
 4077|kapitel:n,s
@@ -3844,7 +3848,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4095|kanonen:
 4096|br:achte raus,achten raus,achtest raus,achtet raus,ing raus,inge raus,ingen raus,ingest raus,inget raus,ingst raus,ingt raus|raus=49
 4098|verfehl=2
-4099|verwand=10
+4099|verwand=11
 4100|golfs:
 4101|dosen:
 4102|angestellte=19
@@ -3881,7 +3885,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4137|weltreisen:
 4138|raketen:
 4139|axte:,n
-4140|ein=376|samm=377
+4140|ein=377|samm=378
 4142|still=3
 4144|angebrochene=4
 4146|privatschulen:
@@ -3907,12 +3911,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4170|fahrplan=0
 4171|schildkroten:
 4173|donner:n,s
-4174|fest=219|sass: fest,e fest,en fest,est fest,et fest,t fest|sitz: fest,e fest,est fest,et fest,t fest
+4174|fest=220|sass: fest,e fest,en fest,est fest,et fest,t fest|sitz: fest,e fest,est fest,et fest,t fest
 4175|beschutz=12
 4176|gefahrde=8
 4177|instrument=0
 4178|anzahlen:
-4179|genommen=1|nahm=13|nehm=30|nimm=25
+4179|genommen=1|nahm=13|nehm=30|nimm=26
 4180|gewohnlich=3
 4182|lebensmittel:n,s
 4183|deck=0
@@ -3933,7 +3937,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4193|stumm=3
 4194|aufprall=0
 4196|fr=249|gefragt=1
-4197|hinweg=26|kam: hinweg,e hinweg,en hinweg,est hinweg,et hinweg,st hinweg,t hinweg|komm: hinweg,e hinweg,est hinweg,et hinweg,st hinweg,t hinweg
+4197|hinweg=27|kam: hinweg,e hinweg,en hinweg,est hinweg,et hinweg,st hinweg,t hinweg|komm: hinweg,e hinweg,est hinweg,et hinweg,st hinweg,t hinweg
 4198|gemacht=1|mach=2
 4199|geeignet=3
 4200|premierminister:n,s
@@ -3941,24 +3945,24 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4202|muttis:
 4203|freigaben:
 4204|oberschenkel:n,s
-4205|naturliche=11|umgebungen:
+4205|naturliche=10|umgebungen:
 4206|konferenzen:
 4207|colas:
 4208|rettungswagens:
 4209|paradiese:,n,s
-4211|auf=163|raum=17
+4211|auf=164|raum=17
 4212|kommentar=5
-4213|verhand=10
+4213|verhand=11
 4214|zieh=100|zog=100|zuruck=48
 4215|lamm=7
 4216|uberreich=2
 4217|beschwerden:
 4218|herrlich=3
-4220|verwechs=10
+4220|verwechs=11
 4221|genehmig=2
 4222|verlierer:n,s
 4223|geschworene=19
-15216|meinungen:|zweite=11
+15216|meinungen:|zweite=10
 15217|meetings:
 4224|gezahlt=1|zahl=2
 4225|vollmond=0
@@ -3974,8 +3978,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4238|verstandigungen:
 4239|namenlose=4
 4240|fl=79|geflossen=1
-4241|fahr: mit,e mit,est mit,et mit,st mit,t mit|fuhr=101|mit=51
-4242|bauchschmerz=209
+4241|fahr: mit,e mit,est mit,et mit,st mit,t mit|fuhr=101|mit=52
+4242|bauchschmerz=210
 4243|hamburger:n,s
 4244|empfindlich=3
 4246|tater:n,s
@@ -3995,17 +3999,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4262|drachen:
 4263|reif=3
 4264|ewig=3
-4265|an=233|steck=27
+4265|an=234|steck=28
 4267|suchte:,n
 4268|recherchen:
 4269|brettspiel=0
-4270|las=140|les=326|lies: nach,t nach|nach=157
-4271|an:fleh,flehe,flehend,flehende,flehendem,flehenden,flehender,flehendes,flehest,flehet,flehst,fleht,flehte,flehten,flehtest,flehtet,gefleht,geflehte,geflehtem,geflehten,geflehter,geflehtes,zuflehen|fleh=27
+4270|las=141|les=326|lies: nach,t nach|nach=158
+4271|an:fleh,flehe,flehend,flehende,flehendem,flehenden,flehender,flehendes,flehest,flehet,flehst,fleht,flehte,flehten,flehtest,flehtet,gefleht,geflehte,geflehtem,geflehten,geflehter,geflehtes,zuflehen|fleh=28
 4272|ge=36|ging=13
-4273|geh=234|ging=234|unter=33
+4273|geh=235|ging=235|unter=33
 4274|hausordnungen:
 4275|differenzen:
-4276|an=378|ordne=64
+4276|an=379|ordne=64
 4277|kreuze:,n,s
 4278|verpflichte=8
 4280|absurde=6
@@ -4042,7 +4046,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9278|alltaglich=3
 9286|kitas:
 9384|jugendherbergen:
-9479|ohrenschmerz=209
+9479|ohrenschmerz=210
 9615|schlank=65
 9640|tablets:
 9650|akkus:
@@ -4067,13 +4071,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11029|staatsangehorigkeiten:
 11411|spulmittel:n,s
 15969|fluggesellschaften:
-16334|bew=231
+16334|bew=232
 16344|bewerbungsgesprach=0
 14047|parkhause=16
 18328|gesprochen=1|spr=98
-4282|mit=235|teil=215
+4282|mit=236|teil=216
 15219|bi:n,st|gewesen=1|ist:|sei=56|sind:|war=57
-4283|gekonnt=1|kann:,st|konn=146|— (=147
+4283|gekonnt=1|kann:,st|konn=147|— (=148
 4284|jagden:
 15220|lohnend=3
 4286|bewaltig=2
@@ -4088,7 +4092,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4298|gratulationen:
 4299|diskussionen:
 4301|begabte=6
-4302|gerade=11|zahlen:
+4302|gerade=10|zahlen:
 4303|rothaarig=3
 4304|glocken:
 4307|ledig=3
@@ -4100,11 +4104,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4314|geschlagen=1|schl=62
 4315|religionen:
 4316|judische=4
-4317|davon=141|tr:ag davon,age davon,agest davon,aget davon,agst davon,agt davon,ug davon,uge davon,ugen davon,ugest davon,uget davon,ugst davon,ugt davon
+4317|davon=142|tr:ag davon,age davon,agest davon,aget davon,agst davon,agt davon,ug davon,uge davon,ugen davon,ugest davon,uget davon,ugst davon,ugt davon
 4318|stadtviertel:n,s
 4319|musizier=2
 4321|daneben=299|lag: daneben,e daneben,en daneben,est daneben,et daneben,st daneben,t daneben|lieg: daneben,e daneben,est daneben,et daneben,st daneben,t daneben
-4323|dazwischen=26|kam: dazwischen,e dazwischen,en dazwischen,est dazwischen,et dazwischen,st dazwischen,t dazwischen|komm: dazwischen,e dazwischen,est dazwischen,et dazwischen,st dazwischen,t dazwischen
+4323|dazwischen=27|kam: dazwischen,e dazwischen,en dazwischen,est dazwischen,et dazwischen,st dazwischen,t dazwischen|komm: dazwischen,e dazwischen,est dazwischen,et dazwischen,st dazwischen,t dazwischen
 4325|pesten:
 4326|eben=3
 4327|entgegen=112|tr:at entgegen,ate entgegen,aten entgegen,atest entgegen,atet entgegen,ete entgegen,etest entgegen,etet entgegen,itt entgegen,ittst entgegen
@@ -4115,13 +4119,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4332|sozialarbeiter:n,s
 4333|urin=5
 4334|morgengrauens:
-4335|an=191|st=374
+4335|an=191|st=375
 4336|eintritt=0
 4337|reservierungen:
 4338|vollzeitjobs:
 4339|egoistisch=3
 4340|notrufnummern:
-4341|frei=26|kam: frei,e frei,en frei,est frei,et frei,st frei,t frei|komm: frei,e frei,est frei,et frei,st frei,t frei
+4341|frei=27|kam: frei,e frei,en frei,est frei,et frei,st frei,t frei|komm: frei,e frei,est frei,et frei,st frei,t frei
 4342|vorsprung=0
 4343|fuhrungen:
 4344|diener:n,s
@@ -4132,7 +4136,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4350|affaren:
 4351|stecker:n,s
 4352|hinaus=67|lauf: hinaus,e hinaus,est hinaus,et hinaus,st hinaus,t hinaus|lief=325
-4353|betr=369
+4353|betr=370
 4354|genaht=1|nah=2
 4357|becher:n,s
 4359|schwierigkeiten:
@@ -4140,7 +4144,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4361|tagliche=4
 4362|goldfisch=0
 4363|prazise=105
-4364|schick=174|zu=213
+4364|schick=174|zu=214
 4365|hochzeitskleid=7
 4366|ernte=8|geerntet=1
 4367|bestimm=2
@@ -4154,11 +4158,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4375|gebratene=4
 4376|gestanden=1|st=44
 4377|zutritt:es,s
-4378|aus=53|halt: aus,e aus,en aus,est aus,et aus,st aus|hielt: aus,e aus,en aus,est aus,et aus
+4378|aus=54|halt: aus,e aus,en aus,est aus,et aus,st aus|hielt: aus,e aus,en aus,est aus,et aus
 8884|winzig=3
 4379|an=49|br:achte an,achten an,achtest an,achtet an,ing an,inge an,ingen an,ingest an,inget an,ingst an,ingt an
 15224|band=0
-15225|genommen=1|nahm=13|nehm=30|nimm=25
+15225|genommen=1|nahm=13|nehm=30|nimm=26
 4381|durch=59|setz: durch,e durch,en durch,est durch,et durch,t durch,te durch,ten durch,test durch,tet durch
 4383|kratzer:n,s
 4384|erdol=0
@@ -4178,7 +4182,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4398|kurzurlaub=0
 4400|klassisch=3
 4401|autor:en,s
-4402|ein=53|halt=331|hielt=379
+4402|ein=54|halt=331|hielt=380
 15228|br=98|gebrochen=1
 4403|ge=36|ging=13
 4404|handgemachte=4
@@ -4187,13 +4191,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4408|entfuhrungen:
 4409|verein=0
 4410|vorgang=0
-4411|an=230|melde=64
+4411|an=231|melde=64
 4412|kindersitze:,n,s
 4413|bemuh=2
 4414|gehustet=1|huste=8
 4415|kenntnisse:,n
 4416|erlern=2
-4417|krank=230|melde: krank,n krank,st krank,t krank,te krank,ten krank,test krank,tet krank
+4417|krank=231|melde: krank,n krank,st krank,t krank,te krank,ten krank,test krank,tet krank
 4418|strich=0
 4419|karierte=4
 4420|wohnwagens:
@@ -4202,13 +4206,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4423|manager:n,s
 4424|postkarten:
 4425|klavier=0
+19278|phanomen=5
 4427|schl:ag zu,age zu,agen zu,agest zu,aget zu,agst zu,agt zu,ug zu,uge zu,ugen zu,ugest zu,uget zu,ugst zu,ugt zu|zu=84
 4428|schweisse:,n,s
 4431|ameisen:
 4432|messen:
 4435|gepostet=1|poste=8
 4436|erdbebens:
-4438|bew=231
+4438|bew=232
 4439|botschafter:n,s
 4440|bedienstete=19
 4441|produzenten:
@@ -4222,7 +4227,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4449|gestochen=1|st=98
 4450|touren:
 4451|ubertr=62
-4452|soziale=138
+4452|soziale=139
 4453|matratzen:
 4455|durchschnitt=0
 4456|alb=23
@@ -4242,7 +4247,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4471|enkelinnen:
 4472|benachbarte=4
 4473|aufrichtig=3
-4474|las=380|les=225|lies: vor,t vor|vor=157
+4474|las=381|les=226|lies: vor,t vor|vor=158
 4475|geschmacklose=6
 4476|erbr=345
 4477|lippenstift=0
@@ -4251,14 +4256,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4480|notruf=0
 4482|sonnenstrahl=0
 4483|nach=119|spr:ach nach,ache nach,achen nach,achest nach,achet nach,achst nach,acht nach,eche nach,echest nach,echet nach,echt nach,ich nach,ichst nach,icht nach
-4484|an=236|ford=120
+4484|an=237|ford=120
 4485|intelligenzen:
 4486|bitter=3
 4487|primzahlen:
 4488|wahnsinnig=3
 4489|gesaubert=1|saub=9
 4490|lieblingsessens:
-4491|an=40|stell=27
+4491|an=40|stell=28
 15233|gesehen=1|sah=13|seh=30|sieh=319
 4492|element=0
 4493|zweierleie=4
@@ -4292,12 +4297,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4532|and=9|geandert=1
 4533|spender:n,s
 4534|gefr=69
-4535|ab=139|br:ach ab,ache ab,achen ab,achest ab,achet ab,achst ab,acht ab,eche ab,echest ab,echet ab,echt ab,ich ab,ichst ab,icht ab
+4535|ab=140|br:ach ab,ache ab,achen ab,achest ab,achet ab,achst ab,acht ab,eche ab,echest ab,echet ab,echt ab,ich ab,ichst ab,icht ab
 4536|eichhornchens:
 4537|bissens:
 4538|st:and still,ande still,anden still,andest still,andet still,eh still,ehe still,ehen still,ehest still,ehet still,ehst still,eht still,illgestanden,illgestandene,illgestandenem,illgestandenen,illgestandener,illgestandenes,illstand,illstande,illstanden,illstandest,illstandet,illsteh,illstehe,illstehend,illstehende,illstehendem,illstehenden,illstehender,illstehendes,illstehest,illstehet,illstehst,illsteht,illstunde,illstunden,illstundest,illstundet,illzustehen,unde still,unden still,undest still,undet still
 4540|psychologen:
-4541|geloscht=1|losch=381
+4541|geloscht=1|losch=382
 4542|schuchterne=4
 4543|verschon=2
 4544|gitarren:
@@ -4320,7 +4325,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9494|planungen:
 4564|getriebe:n,s
 4565|freistosse:,n,s
-4566|br:ach ein,ache ein,achen ein,achest ein,achet ein,achst ein,acht ein,eche ein,echen ein,echest ein,echet ein,echt ein,ich ein,ichst ein,icht ein|ein=139
+4566|br:ach ein,ache ein,achen ein,achest ein,achet ein,achst ein,acht ein,eche ein,echen ein,echest ein,echet ein,echt ein,ich ein,ichst ein,icht ein|ein=140
 4567|sauerstoff=14
 4568|standpunkt=0
 4569|distanzen:
@@ -4341,10 +4346,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4587|werbungen:
 4588|musikalisch=3
 4589|gebackene=4
-4590|nation:|vereinte=138
+4590|nation:|vereinte=139
 4591|gekundigt=1|kundig=2
 4592|motiv=5
-4595|erleb=371|mit:erleb,erlebe,erlebend,erlebende,erlebendem,erlebenden,erlebender,erlebendes,erlebest,erlebet,erlebst,erlebt,erlebte,erlebten,erlebtest,erlebtet,zuerleben
+4595|erleb=372|mit:erleb,erlebe,erlebend,erlebende,erlebendem,erlebenden,erlebender,erlebendes,erlebest,erlebet,erlebst,erlebt,erlebte,erlebten,erlebtest,erlebtet,zuerleben
 4596|korb=0
 4597|erschreckende=4
 4598|flohmarkt=0
@@ -4364,9 +4369,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4613|tageslicht=14
 4614|aktuell=3
 4615|getreide:n,s
-4616|hin=37|leg=211
+4616|hin=37|leg=212
 4617|konigreich=0
-4618|ein:gehandelt,gehandelte,gehandeltem,gehandelten,gehandelter,gehandeltes,handel,handele,handelest,handelet,handelnd,handelst,handelt,handelte,handelten,handeltest,handeltet,handle,handlest,handlet,zuhandeln|hand=377
+4618|ein:gehandelt,gehandelte,gehandeltem,gehandelten,gehandelter,gehandeltes,handel,handele,handelest,handelet,handelnd,handelst,handelt,handelte,handelten,handeltest,handeltet,handle,handlest,handlet,zuhandeln|hand=378
 4619|bezirk=0
 4620|zirkusse:,n,s
 4621|idiotisch=3
@@ -4377,6 +4382,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4626|einkaufszettel:n,s
 4628|verbrennungen:
 4629|feiern:
+19279|folien:
 4630|gegrundet=1|grunde=8
 4631|weiter=48|zieh=351|zog=129
 4632|pfad=0
@@ -4388,7 +4394,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4638|massen:
 4639|widerstand=0
 4640|regal=298
-4641|geschwommen=1|schw=368
+4641|geschwommen=1|schw=369
 4642|sensib=70
 4643|mittelalters:
 4645|giftig=3
@@ -4403,10 +4409,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4656|widerf=340
 4657|passend=3
 4658|ein:frier,friere,frierend,frierende,frierendem,frierenden,frierender,frierendes,frierest,frieret,frierst,friert,fror,frore,froren,frorest,froret,frorst,frort,gefroren,gefrorene,gefrorenem,gefrorenen,gefrorener,gefrorenes,zufrieren|fr:ier ein,iere ein,ieren ein,ierest ein,ieret ein,ierst ein,iert ein,or ein,ore ein,oren ein,orest ein,oret ein,orst ein,ort ein
-4659|gesammelt=1|samm=10
+4659|gesammelt=1|samm=11
 4660|hummer:n,s
 4661|hol=102|nach=125
-4662|karten:|rote=11
+4662|karten:|rote=10
 4664|schal=5
 4665|verpass=12
 4667|kontinent=0
@@ -4428,13 +4434,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4683|durchsuch=2
 4684|separate=4
 4685|auf=126|fand: auf,e auf,en auf,est auf,et auf|finde=277
-4687|stimm=95|um=205
+4687|stimm=95|um=206
 4688|schuldlose=4
 4689|ges=358|sandte=29|send=68
 15238|ge=36|ging=13
 4690|gegner:n,s
 4691|besitze:,n,s
-15239|nahe=11|zukunfte:,n
+15239|nahe=10|zukunfte:,n
 4693|ellbogens:
 15240|gesonnt=1|sonn=2
 4694|marktforschungen:
@@ -4450,24 +4456,24 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4707|satelliten:
 4709|gewinner:n,s
 4710|sogenannte=4
-4713|ab=53|halt=300|hielt=301
+4713|ab=54|halt=300|hielt=301
 4715|scheiben:
 4716|ab=263|bieg=22|bog=22
 4717|verwund=9
 4718|perucken:
 4719|gewohn=2
 4720|verw:andt,andte,andten,andtest,andtet,end,ende,endend,endende,endendem,endenden,endender,endendes,endest,endet,endete,endeten,endetest,endetet
-4721|clev=150
+4721|clev=151
 4722|regentropfens:
 4723|schwachen:
 4724|divisionen:
-4725|ab=216|schalte=76
+4725|ab=217|schalte=76
 4726|urlaubsfotos:
 4727|europaer:n,s
 4728|gewagte=6
 4729|stosse:,n,s
 4731|apfelkuchens:
-4733|genommen=1|nahm=13|nehm=30|nimm=25
+4733|genommen=1|nahm=13|nehm=30|nimm=26
 4735|fitnessstudios:
 4736|kreuzfahrten:
 4738|schleifen:
@@ -4476,7 +4482,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4740|weich=3
 4741|raben:
 15243|identitaten:
-4742|schick=223|weg=213
+4742|schick=224|weg=214
 4744|hoflich=3
 4745|unsichtbare=4
 4746|benot=68
@@ -4496,11 +4502,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 1482|durchleb=2
 1495|neuwagens:
 1565|spital=170
-1635|ab=157|las=73|les=224|lies: ab,t ab
+1635|ab=158|las=73|les=225|lies: ab,t ab
 1865|durch=67|lauf=72|lief=72
 2098|textaufgaben:
 2131|entl=330
-2133|genommen=1|nahm=13|nehm=30|nimm=25
+2133|genommen=1|nahm=13|nehm=30|nimm=26
 2258|brautkleid=7
 2273|berede=8
 2281|uberraschungspartys:
@@ -4543,13 +4549,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11468|kreisverkehr=5
 11499|breiten:
 11621|lineal=5
-15986|genommen=1|nahm=13|nehm=30|nimm=25
-15988|verg=198
+15986|genommen=1|nahm=13|nehm=30|nimm=26
+15988|verg=199
 15995|kochbuch=7
 11695|volleyball=0
 16029|essens:
 11851|schadlich=3
-11856|mundliche=11|prufungen:
+11856|mundliche=10|prufungen:
 11963|muslis:
 12168|kilogramm=5
 16173|quadratmeter:n,s
@@ -4581,14 +4587,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18389|werktag=0
 18912|einundsiebzige=4
 19243|strassenbahnhaltestellen:
-1190|menschen:|schwarze=11
+1190|menschen:|schwarze=10
 4757|strategien:
 4758|gekackt=1|kack=2
 4759|gestemmt=1|stemm=2
 4760|hinein=260|pass: hinein,e hinein,est hinein,et hinein,t hinein,te hinein,ten hinein,test hinein,tet hinein
 15245|gemeldet=1|melde=8
 4761|oliven:
-4762|zerstr=161
+4762|zerstr=162
 4763|stall=0
 4764|gewidmet=1|widme=8
 4765|autobahnen:
@@ -4597,14 +4603,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4768|monch=0
 4769|ruhm=14
 4770|segelns:
-4771|herum=299|lag=227|lieg: herum,e herum,est herum,et herum,st herum,t herum
+4771|herum=299|lag=228|lieg: herum,e herum,est herum,et herum,st herum,t herum
 4772|formlich=3
 4773|rebellen:
 4774|an:vertrau,vertraue,vertrauend,vertrauende,vertrauendem,vertrauenden,vertrauender,vertrauendes,vertrauest,vertrauet,vertraust,vertraut,vertraute,vertrauten,vertrautest,vertrautet,zuvertrauen|vertrau=85
 4775|verlob=2
 4777|kaugummis:
 4778|verring=9
-4779|an=364|ha:b an,be an,ben an,best an,bet an,bt an,st an,t an,tte an,tten an,ttest an,ttet an
+4779|an=365|ha:b an,be an,ben an,best an,bet an,bt an,st an,t an,tte an,tten an,ttest an,ttet an
 4780|transferier=2
 4783|fahnen:
 15247|erspar=2
@@ -4616,7 +4622,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15251|fall=18|fiel=13|gefallen=1
 15252|gelegen=1|lag=13|lieg=18
 15253|gewahr=2
-15254|ende:n,s|offene=11
+15254|ende:n,s|offene=10
 15255|vorfall=0
 4791|krabben:
 4792|ressourcen:
@@ -4625,7 +4631,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4794|speck=0
 4795|esstisch=0
 4796|verzeichne=8
-4797|vor=97|weis=380|wies=380
+4797|vor=97|weis=381|wies=381
 4798|sicherheitshalbere=4
 4799|konsequenzen:
 4800|lag: rum,e rum,en rum,est rum,et rum,st rum,t rum|lieg: rum,e rum,est rum,et rum,st rum,t rum|rum=299
@@ -4636,11 +4642,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4805|innenstadte:,n
 4806|konigsfamilien:
 4808|kennwort=7
-4809|auf=376|samm=382
+4809|auf=377|samm=383
 4810|zivile=4
 4811|passionen:
 4812|verhor=0
-4813|an:geklopft,geklopfte,geklopftem,geklopften,geklopfter,geklopftes,klopf,klopfe,klopfend,klopfende,klopfendem,klopfenden,klopfender,klopfendes,klopfest,klopfet,klopfst,klopft,klopfte,klopften,klopftest,klopftet,zuklopfen|klopf=27
+4813|an:geklopft,geklopfte,geklopftem,geklopften,geklopfter,geklopftes,klopf,klopfe,klopfend,klopfende,klopfendem,klopfenden,klopfender,klopfendes,klopfest,klopfet,klopfst,klopft,klopfte,klopften,klopftest,klopftet,zuklopfen|klopf=28
+19281|berechnungen:
 4815|schnabel:n,s
 4818|auf=112|tr:at auf,ate auf,aten auf,atest auf,atet auf,ete auf,eten auf,etest auf,etet auf,itt auf,ittst auf
 4819|direktflug=0
@@ -4688,14 +4695,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4869|unterhaltungen:
 4872|familientreffens:
 4873|zehner:n,s
-4874|durch=157|las: durch,e durch,en durch,est durch,et durch,t durch|les:e durch,en durch,est durch,et durch,t durch|lies: durch,t durch
+4874|durch=158|las: durch,e durch,en durch,est durch,et durch,t durch|les:e durch,en durch,est durch,et durch,t durch|lies: durch,t durch
 4875|belohnungen:
 4876|korpergrossen:
 4877|blutdruck=0
 4878|panzer:n,s
 4881|tierheim=0
 4882|stabil=3
-4884|genommen=1|nahm=13|nehm=30|nimm=25
+4884|genommen=1|nahm=13|nehm=30|nimm=26
 4885|handschelle:
 4886|windeln:
 4887|kautionen:
@@ -4707,7 +4714,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4893|schwiegervater:n,s
 4894|besens:
 4895|auszeiten:
-4896|ab=205|stimm=15
+4896|ab=206|stimm=15
 4897|sprechstunden:
 4898|testament=0
 4899|sender:n,s
@@ -4719,7 +4726,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4907|ofens:
 4908|vitamin=5
 4909|optionen:
-4912|an:angestarrt,starr,starre,starrend,starrende,starrendem,starrenden,starrender,starrendes,starrest,starret,starrst,starrt,starrte,starrten,starrtest,starrtet,zustarren|starr=27
+4912|an:angestarrt,starr,starre,starrend,starrende,starrendem,starrenden,starrender,starrendes,starrest,starret,starrst,starrt,starrte,starrten,starrtest,starrtet,zustarren|starr=28
 4913|launen:
 4914|beabsichtig=2
 4915|verschenk=2
@@ -4727,13 +4734,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4917|gehabt=1|ha=38
 4918|schwamm=0
 4919|abfall=0
+19282|veroffentlichungen:
 4920|schlafanzug=0
 4921|anweisungen:
 4922|bevolkerungen:
 4923|gestrandet=1|strande=8
 4924|rutschen:
 4925|furz=12|gefurzt=1
-6012|ein:geleuchtet,geleuchtete,geleuchtetem,geleuchteten,geleuchteter,geleuchtetes,leuchte,leuchtend,leuchtende,leuchtendem,leuchtenden,leuchtender,leuchtendes,leuchtest,leuchtet,leuchtete,leuchteten,leuchtetest,leuchtetet,zuleuchten|leuchte=383
+6012|ein:geleuchtet,geleuchtete,geleuchtetem,geleuchteten,geleuchteter,geleuchtetes,leuchte,leuchtend,leuchtende,leuchtendem,leuchtenden,leuchtender,leuchtendes,leuchtest,leuchtet,leuchtete,leuchteten,leuchtetest,leuchtetet,zuleuchten|leuchte=384
 4927|weizens:
 4928|maise:,n,s
 4929|halluzinationen:
@@ -4742,7 +4750,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4933|experten:
 4934|moden:
 4935|anfragen:
-4936|aus=139|br=303
+4936|aus=140|br=303
 4937|gekaut=1|kau=2
 4938|pressefreiheiten:
 4939|kiefer:n,s
@@ -4752,14 +4760,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4944|beseitig=2
 4945|verflixte=4
 15260|verfluchte=4
-4946|ein=162|warf: ein,en ein,st ein,t ein|werf=200|wirf=251|wurfe=384
+4946|ein=163|warf: ein,en ein,st ein,t ein|werf=201|wirf=251|wurfe=385
 4948|waisenhause=16
-4949|aus=163|raum=21
+4949|aus=164|raum=21
 4950|geh=75|ging=75|vor=33
 4951|schuhladens:
 4952|uberwachungskameras:
 4953|marihuanas:
-4955|gab=13|ge=77|gib=25
+4955|gab=13|ge=77|gib=26
 4956|impfstoff=0
 4957|wiegen:
 4958|kater:n,s
@@ -4770,7 +4778,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 4963|riskante=6
 4966|marsch=0
 4967|wartelisten:
-4968|hoch=92|lad=103|lud=363
+4968|hoch=92|lad=103|lud=364
 4969|agenturen:
 4970|betr=62
 4971|warenkorb=0
@@ -4803,11 +4811,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5002|technologien:
 5004|nahaufnahmen:
 5005|gespalten=1|spalte=8
-5006|aus:genutzt,genutzte,genutztem,genutzten,genutzter,genutztes,nutz,nutze,nutzend,nutzende,nutzendem,nutzenden,nutzender,nutzendes,nutzest,nutzet,nutzt,nutzte,nutzten,nutztest,nutztet,zunutzen|nutz=160
+5006|aus:genutzt,genutzte,genutztem,genutzten,genutzter,genutztes,nutz,nutze,nutzend,nutzende,nutzendem,nutzenden,nutzender,nutzendes,nutzest,nutzet,nutzt,nutzte,nutzten,nutztest,nutztet,zunutzen|nutz=161
 5007|gnaden:
 5008|beschreibungen:
 5009|rasten:
-5010|uberf=155
+5010|uberf=156
 5011|lebensstandards:
 5012|portionen:
 5013|schwiegermuttern:
@@ -4836,9 +4844,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5038|bilde=90|ein=305
 5039|japanisch=3
 5040|nachthemd=0
-5041|hinzu=48|zieh: hinzu,e hinzu,est hinzu,et hinzu,st hinzu,t hinzu|zog=385
+5041|hinzu=48|zieh: hinzu,e hinzu,est hinzu,et hinzu,st hinzu,t hinzu|zog=386
 5042|fersen:
-5043|gesprachsthem=52
+5043|gesprachsthem=53
 5044|handler:n,s
 5045|dividier=2
 5046|christlich=3
@@ -4876,13 +4884,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5083|mi:sch mit,sche mit,schen mit,schest mit,schet mit,schst mit,scht mit,schte mit,schten mit,schtest mit,schtet mit,tgemischt,tgemischte,tgemischtem,tgemischten,tgemischter,tgemischtes,tmisch,tmische,tmischend,tmischende,tmischendem,tmischenden,tmischender,tmischendes,tmischest,tmischet,tmischst,tmischt,tmischte,tmischten,tmischtest,tmischtet,tzumischen
 5084|verbundete=19
 5085|katholisch=3
-5086|korn=28
+5086|korn=25
 5087|matrosen:
-5088|kam: zurecht,e zurecht,en zurecht,est zurecht,et zurecht,st zurecht,t zurecht|komm: zurecht,e zurecht,est zurecht,et zurecht,st zurecht,t zurecht|zurecht=26
+5088|kam: zurecht,e zurecht,en zurecht,est zurecht,et zurecht,st zurecht,t zurecht|komm: zurecht,e zurecht,est zurecht,et zurecht,st zurecht,t zurecht|zurecht=27
 5089|negativ=3
 5090|massagen:
 5091|durch=80|st:and durch,ande durch,anden durch,andest durch,andet durch,eh durch,ehe durch,ehen durch,ehest durch,ehet durch,ehst durch,eht durch,unde durch,unden durch,undest durch,undet durch
-5093|arbeite: zusammen,n zusammen,st zusammen,t zusammen,te zusammen,ten zusammen,test zusammen,tet zusammen|zusammen=237
+5093|arbeite: zusammen,n zusammen,st zusammen,t zusammen,te zusammen,ten zusammen,test zusammen,tet zusammen|zusammen=238
 5094|pfeil=0
 5095|gemessen=1|mass=32|mess=30|miss:,t
 5096|vasen:
@@ -4917,7 +4925,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5126|umgangston=0
 5127|tanzkurse:,n,s
 5129|popular=3
-5131|arbeite=90|ein=237
+5131|arbeite=90|ein=238
 5133|betrag=0
 5134|operationssa=110
 5135|bezichtig=2
@@ -4931,7 +4939,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5146|beforderungen:
 15266|grauens:
 5147|ents:andt,andte,andten,andtest,andtet,ende,endend,endende,endendem,endenden,endender,endendes,endest,endet,endete,endeten,endetest,endetet
-5148|dorn=28
+5148|dorn=25
 5149|flugtickets:
 5150|industrien:
 5151|hinweise:,n,s
@@ -4946,23 +4954,23 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5163|schiessereien:
 5164|heizungen:
 5166|eid=0
-5167|schick=222|zuruck=213
+5167|schick=223|zuruck=214
 5168|abschied=0
 5170|krokodil=5
 5171|aus=305|bilde=34
 5172|zweck=0
-5173|aus=372|sperr=21
+5173|aus=373|sperr=21
 5174|drittel:n,s
 5175|trieb=0
 5176|gesten:
 15267|geworden=1|werde=58|wir:d,st|worden:|wurde=29
 5177|fotografen:
 5178|lausig=3
-5179|vis=238
+5179|vis=239
 5181|smse:,n
 5182|elektronische=4
 5183|mach: zurecht,e zurecht,en zurecht,est zurecht,et zurecht,st zurecht,t zurecht,te zurecht,ten zurecht,test zurecht,tet zurecht|zurecht=46
-5184|getroffen=1|tr=197
+5184|getroffen=1|tr=198
 15268|gerissen=1|reiss=47|riss=32
 5185|beleidigungen:
 5186|ergr=113
@@ -5002,7 +5010,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15275|passe:,n,s
 5224|stangen:
 1668|gelangt=1|lang=2
-1975|loch=7|schwarze=11
+1975|loch=7|schwarze=10
 2188|vergebungen:
 2197|kreier=2
 2462|uberhor=2
@@ -5031,7 +5039,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11959|erderwarmungen:
 16135|sportarten:
 16136|freundeskreise:,n,s
-12299|beige=11
+12299|beige=10
 12389|vermutungen:
 16237|gehalten=1|halt=74|hielt=41
 12512|schulkind=7
@@ -5041,14 +5049,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12723|uberflussig=3
 12730|kartoffelpurees:
 16350|arbeitsmarkt=0
-16375|nahm=158|nehm=214|nimm=183|zu=54
+16375|nahm=159|nehm=215|nimm=183|zu=51
 12877|sprichwort=7
 16646|ehepartner:n,s
 13543|luftverschmutzungen:
 16947|empfanger:n,s
 16999|taxistand=0
 14000|fahrschulen:
-17734|leg=239|zusammen=37
+17734|leg=240|zusammen=37
 14503|ungerechtigkeiten:
 17968|bewerbungsunterlage:
 18170|fahrkartenschalter:n,s
@@ -5058,7 +5066,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5228|geopfert=1|opf=9
 5230|gekrankt=1|krank=2
 5231|auf:gegriffen,gegriffene,gegriffenem,gegriffenen,gegriffener,gegriffenes,greif,greife,greifend,greifende,greifendem,greifenden,greifender,greifendes,greifest,greifet,greifst,greift,griffte,grifften,grifftest,grifftet,zugreifen|gr:eif auf,eife auf,eifen auf,eifest auf,eifet auf,eifst auf,eift auf,iffte auf,ifften auf,ifftest auf,ifftet auf
-5232|zahnschmerz=209
+5232|zahnschmerz=210
 5233|transporter:n,s
 5234|teilhaber:n,s 
 5235|verdienst=0
@@ -5075,11 +5083,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5247|schwellen:
 5248|polizeiliche=4
 5249|vereinbar=2
-5250|nahm=158|nehm=214|nimm=183|zu=54
+5250|nahm=159|nehm=215|nimm=183|zu=51
 5251|gekrochen=1|kr:iech,ieche,iechend,iechende,iechendem,iechenden,iechender,iechendes,iechest,iechet,iechst,iecht,och,oche,ochen,ochest,ochet,ochst,ocht
 5252|ab=128|st:eig ab,eige ab,eigen ab,eigest ab,eiget ab,eigst ab,eigt ab,ieg ab,iege ab,iegen ab,iegest ab,ieget ab,iegst ab,iegt ab
 5253|verspatete=4
-5255|halt: mit,e mit,en mit,est mit,et mit,st mit|hielt: mit,e mit,en mit,est mit,et mit|mit=53
+5255|halt: mit,e mit,en mit,est mit,et mit,st mit|hielt: mit,e mit,en mit,est mit,et mit|mit=54
 5257|zitier=2
 5258|gepackt=1|pack=2
 5260|gab=124|geb=326|gib: nach,st nach,t nach|nach=50
@@ -5087,7 +5095,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5262|an=59|setz=269
 5263|stiefvater:n,s
 5266|entb=108
-5267|fahr=103|fuhr=103|hoch=51
+5267|fahr=103|fuhr=103|hoch=52
 5270|illusionen:
 5272|einwohner:n,s
 5274|teamarbeiten:
@@ -5108,7 +5116,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5290|hoffnungslose=6
 5291|orgasmen:
 5292|antibiotik=185
-5293|vormund=28
+5293|vormund=25
 5294|frisuren:
 5295|frost=0
 5296|flachen:
@@ -5119,10 +5127,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5302|lachse:,n,s
 5303|ewigkeiten:
 5304|notier=2
-5305|schaff=223|weg=386
+5305|schaff=224|weg=387
 5306|offenbar=2
-5307|ab=387|trockne=193
-5308|stock=28
+5307|ab=388|trockne=193
+5308|stock=25
 5309|zartlich=3
 5310|verl=307
 5311|westen:
@@ -5131,10 +5139,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5314|aspekt=0
 5315|schichten:
 5316|gelost=1|los=12
-5317|hin=162|warf: hin,en hin,st hin,t hin|werf=288|wirf=289|wurfe: hin,n hin,st hin,t hin
+5317|hin=163|warf: hin,en hin,st hin,t hin|werf=288|wirf=289|wurfe: hin,n hin,st hin,t hin
 5319|handschuh=0
 5320|gehabt=1|ha=38
-5321|nahm: teil,e teil,en teil,est teil,et teil,st teil,t teil|nehm:e teil,en teil,est teil,et teil,t teil|nimm: teil,st teil,t teil|teil=54
+5321|nahm: teil,e teil,en teil,est teil,et teil,st teil,t teil|nehm:e teil,en teil,est teil,et teil,t teil|nimm: teil,st teil,t teil|teil=51
 15277|gezogen=1|zieh=18|zog=13
 5322|unterhemd=0
 15718|altersheim=0
@@ -5147,13 +5155,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5329|treffer:n,s
 5330|erpress=12
 5331|lesebrillen:
-5332|durch=137|schn:eide durch,eidest durch,eidet durch,itt durch,itte durch,itten durch,ittest durch,ittet durch
+5332|durch=138|schn:eide durch,eidest durch,eidet durch,itt durch,itte durch,itten durch,ittest durch,ittet durch
 5333|fingerabdruck=0
 5334|furze:,n,s
 5335|actionfilm=0
 5336|terrassen:
 5337|missbrauch=0
-5338|ab=54|nahm=22|nehm:e ab,est ab,et ab,t ab|nimm=165
+5338|ab=51|nahm=22|nehm=360|nimm=136
 5339|lesbische=4
 5340|thron=0
 15278|anordnungen:
@@ -5225,7 +5233,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5413|bundesregierungen:
 5414|best=44
 5415|kreuzungen:
-5417|an:gestrengt,gestrengte,gestrengtem,gestrengten,gestrengter,gestrengtes,streng,strenge,strengend,strengende,strengendem,strengenden,strengender,strengendes,strengest,strenget,strengst,strengt,strengte,strengten,strengtest,strengtet,zustrengen|streng=27
+5417|an:gestrengt,gestrengte,gestrengtem,gestrengten,gestrengter,gestrengtes,streng,strenge,strengend,strengende,strengendem,strengenden,strengender,strengendes,strengest,strenget,strengst,strengt,strengte,strengten,strengtest,strengtet,zustrengen|streng=28
 5418|limonaden:
 5419|beeinfluss=12
 5420|geheimnisvoll=3
@@ -5234,15 +5242,15 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5422|heb=103|ho:b hoch,be hoch,ben hoch,best hoch,bet hoch,bst hoch,bt hoch,chgehoben,chgehobene,chgehobenem,chgehobenen,chgehobener,chgehobenes,chheb,chhebe,chhebend,chhebende,chhebendem,chhebenden,chhebender,chhebendes,chhebest,chhebet,chhebst,chhebt,chhob,chhobe,chhoben,chhobest,chhobet,chhobst,chhobt,chzuheben
 5423|ern=179
 5424|imperi=23
-5426|ab=163|raum=15
+5426|ab=164|raum=15
 5427|geschont=1|schon=2
 5428|antik=3
 5429|einbruch=0
-5430|hervor=151|rief=388|ruf=388
+5430|hervor=152|rief=389|ruf=389
 5431|brauch=0
 5433|liebeskummers:
 5434|kamel=0
-5435|gab=13|ge=77|gib=25
+5435|gab=13|ge=77|gib=26
 5436|ges:augt,augte,augtem,augten,augter,augtes,ogen,ogene,ogenem,ogenen,ogener,ogenes|saug=2|sog=13
 5437|geworden=1|werde=58|wir:d,st|worden:|wurde=29
 5438|videospiel=0
@@ -5260,7 +5268,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5453|historisch=3
 5454|akute=6
 15291|hinterturen:
-5456|an=240|br:annte an,annten an,anntest an,anntet an,enn an,enne an,ennen an,ennest an,ennet an,ennst an,ennt an,ennte an,ennten an,enntest an,enntet an
+5456|an=241|br:annte an,annten an,anntest an,anntet an,enn an,enne an,ennen an,ennest an,ennet an,ennst an,ennt an,ennte an,ennten an,enntest an,enntet an
 5457|erst=107
 5459|ausstellungen:
 5460|br=123|gebracht=1
@@ -5272,7 +5280,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5466|geisterbahnen:
 5469|gestillt=1|still=2
 5470|naiv=3
-15293|hau=211|hin:gehauen,gehauene,gehauenem,gehauenen,gehauener,gehauenes,hau,haue,hauend,hauende,hauendem,hauenden,hauender,hauendes,hauest,hauet,haust,haut,haute,hauten,hautest,hautet,zuhauen
+15293|hau=212|hin:gehauen,gehauene,gehauenem,gehauenen,gehauener,gehauenes,hau,haue,hauend,hauende,hauendem,hauenden,hauender,hauendes,hauest,hauet,haust,haut,haute,hauten,hautest,hautet,zuhauen
 5473|tagesgericht=0
 5474|anschlag=0
 5475|tanzflachen:
@@ -5286,7 +5294,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15294|gewichen=1|weich=18|wich=13
 5483|reflexe:,n,s
 5484|erbsen:
-15295|geschmissen=1|schm=389
+15295|geschmissen=1|schm=390
 5485|streng=3
 5486|auf:gespurt,gespurte,gespurtem,gespurten,gespurter,gespurtes,spur,spure,spurend,spurende,spurendem,spurenden,spurender,spurendes,spurest,spuret,spurst,spurt,spurte,spurten,spurtest,spurtet,zuspuren|spur=17
 15296|assistentinnen:
@@ -5296,7 +5304,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5489|muster:n,s
 5491|ruckmeldungen:
 5493|installier=2
-5495|sandte=367|send: zu,e zu,en zu,est zu,et zu,ete zu,eten zu,etest zu,etet zu|zu:gesandt,gesandte,gesandtem,gesandten,gesandter,gesandtes,gesendet,gesendete,gesendetem,gesendeten,gesendeter,gesendetes,sandte,sandten,sandtest,sandtet,send,sende,sendend,sendende,sendendem,sendenden,sendender,sendendes,sendest,sendet,sendete,sendeten,sendetest,sendetet,zusenden
+5495|sandte=368|send: zu,e zu,en zu,est zu,et zu,ete zu,eten zu,etest zu,etet zu|zu:gesandt,gesandte,gesandtem,gesandten,gesandter,gesandtes,gesendet,gesendete,gesendetem,gesendeten,gesendeter,gesendetes,sandte,sandten,sandtest,sandtet,send,sende,sendend,sendende,sendendem,sendenden,sendender,sendendes,sendest,sendet,sendete,sendeten,sendetest,sendetet,zusenden
 5497|lagebericht=0
 5498|bogens:
 5499|erdnusse:,n
@@ -5323,8 +5331,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5524|stammgast=0
 5525|klausuren:
 5526|obdachlose=19
-5527|band: fest,e fest,en fest,est fest,et fest|binde: fest,st fest,t fest|fest=241
-5528|an=241|band=173|binde=127
+5527|band: fest,e fest,en fest,est fest,et fest|binde: fest,st fest,t fest|fest=242
+5528|an=242|band=173|binde=127
 5529|schlagzeilen:
 5530|erstklassige=4
 5531|verwirr=2
@@ -5334,12 +5342,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5535|gegenmittel:n,s
 5536|beulen:
 5537|zahlungen:
-5538|geschuttelt=1|schutt=10
-5539|ein=199|fang=61|fing=61
+5538|geschuttelt=1|schutt=11
+5539|ein=200|fang=61|fing=61
 5540|herzog=0
-5541|zerr=389
+5541|zerr=390
 5542|loyal=3
-5544|ab=387|trockne=193
+5544|ab=388|trockne=193
 5545|kastens:
 5546|reichtum=170
 5547|kometen:
@@ -5350,12 +5358,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5553|geschatzt=1|schatz=12
 5554|auf:getankt,getankte,getanktem,getankten,getankter,getanktes,tank,tanke,tankend,tankende,tankendem,tankenden,tankender,tankendes,tankest,tanket,tankst,tankt,tankte,tankten,tanktest,tanktet,zutanken|tank=17
 5555|vergewaltig=2
-5556|ab=390|gewohn=15
+5556|ab=391|gewohn=15
 5557|gewischt=1|wisch=2
 5558|mucken:
 5559|heck=0
-15299|gewechselt=1|wechs=10
-15301|zwilling=196
+15299|gewechselt=1|wechs=11
+15301|zwilling=197
 5563|erleichterungen:
 5564|dirigier=2
 5565|visiten:
@@ -5376,8 +5384,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5580|einsamkeiten:
 5581|einsatzbereite=4
 5582|heilungen:
-5584|ein=50|gab=61|geb=200|gib=251
-5586|br:annte durch,annten durch,anntest durch,anntet durch,enn durch,enne durch,ennen durch,ennest durch,ennet durch,ennst durch,ennt durch,ennte durch,ennten durch,enntest durch,enntet durch|durch=240
+5584|ein=50|gab=61|geb=201|gib=251
+5586|br:annte durch,annten durch,anntest durch,anntet durch,enn durch,enne durch,ennen durch,ennest durch,ennet durch,ennst durch,ennt durch,ennte durch,ennten durch,enntest durch,enntet durch|durch=241
 5587|liebenswurdig=3
 5590|ein:gegossen,gegossene,gegossenem,gegossenen,gegossener,gegossenes,giess,giesse,giessend,giessende,giessendem,giessenden,giessender,giessendes,giessest,giesset,giesst,goss,gosse,gossen,gossest,gosset,gosst,zugiessen|giess=192|goss=192
 5591|fell=0
@@ -5386,7 +5394,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5594|verlobungen:
 5595|geordnete=4
 5596|institut=0
-5597|verprug=10
+5597|verprug=11
 5598|westlich=3
 5599|gespart=1|spar=2
 5600|ritual=169
@@ -5400,7 +5408,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5610|opern:
 5611|schwiegersohn=0
 5612|fest=59|setz: fest,e fest,en fest,est fest,et fest,t fest,te fest,ten fest,test fest,tet fest
-5613|skal=52
+5613|skal=53
 5614|eintrittskarten:
 5615|locken:
 5616|achte=8|geachtet=1
@@ -5412,7 +5420,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5623|schriften:
 5624|verb=108
 5627|dankbarkeiten:
-5628|hinterg=228
+5628|hinterg=229
 5629|kritisch=3
 5631|lebenswerte=6
 5632|bursten:
@@ -5427,15 +5435,15 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5642|gefecht=0
 5643|waffenschein=0
 5644|akademien:
-5645|an:gekundigt,gekundigte,gekundigtem,gekundigten,gekundigter,gekundigtes,kundig,kundige,kundigend,kundigende,kundigendem,kundigenden,kundigender,kundigendes,kundigest,kundiget,kundigst,kundigt,kundigte,kundigten,kundigtest,kundigtet,zukundigen|kundig=27
+5645|an:gekundigt,gekundigte,gekundigtem,gekundigten,gekundigter,gekundigtes,kundig,kundige,kundigend,kundigende,kundigendem,kundigenden,kundigender,kundigendes,kundigest,kundiget,kundigst,kundigt,kundigte,kundigten,kundigtest,kundigtet,zukundigen|kundig=28
 5646|ebenen:
 5647|existenzen:
 5648|jubila=23
 15303|getrickst=1|tricks=12
 5649|investitionen:
-5650|lose=11
+5650|lose=10
 5651|schlauch=0
-5652|prufungen:|schriftliche=11
+5652|prufungen:|schriftliche=10
 5653|darm=0
 5654|milde=6
 5655|erwartungen:
@@ -5443,9 +5451,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5657|nackens:
 5658|vorstellungen:
 5659|psychiater:n,s
-5660|aus=308|los=160
+5660|aus=308|los=161
 5662|gerechtfertigt=1|rechtfertig=2
-5663|denkmal=28
+5663|denkmal=25
 5664|beruhig=2
 5665|humor=5
 5667|derzeite=4
@@ -5458,7 +5466,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5677|mobil=3
 5678|phantom=5
 5679|krumen:
-5680|ein=391|pflanz=392
+5680|ein=392|pflanz=393
 5681|zwerg=0
 5682|schornstein=0
 5684|amtlich=3
@@ -5503,7 +5511,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11969|behind=9
 11988|rutschig=3
 12029|biomulls:
-12066|aus:gewandert,gewanderte,gewandertem,gewanderten,gewanderter,gewandertes,wander,wandere,wanderest,wanderet,wandernd,wanderst,wandert,wanderte,wanderten,wandertest,wandertet,wandre,wandrest,wandret,zuwandern|wand=242
+12066|aus:gewandert,gewanderte,gewandertem,gewanderten,gewanderter,gewandertes,wander,wandere,wanderest,wanderet,wandernd,wanderst,wandert,wanderte,wanderten,wandertest,wandertet,wandre,wandrest,wandret,zuwandern|wand=243
 12215|spulbeckens:
 12220|krippen:
 16160|fahrprufungen:
@@ -5533,12 +5541,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13679|substantiv=0
 13699|trinkflaschen:
 13802|fahrkartenautomaten:
-13817|ab=386|schaff=15
+13817|ab=387|schaff=15
 13885|fuller:n,s
 16972|burgeramt=7
 16991|kochtopf=0
 17173|sprechzeit:
-17188|freie=11|stellen:
+17188|freie=10|stellen:
 14174|wortschatze:,n,s
 17222|versichertenkarten:
 17596|onlinebankings:
@@ -5554,7 +5562,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5701|jag=102|nach:gejagt,gejagte,gejagtem,gejagten,gejagter,gejagtes,jag,jage,jagend,jagende,jagendem,jagenden,jagender,jagendes,jagest,jaget,jagst,jagt,jagte,jagten,jagtest,jagtet,zujagen
 5702|gehweg=0
 5703|chor=0
-5704|ha:b teil,be teil,ben teil,best teil,bet teil,bt teil,st teil,t teil,tte teil,tten teil,ttest teil,ttet teil|teil=364
+5704|ha:b teil,be teil,ben teil,best teil,bet teil,bt teil,st teil,t teil,tte teil,tten teil,ttest teil,ttet teil|teil=365
 5705|falschgeld=14
 5706|sachliche=4
 5707|reichweiten:
@@ -5563,13 +5571,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5711|geldautomaten:
 5712|horrors:
 5713|vermeintliche=4
-5714|durch=53|halt: durch,e durch,en durch,est durch,et durch,st durch|hielt: durch,e durch,en durch,est durch,et durch
+5714|durch=54|halt: durch,e durch,en durch,est durch,et durch,st durch|hielt: durch,e durch,en durch,est durch,et durch
 5715|regenbogens:
 5716|ernahrungen:
 5717|durchsuchungen:
 5718|befugnisse:,n
 5719|ab=130|schl=261
-5720|unterl=393
+5720|unterl=394
 5721|techniker:n,s
 5722|schwachkopf=0
 5723|nebenrollen:
@@ -5583,7 +5591,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5731|gehupt=1|hup=2
 5732|transplantationen:
 5734|wasserhahn=0
-5735|an=37|leg=27
+5735|an=37|leg=28
 5736|wasserfall=0
 5737|sinnlose=6
 5738|gluhbirnen:
@@ -5604,7 +5612,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5756|veranlass=12
 5757|meerwasser:n,s
 5758|kritiken:
-5759|an=53|halt: an,e an,en an,est an,et an,st an|hielt=173
+5759|an=54|halt: an,e an,en an,est an,et an,st an|hielt=173
 5761|verteidigungsminister:n,s
 5762|prominente=19
 5763|liter:n,s
@@ -5613,7 +5621,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15306|ab=130|schl=261
 15307|eisenbahnen:
 15308|furchterlich=3
-5766|fahr=309|fuhr=309|herunter=51
+5766|fahr=309|fuhr=309|herunter=52
 5767|vertraulich=3
 5769|uberstunden:
 5770|vorschriften:
@@ -5627,7 +5635,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5779|erpressungen:
 5780|fettig=3
 5781|raumschiff=0
-5782|fest=54|nahm=310|nehm:e fest,en fest,est fest,et fest,t fest|nimm: fest,st fest,t fest
+5782|fest=51|nahm=310|nehm:e fest,en fest,est fest,et fest,t fest|nimm: fest,st fest,t fest
 5783|risikofreudige=4
 5785|nukleare=4
 5787|desaster:n,s
@@ -5641,13 +5649,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5798|horrorfilm=0
 5799|scheusslich=3
 15310|beschadigte=4
-5805|proste=210|zu:geprostet,geprostete,geprostetem,geprosteten,geprosteter,geprostetes,proste,prostend,prostende,prostendem,prostenden,prostender,prostendes,prostest,prostet,prostete,prosteten,prostetest,prostetet,zuprosten
+5805|proste=211|zu:geprostet,geprostete,geprostetem,geprosteten,geprosteter,geprostetes,proste,prostend,prostende,prostendem,prostenden,prostender,prostendes,prostest,prostet,prostete,prosteten,prostetest,prostetet,zuprosten
 5806|sippen:
 15311|denkweisen:
 5807|verantworte=8
 5808|munitionen:
 5809|sensor:en,s
-5810|an=354|zeig=27
+5810|an=354|zeig=28
 5811|ab:brems,bremse,bremsend,bremsende,bremsendem,bremsenden,bremsender,bremsendes,bremsest,bremset,bremst,bremste,bremsten,bremstest,bremstet,gebremst,gebremste,gebremstem,gebremsten,gebremster,gebremstes|brems=96
 5812|beleidigte=4
 5813|heu:es,s
@@ -5677,7 +5685,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5844|abschlussprufungen:
 5845|betruger:n,s
 5846|britisch=3
-5847|dammer=142|gedammert=1
+5847|dammer=143|gedammert=1
 5849|beford=9
 5850|stadi:en,ons
 5851|ein=131|rede=90
@@ -5688,11 +5696,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5858|ab:gestammt,gestammte,gestammtem,gestammten,gestammter,gestammtes,stamm,stamme,stammend,stammende,stammendem,stammenden,stammender,stammendes,stammest,stammet,stammst,stammt,stammte,stammten,stammtest,stammtet,zustammen|stamm=15
 5859|weisheiten:
 5860|turnier=0
-5862|an=51|fahr: an,e an,est an,et an,st an,t an|fuhr=42
+5862|an=52|fahr: an,e an,est an,et an,st an,t an|fuhr=42
 15314|hol: weg,e weg,est weg,et weg,st weg,t weg,te weg,ten weg,test weg,tet weg|weg=125
 15315|bi:n,st|gewesen=1|ist:|sei=56|sind:|war=57
 5863|einkaufstuten:
-5864|ubermitt=10
+5864|ubermitt=11
 5865|vorhersagen:
 5866|schwindels:
 5867|montier=2
@@ -5708,7 +5716,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5877|wesentlich=3
 5881|joghurts:
 5882|atomkrafte:,n
-5883|drang=10|gedrangelt=1
+5883|drang=11|gedrangelt=1
 5884|blusen:
 15317|level:n,s
 5885|ansagen:
@@ -5752,14 +5760,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5933|hervorragend=3
 5934|mentale=4
 5935|zimmermadchens:
-5936|davon=26|kam=184|komm=184
+5936|davon=27|kam=184|komm=184
 5938|kaffeemaschinen:
 5939|liedtext=0
 5940|stroh:es,s
 5941|erfindungen:
 5942|racheakt=0
 5943|flust=9|geflustert=1
-5944|an=233|steck=27
+5944|an=234|steck=28
 5945|eidechsen:
 5946|hochsprung=0
 5948|tatverdachtige=19
@@ -5838,7 +5846,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6026|kokosnusse:,n
 6027|herangehensweisen:
 6028|fortgeschritten=3
-6029|aus=175|bl=394
+6029|aus=175|bl=395
 6030|telefonat=0
 6032|angemessen=3
 6033|weg=48|zieh=81|zog=81
@@ -5873,13 +5881,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6067|arrogante=6
 6068|endgultige=4
 6069|debatten:
-6070|an=114|bau=27
+6070|an=114|bau=28
 6071|einerleie=4
 6072|traurigkeiten:
 6073|maxim=185
 11809|vorwand=0
 15327|br=98|gebrochen=1
-15328|beg=228
+15328|beg=229
 6075|hindernisse:,n,s
 6076|fiese=6
 6077|romantiker:n,s
@@ -5891,7 +5899,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6083|tapetenwechsel:n,s
 6084|drogenabhangige=19
 6085|galerien:
-6086|fess=10|gefesselt=1
+6086|fess=11|gefesselt=1
 15330|ends:
 6089|metzger:n,s
 6090|motels:
@@ -5908,19 +5916,19 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6103|pappen:
 15331|bi:n,st|gewesen=1|ist:|sei=56|sind:|war=57
 15332|neujahr=14
-15333|gesprungen=1|spr=154
+15333|gesprungen=1|spr=155
 6105|gewahrsam=5
 6106|stur=3
 6107|schlipse:,n,s
 6109|handflachen:
-6110|an:gezweifelt,gezweifelte,gezweifeltem,gezweifelten,gezweifelter,gezweifeltes,zuzweifeln,zweifel,zweifele,zweifelest,zweifelet,zweifelnd,zweifelst,zweifelt,zweifelte,zweifelten,zweifeltest,zweifeltet,zweifle,zweiflest,zweiflet|zweif=232
+6110|an:gezweifelt,gezweifelte,gezweifeltem,gezweifelten,gezweifelter,gezweifeltes,zuzweifeln,zweifel,zweifele,zweifelest,zweifelet,zweifelnd,zweifelst,zweifelt,zweifelte,zweifelten,zweifeltest,zweifeltet,zweifle,zweiflest,zweiflet|zweif=233
 6111|junggesellen:
 6112|unubersichtlich=3
 6114|gewurze:,n,s
 6116|durchreisen:
 6117|aus=82|fall=31|fiel=31
 6118|astronauten:
-6119|aus=59|setz=160
+6119|aus=59|setz=161
 6120|u-boot=0
 6121|bemerkungen:
 6122|demokratien:
@@ -5929,10 +5937,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6126|verstandnisse:,n,s
 6127|verl=69
 6129|fingerfarben:
-6130|fahr=227|fuhr=227|herum=51
+6130|fahr=228|fuhr=228|herum=52
 6131|fursorgen:
 6132|regier=2
-6133|aus:geloscht,geloschte,geloschtem,geloschten,geloschter,geloschtes,losch,losche,loschend,loschende,loschendem,loschenden,loschender,loschendes,loschest,loschet,loschst,loscht,loschte,loschten,loschtest,loschtet,zuloschen|losch=143
+6133|aus:geloscht,geloschte,geloschtem,geloschten,geloschter,geloschtes,losch,losche,loschend,loschende,loschendem,loschenden,loschender,loschendes,loschest,loschet,loschst,loscht,loschte,loschten,loschtest,loschtet,zuloschen|losch=144
 15336|gekommen=1|kam=13|komm=18
 15337|reservierte=4
 6134|gemacht=1|mach=2
@@ -5943,7 +5951,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6140|startbereite=4
 6141|gelahmte=4
 6142|blickwinkel:n,s
-6143|budd=10|gebuddelt=1
+6143|budd=11|gebuddelt=1
 6144|arrest=0
 6145|betreu=2
 6146|untersch=258
@@ -5966,29 +5974,30 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16146|ruckgaben:
 12363|senkrechte=4
 16219|falschmeldungen:
-12769|ungerade=11
+12769|ungerade=10
 12803|unwetter:n,s
 13036|burste=8|geburstet=1
 16583|getrankekarten:
-13532|selbststandige=11
+13532|selbststandige=10
 16716|foods:
 13718|abonnier=2
 17121|fragebogens:
 14368|verfallsdat=23
 14641|rechteckige=4
 18094|toastbrot=0
-14717|vorletzte=11
+14717|vorletzte=10
 18517|streamingdienst=0
 6163|seinesgleichene=4
 6164|beweismittel:n,s
 6165|gering=3
-6166|ab=144|tr:eib ab,eibe ab,eiben ab,eibest ab,eibet ab,eibst ab,eibt ab,ieb ab,iebe ab,ieben ab,iebest ab,iebet ab,iebst ab,iebt ab
+6166|ab=145|tr:eib ab,eibe ab,eiben ab,eibest ab,eibet ab,eibst ab,eibt ab,ieb ab,iebe ab,ieben ab,iebest ab,iebet ab,iebst ab,iebt ab
 15340|damen:
 6167|milchzahn=0
 15342|verangstigte=4
 6168|aktivier=2
 6170|ubrige=4
 6171|regien:
+19283|abbildungen:
 6172|ab:bestell,bestelle,bestellend,bestellende,bestellendem,bestellenden,bestellender,bestellendes,bestellest,bestellet,bestellst,bestellt,bestellte,bestellten,bestelltest,bestelltet,zubestellen|bestell=15
 6173|ausrustungen:
 6175|titelseiten:
@@ -6014,7 +6023,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6195|erforsch=2
 6196|verl=69
 6198|abreisen:
-6199|gesegelt=1|seg=10
+6199|gesegelt=1|seg=11
 6200|uberteuert=3
 6201|gesang=0
 6202|verschr=60
@@ -6046,20 +6055,20 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6233|kraut=7
 6234|selbstverstandlich=3
 6235|bezahl=2
-15346|gab=13|ge=77|gib=25
-6236|auf=144|tr=346
+15346|gab=13|ge=77|gib=26
+6236|auf=145|tr=346
 6237|ratsel:n,s
 6238|epochen:
 6239|exam=194
 6240|schlau=65
 6241|lebenswichtig=3
-6243|ein=243|fl:ieg ein,iege ein,iegest ein,ieget ein,iegst ein,iegt ein,og ein,oge ein,ogen ein,ogest ein,oget ein,ogst ein,ogt ein
+6243|ein=244|fl:ieg ein,iege ein,iegest ein,ieget ein,iegst ein,iegt ein,og ein,oge ein,ogen ein,ogest ein,oget ein,ogst ein,ogt ein
 6244|schockierte=4
-6246|ein=141|tr:ag ein,age ein,agen ein,agest ein,aget ein,agst ein,agt ein,ug ein,uge ein,ugen ein,ugest ein,uget ein,ugst ein,ugt ein
+6246|ein=142|tr:ag ein,age ein,agen ein,agest ein,aget ein,agst ein,agt ein,ug ein,uge ein,ugen ein,ugest ein,uget ein,ugst ein,ugt ein
 6247|komplexe:,n,s
 6248|kindersichere=4
 6249|badeanzug=0
-6250|heim=115|zahl=366
+6250|heim=115|zahl=367
 6251|durchgang=0
 6252|gegossen=1|giess=47|goss=32
 6253|eilig=3
@@ -6072,7 +6081,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6259|aus:gemalt,gemalte,gemaltem,gemalten,gemalter,gemaltes,mal,male,malend,malende,malendem,malenden,malender,malendes,malest,malet,malst,malt,malte,malten,maltest,maltet,zumalen|mal=21
 6261|an:feuer,feuere,feuerest,feueret,feuernd,feuerst,feuert,feuerte,feuerten,feuertest,feuertet,feure,feurest,feuret,gefeuert,gefeuerte,gefeuertem,gefeuerten,gefeuerter,gefeuertes,zufeuern|feu=120
 6262|kommunistisch=3
-6263|vaku=238
+6263|vaku=239
 6264|erzw=111
 6265|cognacs:
 6266|besessen=3
@@ -6083,13 +6092,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6272|buch=2|gebucht=1
 6273|ger=89
 15349|muttertag=0
-6274|blaue=11|fleck=0
+6274|blaue=10|fleck=0
 6275|begegne=8
 6276|faszinierend=3
 6277|lederjacken:
 6278|tanzerinnen:
 6280|eigentumswohnungen:
-6281|ab=240|br:annte ab,annten ab,anntest ab,anntet ab,enn ab,enne ab,ennen ab,ennest ab,ennet ab,ennst ab,ennt ab,ennte ab,ennten ab,enntest ab,enntet ab
+6281|ab=241|br:annte ab,annten ab,anntest ab,anntet ab,enn ab,enne ab,ennen ab,ennest ab,ennet ab,ennst ab,ennt ab,ennte ab,ennten ab,enntest ab,enntet ab
 6282|schneesturm=0
 6283|eigenschaften:
 15350|bi:n,st|gewesen=1|ist:|sei=56|sind:|war=57
@@ -6105,7 +6114,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6293|kern=0
 6294|schlafmittel:n,s
 6295|pulver:n,s
-6297|aus=312|wechs=395
+6297|aus=312|wechs=396
 6298|genervte=4
 6299|dauern:
 6300|taxifahrer:n,s
@@ -6146,10 +6155,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15355|gespielt=1|spiel=2
 15356|fussbodens:
 6341|grundstuck=0
-6342|entf=155
+6342|entf=156
 6343|chilis:
 15357|hortest=0
-6344|ford:er heraus,ere heraus,erest heraus,eret heraus,ern heraus,erst heraus,ert heraus,erte heraus,erten heraus,ertest heraus,ertet heraus,re heraus,rest heraus,ret heraus|heraus=236
+6344|ford:er heraus,ere heraus,erest heraus,eret heraus,ern heraus,erst heraus,ert heraus,erte heraus,erten heraus,ertest heraus,ertet heraus,re heraus,rest heraus,ret heraus|heraus=237
 6345|falten:
 6347|bewahr=2
 6348|weis=279|wies=279|zu=97
@@ -6184,7 +6193,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6384|sang=75|sing=75|vor:gesungen,gesungene,gesungenem,gesungenen,gesungener,gesungenes,sang,sange,sangen,sangest,sanget,sangst,sangt,sing,singe,singend,singende,singendem,singenden,singender,singendes,singest,singet,singst,singt,zusingen
 6385|meteorit=5
 6387|paranoide=6
-6388|ab=221|heb=22|hob=22|hube=281
+6388|ab=222|heb=22|hob=22|hube=281
 6390|kassetten:
 6392|handschriften:
 6393|derzeitige=4
@@ -6232,7 +6241,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6444|bewohner:n,s
 6445|revanchier=2
 6446|fazit=5
-6447|an:geklagt,geklagte,geklagtem,geklagten,geklagter,geklagtes,klag,klage,klagend,klagende,klagendem,klagenden,klagender,klagendes,klagest,klaget,klagst,klagt,klagte,klagten,klagtest,klagtet,zuklagen|klag=27
+6447|an:geklagt,geklagte,geklagtem,geklagten,geklagter,geklagtes,klag,klage,klagend,klagende,klagendem,klagenden,klagender,klagendes,klagest,klaget,klagst,klagt,klagte,klagten,klagtest,klagtet,zuklagen|klag=28
 6449|beh:alt vor,alte vor,alten vor,altest vor,altet vor,altst vor,ielt vor,ielte vor,ielten vor,ieltest vor,ieltet vor|vor:behalt,behalte,behaltend,behaltende,behaltendem,behaltenden,behaltender,behaltendes,behaltest,behaltet,behaltst,behielt,behielte,behielten,behieltest,behieltet,zubehalten
 6450|zahnpasten:
 6452|steif=3
@@ -6240,12 +6249,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6455|gemacht=1|mach=2
 6456|rentier=0
 6458|picknick=5
-15362|offentliche=11|toiletten:
+15362|offentliche=10|toiletten:
 15363|prioritaten:
 15364|arztliche=4
 6460|gespielt=1|spiel=2
 6461|finanzier=2
-6462|genommen=1|nahm=13|nehm=30|nimm=25
+6462|genommen=1|nahm=13|nehm=30|nimm=26
 6463|platte=6
 15365|zerstorungen:
 6464|generator:en,s
@@ -6254,7 +6263,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6467|ausgebrannte=4
 6468|an=80|st:and an,ande an,anden an,andest an,andet an,eh an,ehe an,ehen an,ehest an,ehet an,ehst an,eht an,unde an,unden an,undest an,undet an
 6469|kartell=5
-6470|auf=236|ford=121
+6470|auf=237|ford=121
 6471|ab=97|weis=73|wies=73
 6472|muttersprachen:
 6473|dunste=8|gedunstet=1
@@ -6296,7 +6305,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6509|zerdruck=2
 6510|geleckt=1|leck=2
 6511|verwaltungen:
-6512|ab=237|arbeite=76
+6512|ab=238|arbeite=76
 6513|getrostet=1|troste=8
 6514|hauptrollen:
 6516|flugsteig=0
@@ -6306,7 +6315,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6521|zeitliche=4
 6523|verwirrungen:
 6524|verschluck=2
-6526|nahm: wahr,e wahr,en wahr,est wahr,et wahr,st wahr,t wahr|nehm:e wahr,en wahr,est wahr,et wahr,t wahr|nimm: wahr,st wahr,t wahr|wahr=54
+6526|nahm: wahr,e wahr,en wahr,est wahr,et wahr,st wahr,t wahr|nehm:e wahr,en wahr,est wahr,et wahr,t wahr|nimm: wahr,st wahr,t wahr|wahr=51
 6527|gehabt=1|ha=38
 6528|benachrichtig=2
 6529|robben:
@@ -6320,14 +6329,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6538|film=0
 6539|glatzen:
 6540|zahnspangen:
-6541|ab=230|melde=76
+6541|ab=231|melde=76
 6542|verbot=0
-6543|gab=13|ge=77|gib=25
+6543|gab=13|ge=77|gib=26
 6544|beileid=14
 6545|profitier=2
 6546|wandel:n,s
 6547|beug=88|vor:beug,beuge,beugend,beugende,beugendem,beugenden,beugender,beugendes,beugest,beuget,beugst,beugt,beugte,beugten,beugtest,beugtet,gebeugt,gebeugte,gebeugtem,gebeugten,gebeugter,gebeugtes,zubeugen
-6551|vern=212
+6551|vern=213
 6554|unfahig=3
 6555|faktor:en,s
 6556|zeugenstand=14
@@ -6340,7 +6349,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6563|bezaubernd=3
 6564|enth:alt vor,alte vor,alten vor,altest vor,altet vor,altst vor,ielt vor,ielte vor,ielten vor,ieltest vor,ieltet vor|vor:enthalt,enthalte,enthaltend,enthaltende,enthaltendem,enthaltenden,enthaltender,enthaltendes,enthaltest,enthaltet,enthaltst,enthielt,enthielte,enthielten,enthieltest,enthieltet,zuenthalten
 6567|verkn=113
-6568|gelbe=11|karten:
+6568|gelbe=10|karten:
 6569|ford=9|gefordert=1
 6570|memoire:
 6571|lebensversicherungen:
@@ -6350,13 +6359,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6575|archiv=5
 6576|tafeln:
 6577|aus:diskutier,diskutiere,diskutierend,diskutierende,diskutierendem,diskutierenden,diskutierender,diskutierendes,diskutierest,diskutieret,diskutierst,diskutiert,diskutierte,diskutierten,diskutiertest,diskutiertet,zudiskutieren|diskutier=21
-6578|szenari=396
-6579|ein=54|nahm=61|nehm=200|nimm=251
+6578|szenari=397
+6579|ein=51|nahm=61|nehm=201|nimm=251
 6580|endstationen:
-6581|gemangelt=1|mang=10
+6581|gemangelt=1|mang=11
 6582|entfernte=6
 6583|geschlupft=1|schlupf=2
-6584|gewollt=1|will:,st|woll=146
+6584|gewollt=1|will:,st|woll=147
 6585|softwares:
 6586|gewarmt=1|warm=2
 6587|uralte=4
@@ -6385,9 +6394,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6610|kardinal=5
 6611|beckens:
 6612|sportlich=3
-6614|vordere=11
+6614|vordere=10
 6615|potenzial=5
-15371|aus=50|gab=31|geb=148|gib=149
+15371|aus=50|gab=31|geb=149|gib=150
 6617|alligator:en,s
 6618|schluchte:,n
 6619|respektable=4
@@ -6403,13 +6412,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 928|unsereinse=4
 1168|bestzeiten:
 2001|leutnant=5
-2193|ab:feuer,feuere,feuerest,feueret,feuernd,feuerst,feuert,feuerte,feuerten,feuertest,feuertet,feure,feurest,feuret,gefeuert,gefeuerte,gefeuertem,gefeuerten,gefeuerter,gefeuertes,zufeuern|feu=164
+2193|ab:feuer,feuere,feuerest,feueret,feuernd,feuerst,feuert,feuerte,feuerten,feuertest,feuertet,feure,feurest,feuret,gefeuert,gefeuerte,gefeuertem,gefeuerten,gefeuerter,gefeuertes,zufeuern|feu=165
 2296|stuckzahlen:
 2435|naturbelassen=3
 2638|sachlagen:
 2874|veralb=9
 2946|sterbliche=4
-3078|fl:ieg mit,iege mit,iegest mit,ieget mit,iegst mit,iegt mit,og mit,oge mit,ogen mit,ogest mit,oget mit,ogst mit,ogt mit|mit=243
+3078|fl:ieg mit,iege mit,iegest mit,ieget mit,iegst mit,iegt mit,og mit,oge mit,ogen mit,ogest mit,oget mit,ogst mit,ogt mit|mit=244
 3128|gerade=80|st:and gerade,ande gerade,anden gerade,andest gerade,andet gerade,eh gerade,ehe gerade,ehest gerade,ehet gerade,ehst gerade,eht gerade,unde gerade,unden gerade,undest gerade,undet gerade
 3193|gentlem:ans,en
 3268|dreh=0
@@ -6417,16 +6426,16 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3318|hieb=0
 12682|gehagelt=1|hag=122
 16339|schneeball=0
-16365|an=390|gewohn=85
+16365|an=391|gewohn=85
 12890|airbags:
-16474|altbau=244
+16474|altbau=195
 13081|bluthochdruck=14
 13171|teebeutel:n,s
 13255|diktat=0
 13325|bagger:n,s
 13560|druckerpatronen:
 16741|klebstoff=0
-16794|neubau=244
+16794|neubau=195
 16810|abflughallen:
 16868|reinigungskrafte:,n
 16878|festanstellungen:
@@ -6442,6 +6451,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14470|magen-darm-grippen:
 17717|naturjoghurts:
 17772|brotscheiben:
+19284|spannungen:
 14566|lastschriften:
 18058|waschpulver:n,s
 14821|adapter:n,s
@@ -6457,7 +6467,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6629|wenden:
 6630|kuriose=6
 6631|spurensicherungen:
-6632|netzwerk=0|soziale=11
+6632|netzwerk=0|soziale=10
 6633|vaterunser:n,s
 6634|sektor:en,s
 6635|drogenhandler:n,s
@@ -6468,27 +6478,27 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6639|gehorlose=19
 6640|geschlichtet=1|schlichte=8
 6641|magere=4
-6642|auf=137|schn:eide auf,eiden auf,eidest auf,eidet auf,itt auf,itte auf,itten auf,ittest auf,ittet auf
+6642|auf=138|schn:eide auf,eiden auf,eidest auf,eidet auf,itt auf,itte auf,itten auf,ittest auf,ittet auf
 6643|verwandte=6
 6644|mist:es,s
 6645|minderjahrige=4
 6646|entw=116
 15376|gelegt=1|leg=2
 6647|dampf=2|gedampft=1
-6648|sah=75|seh=225|sieh=283|vor=172
+6648|sah=75|seh=226|sieh=283|vor=172
 6649|inwieweite=4
 6650|gesichtspunkt=0
 6651|burschen:
 6652|wahrscheinlichkeiten:
 6653|rang=0
-6654|kehr=95|um=365
+6654|kehr=95|um=366
 6655|mechanismen:
 6656|juristische=4
 6657|korridor=5
 6658|killer:n,s
 6659|sudpol=0
 6660|gerichtssa=110
-6661|auf=199|fang=43|fing=43
+6661|auf=200|fang=43|fing=43
 6662|beeren:
 6663|griechisch=3
 6664|gefuhlvoll=3
@@ -6505,15 +6515,15 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6673|panther:n,s
 6674|verfahrens:
 6675|verfassungen:
-6676|br:ach durch,ache durch,achen durch,achest durch,achet durch,achst durch,acht durch,eche durch,echest durch,echet durch,echt durch,ich durch,ichst durch,icht durch|durch=139
+6676|br:ach durch,ache durch,achen durch,achest durch,achet durch,achst durch,acht durch,eche durch,echest durch,echet durch,echt durch,ich durch,ichst durch,icht durch|durch=140
 6677|zahltag=0
 6678|kriminelle=19
 6679|ger:at hinein,ate hinein,atest hinein,atet hinein,atst hinein,iet hinein,iete hinein,ieten hinein,ietest hinein,ietet hinein|hinein:gerat,gerate,geratend,geratende,geratendem,geratenden,geratender,geratendes,geratest,geratet,geratst,geriet,geriete,gerieten,gerietest,gerietet,zugeraten
 6680|ab=67|lauf=22|lief=22
-15385|aus=59|setz=160
+15385|aus=59|setz=161
 6681|stell=95|um=40
 6682|dinosaurier:n,s
-6683|belach=10
+6683|belach=11
 6684|missverst=44
 6685|zuversichten:
 6686|tierlieb=3
@@ -6522,9 +6532,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6688|evolutionen:
 6692|zerbrechlich=3
 6693|anrufbeantworter:n,s
-6694|ein=136|fuhr=91
+6694|ein=137|fuhr=91
 6695|waffeln:
-6696|bew=231
+6696|bew=232
 6697|gehaltserhohungen:
 6698|schuljahr=0
 6699|gespielt=1|spiel=2
@@ -6622,7 +6632,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6803|riegel:n,s
 6804|internetadressen:
 6805|haltungen:
-6806|herum=218|reis: herum,e herum,est herum,et herum,t herum,te herum,ten herum,test herum,tet herum
+6806|herum=219|reis: herum,e herum,est herum,et herum,t herum,te herum,ten herum,test herum,tet herum
 6807|schlangengift=0
 6808|massaker:n,s
 6809|erfass=12
@@ -6664,15 +6674,15 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6852|abwesenheiten:
 6853|geniest=1|nies=12
 6854|huf=0
-6855|suspendienier=381
-6857|missf=155
+6855|suspendienier=382
+6857|missf=156
 6858|akkord=0
 6860|gramm=5
 6862|olivenol=0
 6863|kategorien:
 6864|druck=2|gedruckt=1
 6865|punsch=0
-15393|gesprungen=1|spr=154
+15393|gesprungen=1|spr=155
 6866|bischof=5
 6867|wimpern:
 6868|schraubenzieher:n,s
@@ -6680,7 +6690,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6870|versau=2
 6871|eisbaren:
 6872|kletterns:
-6873|kam=229|komm: los,e los,est los,et los,st los,t los|los=26
+6873|kam=230|komm: los,e los,est los,et los,st los,t los|los=27
 6874|an=294|pack=85
 6875|stoppschild=55
 6876|geschminkt=1|schmink=2
@@ -6694,7 +6704,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6886|forellen:
 6887|beitrag=0
 6888|rucktritt=0
-6889|aus=141|tr:ag aus,age aus,agen aus,agest aus,aget aus,agst aus,agt aus,ug aus,uge aus,ugen aus,ugest aus,uget aus,ugst aus,ugt aus
+6889|aus=142|tr:ag aus,age aus,agen aus,agest aus,aget aus,agst aus,agt aus,ug aus,uge aus,ugen aus,ugest aus,uget aus,ugst aus,ugt aus
 6890|kriminell=3
 6891|prachtvoll=3
 6892|verpflichtungen:
@@ -6728,7 +6738,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6920|gipse:,n,s
 6921|eroffne=8
 6922|augenlid=55
-6923|an:gelockt,gelockte,gelocktem,gelockten,gelockter,gelocktes,lock,locke,lockend,lockende,lockendem,lockenden,lockender,lockendes,lockest,locket,lockst,lockt,lockte,lockten,locktest,locktet,zulocken|lock=27
+6923|an:gelockt,gelockte,gelocktem,gelockten,gelockter,gelocktes,lock,locke,lockend,lockende,lockendem,lockenden,lockender,lockendes,lockest,locket,lockst,lockt,lockte,lockten,locktest,locktet,zulocken|lock=28
 6924|bisherige=4
 15396|best=323
 6925|ehrgeizig=3
@@ -6755,7 +6765,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6948|mienen:
 6949|erton=2
 6950|statuen:
-6952|dram=52
+6952|dram=53
 6953|gruselig=3
 6954|instruktionen:
 6955|erstatte=8
@@ -6813,7 +6823,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7019|unnotig=3
 7022|rundreisen:
 7023|durchfall=0
-7024|auf=220|full=17
+7024|auf=221|full=17
 7025|schaukeln:
 7027|spitze=6
 7028|hacker:n,s
@@ -6823,10 +6833,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7032|pfutzen:
 7034|physische=4
 7035|kommerziell=3
-7037|lauf=234|lief=234|unter=67
+7037|lauf=235|lief=235|unter=67
 7038|saugling=5
 7039|ablehnungen:
-7040|aus=397|mass=145|mess:e aus,est aus,et aus,t aus|miss: aus,t aus
+7040|aus=398|mass=146|mess:e aus,est aus,et aus,t aus|miss: aus,t aus
 7041|fassaden:
 7042|schurzen:
 7043|sagenhafte=6
@@ -6857,7 +6867,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7070|kombinationen:
 7071|verlock=2
 7072|arrangements:
-7073|fahr: ruckwarts,e ruckwarts,est ruckwarts,et ruckwarts,st ruckwarts,t ruckwarts|fuhr: ruckwarts,e ruckwarts,en ruckwarts,est ruckwarts,et ruckwarts,st ruckwarts,t ruckwarts|ruckwarts=51
+7073|fahr: ruckwarts,e ruckwarts,est ruckwarts,et ruckwarts,st ruckwarts,t ruckwarts|fuhr: ruckwarts,e ruckwarts,en ruckwarts,est ruckwarts,et ruckwarts,st ruckwarts,t ruckwarts|ruckwarts=52
 7075|banditen:
 7076|armselig=3
 7077|gehetzt=1|hetz=12
@@ -6872,12 +6882,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7088|koffeins:
 7090|computermause:,n
 7091|dumpfe=6
-7092|an:visier,visiere,visierend,visierende,visierendem,visierenden,visierender,visierendes,visierest,visieret,visierst,visiert,visierte,visierten,visiertest,visiertet,zuvisieren|visier=27
+7092|an:visier,visiere,visierend,visierende,visierendem,visierenden,visierender,visierendes,visierest,visieret,visierst,visiert,visierte,visierten,visiertest,visiertet,zuvisieren|visier=28
 7093|ventilator:en,s
 7094|mitgefuhl=14
 7095|rubin=5
 7096|risse:,n,s
-7097|genommen=1|nahm=13|nehm=30|nimm=25
+7097|genommen=1|nahm=13|nehm=30|nimm=26
 7098|terminkalender:n,s
 7099|ruck=315|zusammen:geruckt,geruckte,gerucktem,geruckten,geruckter,gerucktes,ruck,rucke,ruckend,ruckende,ruckendem,ruckenden,ruckender,ruckendes,ruckest,rucket,ruckst,ruckt,ruckte,ruckten,rucktest,rucktet,zurucken
 3174|kommandeur=5
@@ -6888,7 +6898,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3385|heroins:
 3539|schmerzvoll=3
 13662|selbstbedienungskassen:
-16801|fahr=398|fuhr=398|schwarz=51
+16801|fahr=399|fuhr=399|schwarz=52
 16811|online-datings:
 16831|gestaltungen:
 13780|zollkontrollen:
@@ -6896,7 +6906,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17008|buromaterial=167
 17037|fertiggericht=0
 17142|schulbuch=7
-17206|gewechselt=1|wechs=10
+19285|schutzbrillen:
+17206|gewechselt=1|wechs=11
 14315|anspitzer:n,s
 14346|tippfehler:n,s
 17789|fachkrafte:,n
@@ -6905,8 +6916,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18179|arbeitslosenquoten:
 14727|lesezeichens:
 18822|milliliter:n,s
-19014|entkoffeinierte=11|kaffees:
-19206|schulen:|weiterfuhrende=11
+19014|entkoffeinierte=10|kaffees:
+19206|schulen:|weiterfuhrende=10
 7100|an=128|st:eig an,eige an,eigen an,eigest an,eiget an,eigst an,eigt an,ieg an,iege an,iegen an,iegest an,ieget an,iegst an,iegt an
 7101|berufserfahrungen:
 7102|signalisier=2
@@ -6925,17 +6936,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7120|ergatt=9
 7121|zertifikat=0
 7122|kalbfleisch=14
-7123|schimpfwort=28
+7123|schimpfwort=25
 7124|kommunisten:
 7125|aschenbecher:n,s
 7126|anziehend=3
 7128|gleichwohle=4
-7129|aus=144|tr=394
+7129|aus=145|tr=395
 7131|gerudert=1|rud=9
 7132|menschenleere=4
 7133|seminar=5
 7134|deck=174|zu=306
-7135|vergamm=10
+7135|vergamm=11
 7136|individu=23
 7137|gehabt=1|ha=38
 7138|gestein=0
@@ -6960,9 +6971,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7160|ritt=0
 7161|wahrsager:n,s
 7162|wirbelsaulen:
-7163|geschummelt=1|schumm=10
+7163|geschummelt=1|schumm=11
 7164|kalorien:
-7165|br:ach ein,ache ein,achen ein,achest ein,achet ein,achst ein,acht ein,eche ein,echen ein,echest ein,echet ein,echt ein,ich ein,ichst ein,icht ein|ein=139
+7165|br:ach ein,ache ein,achen ein,achest ein,achet ein,achst ein,acht ein,eche ein,echen ein,echest ein,echet ein,echt ein,ich ein,ichst ein,icht ein|ein=140
 7166|araber:n,s
 7167|effektiv=3
 7169|annahmen:
@@ -6971,7 +6982,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7172|vernein=2
 7173|blitz=12|geblitzt=1
 7174|fliegen:
-7175|bef=155
+7175|bef=156
 7176|unendliche=4
 7177|ermudend=3
 7178|geneigt=1|neig=2
@@ -6986,7 +6997,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7188|tintenfisch=0
 7189|ruhrei=55
 7190|ein:geschritten,geschrittene,geschrittenem,geschrittenen,geschrittener,geschrittenes,schreite,schreitend,schreitende,schreitendem,schreitenden,schreitender,schreitendes,schreitest,schreitet,schritt,schritte,schritten,schrittest,schrittet,zuschreiten|schr:eite ein,eiten ein,eitest ein,eitet ein,itt ein,itte ein,itten ein,ittest ein,ittet ein
-7191|dokument=0|historische=11
+7191|dokument=0|historische=10
 7192|kloster:n,s
 7193|freundlichkeiten:
 7194|zuversichtlich=3
@@ -6996,7 +7007,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7199|gesichtscreme:n,s
 7200|wechselstuben:
 7201|schild=7
-7202|halt: stand,e stand,en stand,est stand,et stand,st stand|hielt: stand,e stand,en stand,est stand,et stand|stand=53
+7202|halt: stand,e stand,en stand,est stand,et stand,st stand|hielt: stand,e stand,en stand,est stand,et stand|stand=54
 7203|schreck=0
 7204|ge=36|ging=13
 7205|gleichgewicht=0
@@ -7037,7 +7048,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7248|rucksitze:,n,s
 7249|panikattacken:
 7250|pubs:
-7251|ukrain=196
+7251|ukrain=197
 7252|gruben:
 7253|tatigkeiten:
 7254|terroristisch=3
@@ -7060,8 +7071,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7274|poeten:
 7275|vorrang:es,s
 7276|speisen:
-7277|hinzu=26|kam=385|komm=385
-7278|kam=129|komm=351|weiter=26
+7277|hinzu=27|kam=386|komm=386
+7278|kam=129|komm=351|weiter=27
 7279|algen:
 7280|bewertungen:
 7283|anlagen:
@@ -7079,7 +7090,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7295|nagelscheren:
 7296|frikadellen:
 7299|buck=2|gebuckt=1
-7300|fall: rein,e rein,est rein,et rein,st rein,t rein|fiel=207|rein=82
+7300|fall: rein,e rein,est rein,et rein,st rein,t rein|fiel=208|rein=82
 7301|ski=170
 7302|krucken:
 7303|festungen:
@@ -7097,9 +7108,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7316|parlament=0
 7317|cappuccinos:
 7318|lastig=3
-7319|ein:eingeschuchtert,schuchter,schuchtere,schuchterest,schuchteret,schuchternd,schuchterst,schuchtert,schuchterte,schuchterten,schuchtertest,schuchtertet,schuchtre,schuchtrest,schuchtret,zuschuchtern|schucht=195
+7319|ein:eingeschuchtert,schuchter,schuchtere,schuchterest,schuchteret,schuchternd,schuchterst,schuchtert,schuchterte,schuchterten,schuchtertest,schuchtertet,schuchtre,schuchtrest,schuchtret,zuschuchtern|schucht=196
 7320|block=2|geblockt=1
-7321|ein=236|ford:er ein,ere ein,erest ein,eret ein,ernd ein,erst ein,ert ein,erte ein,erten ein,ertest ein,ertet ein,re ein,rest ein,ret ein
+7321|ein=237|ford:er ein,ere ein,erest ein,eret ein,ernd ein,erst ein,ert ein,erte ein,erten ein,ertest ein,ertet ein,re ein,rest ein,ret ein
 7322|geschockt=1|schock=2
 7323|flotte=6
 7324|belastigungen:
@@ -7116,13 +7127,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7337|studentenwohnheim=0
 7338|ein:geparkt,geparkte,geparktem,geparkten,geparkter,geparktes,park,parke,parkend,parkende,parkendem,parkenden,parkender,parkendes,parkest,parket,parkst,parkt,parkte,parkten,parktest,parktet,zuparken|park=91
 7339|kapellen:
-7340|bei:gewohnt,gewohnte,gewohntem,gewohnten,gewohnter,gewohntes,wohn,wohne,wohnend,wohnende,wohnendem,wohnenden,wohnender,wohnendes,wohnest,wohnet,wohnst,wohnt,wohnte,wohnten,wohntest,wohntet,zuwohnen|wohn=399
+7340|bei:gewohnt,gewohnte,gewohntem,gewohnten,gewohnter,gewohntes,wohn,wohne,wohnend,wohnende,wohnendem,wohnenden,wohnender,wohnendes,wohnest,wohnet,wohnst,wohnt,wohnte,wohnten,wohntest,wohntet,zuwohnen|wohn=400
 7341|ersatzschlussel:n,s
 7342|geschwur=0
 7343|schacht=0
 7344|relevante=6
-7345|hin=54|nahm=86|nehm=288|nimm=289
-7346|an=226|wandte=127|wend: an,e an,en an,est an,et an,ete an,eten an,etest an,etet an
+7345|hin=51|nahm=86|nehm=288|nimm=289
+7346|an=227|wandte=127|wend: an,e an,en an,est an,et an,ete an,eten an,etest an,etet an
 7347|schokoladentorten:
 7348|ausgeruhte=4
 7349|intensivstationen:
@@ -7165,7 +7176,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7395|durchgeknallte=6
 7396|lassig=3
 7397|angstlich=3
-7398|intelligenzen:|kunstliche=11
+7398|intelligenzen:|kunstliche=10
 7399|uberrede=8
 7400|hotlines:
 7401|ehrenhafte=6
@@ -7190,12 +7201,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7420|verschwiegene=4
 7421|leg: nieder,e nieder,en nieder,est nieder,et nieder,st nieder,t nieder,te nieder,ten nieder,test nieder,tet nieder|nieder=37
 7422|demutig=3
-7423|past=52
+7423|past=53
 7424|vorurteil=5
-7425|leg=222|zuruck=37
+7425|leg=223|zuruck=37
 7426|bademantel:n,s
 7427|bratwurste:,n
-7428|geschmunzelt=1|schmunz=10
+7428|geschmunzelt=1|schmunz=11
 7429|geheult=1|heul=2
 7430|betrachte=8
 7431|bankangestellte=19
@@ -7224,9 +7235,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7460|lahmungen:
 7461|grossherzig=3
 7462|reflektier=2
-7463|an=390|gewohn=85
+7463|an=391|gewohn=85
 7464|butler:n,s
-7465|belegte=11|brot=0
+7465|belegte=10|brot=0
 7466|stapel:n,s
 7467|objektive=4
 7468|an:genahert,genaherte,genahertem,genaherten,genaherter,genahertes,naher,nahere,naherest,naheret,nahernd,naherst,nahert,naherte,naherten,nahertest,nahertet,nahre,nahrest,nahret,zunahern|nah=120
@@ -7235,8 +7246,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7471|siegel:n,s
 7472|schneider:n,s
 7473|massband=7
-7474|leg=239|zusammen=37
-7475|ab=400|statte=76
+7474|leg=240|zusammen=37
+7475|ab=401|statte=76
 7476|verschlossen=3
 7477|bereit=40|stell: bereit,e bereit,en bereit,est bereit,et bereit,st bereit,t bereit,te bereit,ten bereit,test bereit,tet bereit
 7478|vierteljahr=0
@@ -7252,13 +7263,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7490|likor=5
 7491|prarien:
 7492|waldbrand=0
-7493|glaubige=11
+7493|glaubige=10
 7496|unverletzte=4
 7497|gummistiefel:n,s
 7498|kaufpreise:,n,s
 7499|erstell=2
 7500|brennend=3
-7501|gemogelt=1|mog=10
+7501|gemogelt=1|mog=11
 7502|agenden:
 7503|durchblick=0
 7504|umfragen:
@@ -7275,7 +7286,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7516|kanzler:n,s
 7517|dimensionen:
 7518|uberd=356
-7519|zerschn=152
+7519|zerschn=153
 7520|schaffner:n,s
 7521|konditoreien:
 7522|abgeordnete=19
@@ -7305,7 +7316,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7547|schwellungen:
 7548|zusagen:
 7549|salben:
-7550|stimm: uberein,e uberein,en uberein,est uberein,et uberein,st uberein,t uberein,te uberein,ten uberein,test uberein,tet uberein|uberein=205
+7550|stimm: uberein,e uberein,en uberein,est uberein,et uberein,st uberein,t uberein,te uberein,ten uberein,test uberein,tet uberein|uberein=206
 7552|irrtum=7
 7553|lautlose=4
 7554|eiswurfel:n,s
@@ -7340,7 +7351,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7586|kabinett=5
 7587|vorfahrten:
 7589|profilbild=7
-7590|nach=219|sass=140|sitz=140
+7590|nach=220|sass=141|sitz=141
 7591|nieder=84|schl:ag nieder,age nieder,agen nieder,agest nieder,aget nieder,agst nieder,agt nieder,ug nieder,uge nieder,ugen nieder,ugest nieder,uget nieder,ugst nieder,ugt nieder
 7592|einklang=0
 7593|ein=59|setz=118
@@ -7356,6 +7367,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3171|blackboxes:
 3304|garden:
 3335|lebenszeichens:
+19286|kuhlungen:
 3360|richtungsanderungen:
 3545|obduktionen:
 3656|tatenlose=4
@@ -7403,12 +7415,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7606|arabische=4
 7607|gitter:n,s
 7608|kopftuch=7
-7610|rechne=362|um=188
+7610|rechne=363|um=188
 7611|trau=66|zu:getraut,getraute,getrautem,getrauten,getrauter,getrautes,trau,traue,trauend,trauende,trauendem,trauenden,trauender,trauendes,trauest,trauet,traust,traut,traute,trauten,trautest,trautet,zutrauen
 7612|genres:
 7613|trauungen:
 7614|waschekorb=0
-7616|genommen=1|nahm=13|nehm=30|nimm=25
+7616|genommen=1|nahm=13|nehm=30|nimm=26
 7617|lebensnotwendige=4
 7618|poesien:
 7619|schimpansen:
@@ -7424,7 +7436,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7630|generalproben:
 7631|gins:
 7633|herzlich=3
-7634|kam: klar,e klar,en klar,est klar,et klar,st klar,t klar|klar=26|komm: klar,e klar,en klar,est klar,et klar,st klar,t klar
+7634|kam: klar,e klar,en klar,est klar,et klar,st klar,t klar|klar=27|komm: klar,e klar,en klar,est klar,et klar,st klar,t klar
 7635|dokumentarfilm=0
 7636|formeln:
 7637|verborgen=3
@@ -7446,14 +7458,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7657|putzfrauen:
 7658|an=97|weis=304|wies=304
 7659|best=323
-7660|br:ach zusammen,ache zusammen,achen zusammen,achest zusammen,achet zusammen,achst zusammen,acht zusammen,eche zusammen,echen zusammen,echest zusammen,echet zusammen,echt zusammen,ich zusammen,ichst zusammen,icht zusammen|zusammen=139
+7660|br:ach zusammen,ache zusammen,achen zusammen,achest zusammen,achet zusammen,achst zusammen,acht zusammen,eche zusammen,echen zusammen,echest zusammen,echet zusammen,echt zusammen,ich zusammen,ichst zusammen,icht zusammen|zusammen=140
 7662|zahnseiden:
 7663|reaktor:en,s
 7664|waschereien:
 7665|abzug=0
-7666|kaff=28
-7667|gestreichelt=1|streich=10
-7669|verapp=10
+7666|kaff=25
+7667|gestreichelt=1|streich=11
+7669|verapp=11
 7671|hochzeitsreisen:
 7672|verplapp=9
 7673|aal=0
@@ -7470,7 +7482,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7685|unmittelbar=3
 7686|wiedergut:gemacht,gemachte,gemachtem,gemachten,gemachter,gemachtes,machend,machende,machendem,machenden,machender,machendes,zumachen
 7687|mach=102|nach=46
-7689|verdopp=10
+7689|verdopp=11
 7691|altpapier=0
 7692|kotelett=5
 7693|wanduhren:
@@ -7493,7 +7505,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7717|qualifizierte=4
 7718|kulturell=3
 7719|wutanfall=0
-7720|ab=151|rief=22|ruf=22
+7720|ab=152|rief=22|ruf=22
 7721|erbarm=2
 7722|verkleidete=4
 7723|gegenseitige=4
@@ -7502,10 +7514,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7726|paraden:
 7727|giganten:
 7728|hecken:
-7729|getroffen=1|tr=197
+7729|getroffen=1|tr=198
 7731|beurteilungen:
 7732|hausmeister:n,s
-7733|aus=93|schr=394
+7733|aus=93|schr=395
 7734|chronisch=3
 7735|warter:n,s
 7736|an:bete,betend,betende,betendem,betenden,betender,betendes,betest,betet,betete,beteten,betetest,betetet,gebetet,gebetete,gebetetem,gebeteten,gebeteter,gebetetes,zubeten|bete=64
@@ -7532,13 +7544,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7759|kannen:
 7761|jasmin=5
 7762|defekt=0
-7764|pack=239|zusammen=294
+7764|pack=240|zusammen=294
 7766|elfen:
 7768|wahler:n,s
 7770|ingwer:n,s
 7771|haarbursten:
 7772|verbesserungen:
-7773|an:geschnallt,geschnallte,geschnalltem,geschnallten,geschnallter,geschnalltes,schnall,schnalle,schnallend,schnallende,schnallendem,schnallenden,schnallender,schnallendes,schnallest,schnallet,schnallst,schnallt,schnallte,schnallten,schnalltest,schnalltet,zuschnallen|schnall=27
+7773|an:geschnallt,geschnallte,geschnalltem,geschnallten,geschnallter,geschnalltes,schnall,schnalle,schnallend,schnallende,schnallendem,schnallenden,schnallender,schnallendes,schnallest,schnallet,schnallst,schnallt,schnallte,schnallten,schnalltest,schnalltet,zuschnallen|schnall=28
 7774|alarmier=2
 7775|perspektiven:
 7777|konvertier=2
@@ -7548,7 +7560,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7783|sah=81|seh:e weg,est weg,et weg,t weg|sieh: weg,e weg,st weg,t weg|weg=87
 7784|schaue: weg,n weg,st weg,t weg,te weg,ten weg,test weg,tet weg|weg:geschaut,geschaute,geschautem,geschauten,geschauter,geschautes,schaue,schauend,schauende,schauendem,schauenden,schauender,schauendes,schauest,schauet,schauete,schaueten,schauetest,schauetet,zuschauen
 7787|entsag=2
-7788|klassische=11|musiken:
+7788|klassische=10|musiken:
 7789|trost=14
 7791|mikros:
 7792|nachhilfen:
@@ -7588,10 +7600,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7831|romanzen:
 7832|nachtliche=4
 7833|fabrikarbeiter:n,s
-7835|gehandelt=1|hand=10
+7835|gehandelt=1|hand=11
 7836|widerspr=107
 7837|lasagnen:
-7838|regens:|saure=11
+7838|regens:|saure=10
 7839|blamier=2
 7840|geschlechtsorgan=35
 7841|verwitwete=4
@@ -7605,11 +7617,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7853|pferdeschwanze:,n,s
 7854|wasserwaagen:
 7855|gesturmt=1|sturm=2
-7856|marmelade=11
+7856|marmelade=10
 7857|filmmusiken:
 7858|ruins:
 7859|abwesend=3
-7860|auf=151|rief=43|ruf=43
+7860|auf=152|rief=43|ruf=43
 7861|ausverkauf=0
 7863|ein:gewickelt,gewickelte,gewickeltem,gewickelten,gewickelter,gewickeltes,wickel,wickele,wickelest,wickelet,wickelnd,wickelst,wickelt,wickelte,wickelten,wickeltest,wickeltet,wickle,wicklest,wicklet,zuwickeln|wick:el ein,ele ein,elest ein,elet ein,eln ein,elst ein,elt ein,elte ein,elten ein,eltest ein,eltet ein,le ein,lest ein,let ein
 7864|milchshakes:
@@ -7618,10 +7630,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7868|brautjungfern:
 7869|floten:
 7870|friseursalons:
-7871|aus=235|teil=21
+7871|aus=236|teil=21
 7872|gelenk=0
 7873|faszinier=2
 7875|herzlose=6
+19287|datensatze:,n,s
 7876|ordner:n,s
 7877|gestraft=1|straf=2
 7878|durch=87|sah=72|seh:e durch,en durch,est durch,et durch,t durch|sieh: durch,e durch,st durch,t durch
@@ -7633,7 +7646,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7884|tulpen:
 7885|kandidier=2
 7886|ab:geschirmt,geschirmte,geschirmtem,geschirmten,geschirmter,geschirmtes,schirm,schirme,schirmend,schirmende,schirmendem,schirmenden,schirmender,schirmendes,schirmest,schirmet,schirmst,schirmt,schirmte,schirmten,schirmtest,schirmtet,zuschirmen|schirm=15
-15402|ubern=212
+15402|ubern=213
 15403|gesucht=1|such=2
 7888|unternehmer:n,s
 15404|sechste=45
@@ -7657,7 +7670,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7908|intakte=6
 7909|mittelmeer=0
 7910|schikanier=2
-7911|full=246|nach=220
+7911|full=246|nach=221
 7913|eingebildet=3
 7914|rohstoff=0
 15407|schranken:
@@ -7678,7 +7691,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7928|polizistinnen:
 7929|antennen:
 7932|gastgeberinnen:
-7933|gewickelt=1|wick=10
+7933|gewickelt=1|wick=11
 7934|kapuzenpullis:
 7935|arg=39
 7936|verwerte=8
@@ -7697,7 +7710,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15409|bi:n,st|gewesen=1|ist:|sei=56|sind:|war=57
 7951|gleichmassig=3
 7952|hauptfach=7
-7953|gesponnen=1|sp=206
+7953|gesponnen=1|sp=207
 7954|gekammt=1|kamm=2
 7955|gipfel:n,s
 7956|gepustet=1|puste=8
@@ -7709,7 +7722,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7961|patentanten:
 7962|posen:
 7963|fakultaten:
-7964|band=379|binde=384|ein=241
+7964|band=380|binde=385|ein=242
 7966|gelehrt=1|lehr=2
 7967|spontan=3
 7968|krahen:
@@ -7735,12 +7748,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 7992|getauscht=1|tausch=2
 7993|telefonzellen:
 15412|sagen:
-7994|heim=177|such=366
+7994|heim=177|such=367
 7996|verwehr=2
 7998|schulhof=0
-7999|entr=206
+7999|entr=207
 8000|atme: durch,n durch,st durch,t durch,te durch,ten durch,test durch,tet durch|durch=302
-8001|hang: herum,e herum,est herum,et herum,st herum,t herum,te herum,ten herum,test herum,tet herum|herum=360|hing=227
+8001|hang: herum,e herum,est herum,et herum,st herum,t herum,te herum,ten herum,test herum,tet herum|herum=361|hing=228
 8002|hafer:n,s
 8003|intensiv=3
 8004|milieus:
@@ -7766,9 +7779,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8024|bauchnabel:n,s
 8025|sinneswandel:n,s
 8027|gehindert=1|hind=9
-8028|razzi=52
+8028|razzi=53
 8030|demokratisch=3
-8031|an=137|schn:eide an,eidest an,eidet an,itt an,itte an,itten an,ittest an,ittet an
+8031|an=138|schn:eide an,eidest an,eidet an,itt an,itte an,itten an,ittest an,ittet an
 8032|ab:gelost,geloste,gelostem,gelosten,geloster,gelostes,los,lose,losend,losende,losendem,losenden,losender,losendes,losest,loset,lost,loste,losten,lostest,lostet|los=96
 15414|abkommens:
 8035|abzeichens:
@@ -7802,12 +7815,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8070|leitungswassers:
 8071|zeitverschiebungen:
 8072|arbeitsblatt=7
-8073|aus=139|br=303
-8074|vers=369
+8073|aus=140|br=303
+8074|vers=370
 8075|lieferanten:
-8076|geschuttelt=1|schutt=10
+8076|geschuttelt=1|schutt=11
 8078|okonomisch=3
-8079|bei=37|leg=399
+8079|bei=37|leg=400
 8080|zitat=0
 15417|premieren:
 8082|schopferisch=3
@@ -7816,15 +7829,15 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 3995|abgang=0
 14433|mindesthaltbarkeitsdat=23
 17656|akkulaufzeiten:
-17917|panoram=52
+17917|panoram=53
 17985|hausflur=0
 18081|roggenbrot=0
 14758|laien:
 18334|druckerpapier=0
-18376|feuchttuch=28
+18376|feuchttuch=25
 18606|muckensprays:
 18726|fachkraftemangel:n,s
-19182|rohr=0|verstopfte=11
+19182|rohr=0|verstopfte=10
 8084|ubernaturlich=3
 8085|sortier=2
 8087|widersetz=12
@@ -7833,13 +7846,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8091|elfen:
 8093|geh=63|ging=63|um:gangen,gegangen,geh,gehe,gehend,gehende,gehendem,gehenden,gehender,gehendes,gehest,gehet,gehst,geht,ging,ginge,gingen,gingest,ginget,gingst,gingt,zugehen
 8094|blinddarm=0
-8095|tr:eib voran,eibe voran,eiben voran,eibest voran,eibet voran,eibst voran,eibt voran,ieb voran,iebe voran,ieben voran,iebest voran,iebet voran,iebst voran,iebt voran|voran=144
+8095|tr:eib voran,eibe voran,eiben voran,eibest voran,eibet voran,eibst voran,eibt voran,ieb voran,iebe voran,ieben voran,iebest voran,iebet voran,iebst voran,iebt voran|voran=145
 8096|dienstleistungen:
 15419|ballon=5
 8097|dachbodens:
-8098|geruttelt=1|rutt=10
+8098|geruttelt=1|rutt=11
 8099|perverse=6
-8100|ein=233|steck=24
+8100|ein=234|steck=24
 8101|mailboxen:
 8102|stell: zufrieden,e zufrieden,en zufrieden,est zufrieden,et zufrieden,st zufrieden,t zufrieden,te zufrieden,ten zufrieden,test zufrieden,tet zufrieden|zufrieden=40
 8104|impulse:,n,s
@@ -7937,7 +7950,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8202|aufforderungen:
 8203|unheimlich=3
 8204|motivierte=4
-8205|um=162|warf: um,en um,st um,t um|werf:e um,en um,est um,et um,t um|wirf: um,st um,t um|wurfe: um,n um,st um,t um
+8205|um=163|warf: um,en um,st um,t um|werf:e um,en um,est um,et um,t um|wirf: um,st um,t um|wurfe: um,n um,st um,t um
 8206|verschwitzte=4
 8207|kuren:
 8208|nob=70
@@ -7946,11 +7959,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8212|lavendel:n,s
 8213|behauptungen:
 8214|trainingslager:n,s
-8217|delt=52
+8217|delt=53
 8218|erwurg=2
 8219|geschleppt=1|schlepp=2
 8220|laster:n,s
-8221|schn:eide zu,eiden zu,eidest zu,eidet zu,itt zu,itte zu,itten zu,ittest zu,ittet zu|zu=137
+8221|schn:eide zu,eiden zu,eidest zu,eidet zu,itt zu,itte zu,itten zu,ittest zu,ittet zu|zu=138
 8222|karpfens:
 8224|seufzer:n,s
 8225|einstellung:
@@ -7960,7 +7973,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8231|knochenmark:es,s
 8233|heiratsurkunden:
 8234|holzleim=0
-8235|platte=11|reifens:
+8235|platte=10|reifens:
 8237|volkshochschulen:
 8238|gekrankte=4
 8239|kult=0
@@ -7974,10 +7987,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8248|tolerier=2
 8249|fokusse:,n
 8251|verlag=0
-8252|ab=162|warf: ab,en ab,st ab,t ab|werf=224|wirf=165|wurfe=281
+8252|ab=163|warf: ab,en ab,st ab,t ab|werf=225|wirf=136|wurfe=281
 8253|reklamen:
 8254|erbarmlich=3
-8255|arbeite: mit,n mit,st mit,t mit,te mit,ten mit,test mit,tet mit|mit=237
+8255|arbeite: mit,n mit,st mit,t mit,te mit,ten mit,test mit,tet mit|mit=238
 8256|vornehme=4
 8257|gekeucht=1|keuch=2
 8258|magnete:,n,s
@@ -8000,7 +8013,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8278|verfaulte=4
 8279|zahm=3
 8280|sellerie:n,s
-8281|an=144|tr:eib an,eibe an,eiben an,eibest an,eibet an,eibst an,eibt an,ieb an,iebe an,ieben an,iebest an,iebet an,iebst an,iebt an
+8281|an=145|tr:eib an,eibe an,eiben an,eibest an,eibet an,eibst an,eibt an,ieb an,iebe an,ieben an,iebest an,iebet an,iebst an,iebt an
 8282|verl=330
 8283|kanten:
 8284|schem=187
@@ -8029,7 +8042,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8312|feg=2|gefegt=1
 8313|kompromittier=2
 8314|belausch=2
-8315|band: zu,e zu,en zu,est zu,et zu|binde=183|zu=241
+8315|band: zu,e zu,en zu,est zu,et zu|binde=183|zu=242
 8317|visuelle=4
 8318|vergehens:
 8319|gutachter:n,s
@@ -8047,8 +8060,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15427|gestort=1|stor=2
 8331|lack=0
 8332|weltrekord=0
-8333|an:gezapft,gezapfte,gezapftem,gezapften,gezapfter,gezapftes,zapf,zapfe,zapfend,zapfende,zapfendem,zapfenden,zapfender,zapfendes,zapfest,zapfet,zapfst,zapft,zapfte,zapften,zapftest,zapftet,zuzapfen|zapf=27
-8334|um:gewandelt,gewandelte,gewandeltem,gewandelten,gewandelter,gewandeltes,wandel,wandele,wandelest,wandelet,wandelnd,wandelst,wandelt,wandelte,wandelten,wandeltest,wandeltet,wandle,wandlest,wandlet,zuwandeln|wand=401
+8333|an:gezapft,gezapfte,gezapftem,gezapften,gezapfter,gezapftes,zapf,zapfe,zapfend,zapfende,zapfendem,zapfenden,zapfender,zapfendes,zapfest,zapfet,zapfst,zapft,zapfte,zapften,zapftest,zapftet,zuzapfen|zapf=28
+8334|um:gewandelt,gewandelte,gewandeltem,gewandelten,gewandelter,gewandeltes,wandel,wandele,wandelest,wandelet,wandelnd,wandelst,wandelt,wandelte,wandelten,wandeltest,wandeltet,wandle,wandlest,wandlet,zuwandeln|wand=402
 15428|bingos:
 8335|garderoben:
 8336|reklamier=2
@@ -8075,7 +8088,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8356|lebensfrohe=4
 8357|beaufsichtig=2
 8358|virtuelle=4
-8359|an=386|schaff=27
+8359|an=387|schaff=28
 8360|ahm=102|nach:ahm,ahme,ahmend,ahmende,ahmendem,ahmenden,ahmender,ahmendes,ahmest,ahmet,ahmst,ahmt,ahmte,ahmten,ahmtest,ahmtet,geahmt,geahmte,geahmtem,geahmten,geahmter,geahmtes,zuahmen
 8361|hochzeitstorten:
 8362|fixier=2
@@ -8089,12 +8102,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8370|ab=92|lad=22|lud=300
 8371|rassistisch=3
 15443|ge=36|ging=13
-15444|goldene=11|hochzeiten:
+15444|goldene=10|hochzeiten:
 15445|chefinnen:
 8372|naturschutzgebiet=0
 8373|bi:n,st|gewesen=1|ist:|sei=56|sind:|war=57
 8374|disziplinen:
-8375|indische=11|ozean=0
+8375|indische=10|ozean=0
 8376|nebenzimmer:n,s
 8377|versuchungen:
 8378|kompetenzen:
@@ -8102,12 +8115,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15446|ass=32|ess:,e,en,end,est,et,t|gegessen=1|isst:
 8380|erweit=9
 8381|witzig=3
-8382|uberschr=161
+8382|uberschr=162
 8383|schlafstorungen:
 8384|verkleide=8
 8385|rasierschaum=0
 8386|aus:gehandelt,gehandelte,gehandeltem,gehandelten,gehandelter,gehandeltes,handel,handele,handelest,handelet,handelnd,handelst,handelt,handelte,handelten,handeltest,handeltet,handle,handlest,handlet,zuhandeln|hand:el aus,ele aus,elest aus,elet aus,eln aus,elst aus,elt aus,elte aus,elten aus,eltest aus,eltet aus,le aus,lest aus,let aus
-15447|ab=50|gab=22|geb=224|gib=165
+15447|ab=50|gab=22|geb=225|gib=136
 8387|lockig=3
 8388|schnellrestaurants:
 8389|tuberkulosen:
@@ -8147,7 +8160,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8429|liberal=3
 8430|verwalte=8
 8431|hypotheken:
-8432|dross=10|gedrosselt=1
+8432|dross=11|gedrosselt=1
 8433|rassisten:
 8434|kran=0
 8435|verweigerungen:
@@ -8181,14 +8194,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8468|verkrafte=8
 8469|blitzschlag=0
 8470|lad=75|lud: vor,e vor,en vor,est vor,et vor,st vor|vor=92
-8471|gewalten:|hausliche=11
+8471|gewalten:|hausliche=10
 8472|gefangniswarter:n,s
 8473|akademisch=3
 8474|geschrubbt=1|schrubb=20
 8475|essbar=3
 8476|leuchtend=3
 8477|gemacht=1|mach=2
-8478|durch=94|sag=156
+8478|durch=94|sag=157
 8479|bauplan=0
 8480|depots:
 8481|vererb=2
@@ -8211,7 +8224,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8499|unvermeidlich=3
 8500|wahrzeichens:
 8501|verlauf=0
-8502|tuch=28
+8502|tuch=25
 8503|gemieden=1|meide=99|mied=41
 8504|aus=191|st:iess aus,iesse aus,iessen aus,iessest aus,iesset aus,iesst aus,oss aus,osse aus,ossen aus,ossest aus,osset aus,osst aus
 8505|freizeitpark=0
@@ -8221,14 +8234,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8509|tyrannen:
 15459|bs:
 8510|mathematisch=3
-8511|fuhr=88|vor=136
+8511|fuhr=88|vor=137
 8512|flairs:
 8513|ruden:
 8514|designs:
 8515|autogramm=5
 8516|bodenstandig=3
 8517|entl=307
-15460|solide=11
+15460|solide=10
 8518|fauch=2|gefaucht=1
 8520|maschen:
 8521|gauner:n,s
@@ -8238,7 +8251,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8527|intellektuell=3
 8528|kabelgebundene=4
 8529|revolutionar=3
-8530|ek=10|geekelt=1
+8530|ek=11|geekelt=1
 8531|vermisstenanzeigen:
 8532|berechtigt=3
 15461|jungfrauen:
@@ -8247,7 +8260,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8536|zaren:
 8537|laufer:n,s
 8538|aus:radier,radiere,radierend,radierende,radierendem,radierenden,radierender,radierendes,radierest,radieret,radierst,radiert,radierte,radierten,radiertest,radiertet,zuradieren|radier=21
-1298|aus=133|spiel=143
+1298|aus=133|spiel=144
 2794|verwirk=2
 3481|gegebenheiten:
 15183|wunsch=35
@@ -8274,6 +8287,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18781|farb=2|gefarbt=1
 18783|kulturbeutel:n,s
 18846|tropfens:
+19288|netzteil=0
 19134|krebsvorsorgen:
 19151|usb-anschlusse:,n,s
 19162|rasierapparat=0
@@ -8295,16 +8309,16 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8553|torwart=0
 8554|eingeschneite=4
 8555|iren:
-8556|nach:gewachsen,gewachsene,gewachsenem,gewachsenen,gewachsener,gewachsenes,gewachst,gewachste,gewachstem,gewachsten,gewachster,gewachstes,wachs,wachse,wachsend,wachsende,wachsendem,wachsenden,wachsender,wachsendes,wachsest,wachset,wachst,wachste,wachsten,wachstest,wachstet,wuchs,wuchse,wuchsen,wuchsest,wuchset,wuchst,zuwachsen|wachs: nach,e nach,est nach,et nach,t nach,te nach,ten nach,test nach,tet nach|wuchs=140
+8556|nach:gewachsen,gewachsene,gewachsenem,gewachsenen,gewachsener,gewachsenes,gewachst,gewachste,gewachstem,gewachsten,gewachster,gewachstes,wachs,wachse,wachsend,wachsende,wachsendem,wachsenden,wachsender,wachsendes,wachsest,wachset,wachst,wachste,wachsten,wachstest,wachstet,wuchs,wuchse,wuchsen,wuchsest,wuchset,wuchst,zuwachsen|wachs: nach,e nach,est nach,et nach,t nach,te nach,ten nach,test nach,tet nach|wuchs=141
 8557|auf:gemuntert,gemunterte,gemuntertem,gemunterten,gemunterter,gemuntertes,munter,muntere,munterest,munteret,munternd,munterst,muntert,munterte,munterten,muntertest,muntertet,muntre,muntrest,muntret,zumuntern|munt=121
 8558|chats:
 8559|schuppen:
 8560|fruhlingszwiebel:n,s
 8561|beton=5
 8562|schulglocken:
-15462|an:gehor,gehore,gehorend,gehorende,gehorendem,gehorenden,gehorender,gehorendes,gehorest,gehoret,gehorst,gehort,gehorte,gehorten,gehortest,gehortet,zugehoren|gehor=27
+15462|an:gehor,gehore,gehorend,gehorende,gehorendem,gehorenden,gehorender,gehorendes,gehorest,gehoret,gehorst,gehort,gehorte,gehorten,gehortest,gehortet,zugehoren|gehor=28
 8563|gespritzt=1|spritz=12
-15464|gewissens:|schlechte=11
+15464|gewissens:|schlechte=10
 8564|ab=84|schl:ag ab,age ab,agen ab,agest ab,aget ab,agst ab,agt ab,ug ab,uge ab,ugen ab,ugest ab,uget ab,ugst ab,ugt ab
 8565|wochentliche=4
 8566|dolmetscher:n,s
@@ -8317,7 +8331,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15468|arbeitszeiten:
 15469|ubergaben:
 15470|hautfarben:
-8573|todmude=11
+8573|todmude=10
 8574|bambusse:,n,s
 8575|storungen:
 8576|smoothies:
@@ -8331,11 +8345,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8586|feindselig=3
 8588|abendliche=4
 8589|auf=308|los=109
-8590|festland=28
+8590|festland=25
 8591|lotion:en,s
 8592|dr:ang ein,ange ein,angen ein,angest ein,anget ein,angst ein,angt ein,ing ein,inge ein,ingen ein,ingest ein,inget ein,ingst ein,ingt ein|ein:drang,drange,drangen,drangest,dranget,drangst,drangt,dring,dringe,dringend,dringende,dringendem,dringenden,dringender,dringendes,dringest,dringet,dringst,dringt,gedrungen,gedrungene,gedrungenem,gedrungenen,gedrungener,gedrungenes,zudringen
 8593|kappen:
-8594|fahr=63|fuhr=63|um=51
+8594|fahr=63|fuhr=63|um=52
 8595|ordens:
 8596|vagabunden:
 8598|vulgar=3
@@ -8347,7 +8361,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8605|mundliche=4
 8607|auf:frass,frasse,frassen,frassest,frasset,frasst,fresse,fressend,fressende,fressendem,fressenden,fressender,fressendes,fressest,fresset,fresst,friss,frisst,gefressen,gefressene,gefressenem,gefressenen,gefressener,gefressenes,zufressen|fr:ass auf,asse auf,assen auf,assest auf,asset auf,asst auf,esse auf,essen auf,essest auf,esset auf,esst auf,iss auf,isst auf
 8608|aufruf=0
-8609|pizzeri=52
+8609|pizzeri=53
 8610|erbes:
 8611|stinksaure=4
 8612|imitier=2
@@ -8356,10 +8370,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8616|bildunterschriften:
 8617|yachten:
 8618|jahrmarkt=0
-8619|an=402|str:eich an,eiche an,eichest an,eichet an,eichst an,eicht an,ich an,iche an,ichen an,ichest an,ichet an,ichst an,icht an
+8619|an=403|str:eich an,eiche an,eichest an,eichet an,eichst an,eicht an,ich an,iche an,ichen an,ichest an,ichet an,ichst an,icht an
 8620|behalter:n,s
 8621|atomkraftwerk=0
-8622|ab=219|sass=73|sitz=73
+8622|ab=220|sass=73|sitz=73
 8623|freiheitsstrafen:
 8624|laufstall=0
 8625|verg:alt,alte,alten,altest,altet,elte,eltend,eltende,eltendem,eltenden,eltender,eltendes,eltest,eltet,ilt,iltst,olte,olten,oltest,oltet
@@ -8432,13 +8446,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8701|optimisten:
 8702|haferflocke:
 8703|ein:geschlichen,geschlichene,geschlichenem,geschlichenen,geschlichener,geschlichenes,schleich,schleiche,schleichend,schleichende,schleichendem,schleichenden,schleichender,schleichendes,schleichest,schleichet,schleichst,schleicht,schlich,schliche,schlichen,schlichest,schlichet,schlichst,schlicht,zuschleichen|schl:eich ein,eiche ein,eichest ein,eichet ein,eichst ein,eicht ein,ich ein,iche ein,ichen ein,ichest ein,ichet ein,ichst ein,icht ein
-15477|westens:|wilde=11
-8704|lebenslange=11
+15477|westens:|wilde=10
+8704|lebenslange=10
 8705|hundertprozentige=4
 8706|verwahr=2
 8707|dirigenten:
 8708|kinderlied=7
-8709|lagen:|missliche=11
+8709|lagen:|missliche=10
 8710|zahnstocher:n,s
 8711|vertrauenswurdig=3
 8712|ersatzspieler:n,s
@@ -8450,21 +8464,21 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8718|ketten:
 8719|lateinische=4
 8720|residenzen:
-8723|an=349|lehn=27
+8723|an=349|lehn=28
 8724|erkl:ang,angen,angst,angt,ing,inge,ingend,ingende,ingendem,ingenden,ingender,ingendes,ingest,inget,ingst,ingt,ungen|klange=29
 8725|brisen:
 8726|republikaner:n,s
 8728|wehe:
-8729|durch=94|sag=156
+8729|durch=94|sag=157
 8730|angaben:
 8731|raten:
 8733|auffuhrungen:
 8734|feminin=3
 8735|drachens:
 8736|verwohn=2
-8738|beten:|rote=11
+8738|beten:|rote=10
 8739|initiativen:
-8740|gekitzelt=1|kitz=10
+8740|gekitzelt=1|kitz=11
 8741|designer:n,s
 8742|abschaum=14
 8743|discos:
@@ -8524,16 +8538,16 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8803|verw=311
 8804|angewohnheiten:
 8805|gesuch=0
-8806|saun=52
-8807|br:annte nieder,annten nieder,anntest nieder,anntet nieder,enn nieder,enne nieder,ennen nieder,ennest nieder,ennet nieder,ennst nieder,ennt nieder,ennte nieder,ennten nieder,enntest nieder,enntet nieder|nieder=240
-8808|gespiegelt=1|spieg=10
+8806|saun=53
+8807|br:annte nieder,annten nieder,anntest nieder,anntet nieder,enn nieder,enne nieder,ennen nieder,ennest nieder,ennet nieder,ennst nieder,ennt nieder,ennte nieder,ennten nieder,enntest nieder,enntet nieder|nieder=241
+8808|gespiegelt=1|spieg=11
 8809|brigaden:
 8810|erfreu=2
 8811|ekels:
 8812|unterirdische=4
 8814|ab=291|tauch=83
 8815|ein:geklemmt,geklemmte,geklemmtem,geklemmten,geklemmter,geklemmtes,klemm,klemme,klemmend,klemmende,klemmendem,klemmenden,klemmender,klemmendes,klemmest,klemmet,klemmst,klemmt,klemmte,klemmten,klemmtest,klemmtet,zuklemmen|klemm=91
-15482|bose=11|wolf=0
+15482|bose=10|wolf=0
 15483|gemacht=1|mach=2
 8816|prozentsatze:,n,s
 8817|grauzonen:
@@ -8542,10 +8556,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8819|psychiatrische=4
 15486|br:achte hoch,achten hoch,achtest hoch,achtet hoch,ing hoch,inge hoch,ingest hoch,inget hoch,ingst hoch,ingt hoch|hoch=49
 15487|zeitverschwendungen:
-8820|weg=313|wisch=223
+8820|weg=313|wisch=224
 8821|komplott=5
 8822|dvds:
-15488|gute=11|ruf=0
+15488|gute=10|ruf=0
 8825|verleger:n,s
 8826|nach=188|rechne: nach,n nach,st nach,t nach,te nach,ten nach,test nach,tet nach
 8829|untreu=65
@@ -8554,7 +8568,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8832|polnisch=3
 8834|retter:n,s
 8835|erschutt=9
-8836|bei=141|tr:ag bei,age bei,agen bei,agest bei,aget bei,agst bei,agt bei,ug bei,uge bei,ugen bei,ugest bei,uget bei,ugst bei,ugt bei
+8836|bei=142|tr:ag bei,age bei,agen bei,agest bei,aget bei,agst bei,agt bei,ug bei,uge bei,ugen bei,ugest bei,uget bei,ugst bei,ugt bei
 8837|sternschnuppen:
 8838|anker:n,s
 8839|ehrbar=3
@@ -8563,7 +8577,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15494|aus=128|st:eig aus,eige aus,eigen aus,eigest aus,eiget aus,eigst aus,eigt aus,ieg aus,iege aus,iegen aus,iegest aus,ieget aus,iegst aus,iegt aus
 15495|stadtteil=0
 15497|serienmorder:n,s
-15498|innere=11
+15498|innere=10
 8843|tageszeitungen:
 8844|kiosk=0
 8846|orgeln:
@@ -8590,7 +8604,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8869|totschlag:es,s
 8870|ab:gerutscht,gerutschte,gerutschtem,gerutschten,gerutschter,gerutschtes,rutsch,rutsche,rutschend,rutschende,rutschendem,rutschenden,rutschender,rutschendes,rutschest,rutschet,rutschst,rutscht,rutschte,rutschten,rutschtest,rutschtet,zurutschen|rutsch=83
 8871|impfungen:
-15502|durch=40|stell=156
+15502|durch=40|stell=157
 8873|klees:
 8874|pharao=245
 8875|container:n,s
@@ -8617,19 +8631,19 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8901|ein:getippt,getippte,getipptem,getippten,getippter,getipptes,tipp,tippe,tippend,tippende,tippendem,tippenden,tippender,tippendes,tippest,tippet,tippst,tippt,tippte,tippten,tipptest,tipptet,zutippen|tipp=24
 8902|schadenersatzes:
 8903|gehammert=1|hamm=9
-8904|hang: um,e um,est um,et um,st um,t um,te um,ten um,test um,tet um|hing=63|um=360
+8904|hang: um,e um,est um,et um,st um,t um,te um,ten um,test um,tet um|hing=63|um=361
 8906|oppositionen:
 8907|verschmutz=12
-8908|umzing=10
+8908|umzing=11
 8909|absturze:,n,s
 8911|unvorbereitete=4
 8912|distanzier=2
 8913|gegensatzliche=4
-8914|aus=97|weis=145|wies=145
+8914|aus=97|weis=146|wies=146
 8915|schweizer:n,s
 8916|fotoalb=23
 8917|unterb=285
-8918|stichwort=28
+8918|stichwort=25
 8919|bugelbrett=7
 8921|authentisch=3
 8922|diesel:n,s
@@ -8677,7 +8691,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8966|bloss:gestellt,stell,stelle,stellend,stellende,stellendem,stellenden,stellender,stellendes,stellest,stellet,stellst,stellt,stellte,stellten,stelltest,stelltet,zustellen|stell: bloss,e bloss,en bloss,est bloss,et bloss,st bloss,t bloss,te bloss,ten bloss,test bloss,tet bloss
 8967|gepfiffen=1|pf=113
 8968|dichte=8|gedichtet=1
-8969|vermass=10
+8969|vermass=11
 8971|genugtuungen:
 8972|enthull=2
 8973|drehbuch=7
@@ -8685,17 +8699,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8975|vorhangeschlosse=16
 8977|kabeljau=5
 8978|entfl:ieh,iehe,iehend,iehende,iehendem,iehenden,iehender,iehendes,iehest,iehet,iehst,ieht,oh,ohe,ohen,ohest,ohet,ohst,oht
-8979|olympische=138|spiel=35
+8979|olympische=139|spiel=35
 8980|spielstein=0
 8981|blitzer:n,s
 8982|verpf=113
 8984|tageskarten:
-8985|misshand=10
+8985|misshand=11
 8987|hockeys:
 8988|gesteigert=1|steig=9
 15507|mannchens:
 8989|glaubig=3
-15508|entfernte=11|verwandte=19
+15508|entfernte=10|verwandte=19
 15509|fisch=35
 8990|vernachlassigte=4
 3751|gemach=7
@@ -8705,7 +8719,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 8996|warmepumpen:
 8997|glorreich=3
 8998|studiengang=0
-8999|an=391|pflanz=292
+8999|an=392|pflanz=292
 9000|verspatungen:
 15510|gepackt=1|pack=2
 9001|exekutier=20
@@ -8714,13 +8728,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9004|ironien:
 9005|klimawandel:n,s
 9006|verarzt=68
-9007|auf=243|fl:ieg auf,iege auf,iegen auf,iegest auf,ieget auf,iegst auf,iegt auf,og auf,oge auf,ogen auf,ogest auf,oget auf,ogst auf,ogt auf
+9007|auf=244|fl:ieg auf,iege auf,iegen auf,iegest auf,ieget auf,iegst auf,iegt auf,og auf,oge auf,ogen auf,ogest auf,oget auf,ogst auf,ogt auf
 9008|einfahrten:
 9009|inhaltsverzeichnisse:,n,s
 9010|dreifache=4
 9011|halstuch=7
 9012|geschwindigkeitsbegrenzungen:
-9013|genagelt=1|nag=10
+9013|genagelt=1|nag=11
 9014|statisten:
 9015|selbststandig=3
 9016|geschlagen=1|schl=62
@@ -8733,7 +8747,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15513|eilmeldungen:
 15514|wartezeiten:
 9023|gigantisch=3
-9025|aus=220|full=21
+9025|aus=221|full=21
 15515|gehabt=1|ha=38
 9026|heuschnupfens:
 9027|drang:el vor,ele vor,elest vor,elet vor,eln vor,elst vor,elt vor,elte vor,elten vor,eltest vor,eltet vor,le vor,lest vor,let vor|vor:drangel,drangele,drangelest,drangelet,drangelnd,drangelst,drangelt,drangelte,drangelten,drangeltest,drangeltet,drangle,dranglest,dranglet,gedrangelt,gedrangelte,gedrangeltem,gedrangelten,gedrangelter,gedrangeltes,zudrangeln
@@ -8785,7 +8799,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9082|ab=188|rechne=76
 9085|gepredigt=1|predig=2
 9086|ein=134|richte=90
-9087|nahe=11|ostens:
+9087|nahe=10|ostens:
 9088|deaktivier=2
 9089|isolationen:
 9090|kleingedruckte=247
@@ -8809,9 +8823,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9111|modifizier=2
 9112|radioaktiv=3
 9113|ein=80|st:and ein,ande ein,anden ein,andest ein,andet ein,eh ein,ehe ein,ehen ein,ehest ein,ehet ein,ehst ein,eht ein,unde ein,unden ein,undest ein,undet ein
-9114|behinderte=11|menschen:
+9114|behinderte=10|menschen:
 9115|gestrebt=1|streb=2
-9116|erm=198
+9116|erm=199
 9117|wirksam=3
 9118|ansprachen:
 9120|geizig=3
@@ -8832,7 +8846,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9132|beanstande=8
 9133|gehorcht=1|horch=2
 9134|ge=36|ging=13
-15527|organisierte=11|verbrechens:
+15527|organisierte=10|verbrechens:
 9135|taub=3
 9136|piks:
 9137|nachtaktive=4
@@ -8842,9 +8856,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9141|einzimmerwohnungen:
 9143|lieferservices:
 9144|matte=6
-9145|genommen=1|nahm=13|nehm=30|nimm=25
+9145|genommen=1|nahm=13|nehm=30|nimm=26
 15528|untergang=0
-9147|ein=144|tr:eib ein,eibe ein,eiben ein,eibest ein,eibet ein,eibst ein,eibt ein,ieb ein,iebe ein,ieben ein,iebest ein,iebet ein,iebst ein,iebt ein
+9147|ein=145|tr:eib ein,eibe ein,eiben ein,eibest ein,eibet ein,eibst ein,eibt ein,ieb ein,iebe ein,ieben ein,iebest ein,iebet ein,iebst ein,iebt ein
 9148|erniedrigungen:
 9149|gegrast=1|gras=12
 9150|violett=65
@@ -8855,7 +8869,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9155|gesinnungen:
 9156|lagerfeuer:n,s
 9157|stusses:
-9158|regiment=28
+9158|regiment=25
 9159|kidneybohnen:
 9160|weitreichend=3
 9162|pfostens:
@@ -8874,7 +8888,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15532|traumhause=16
 9174|rekruten:
 15533|dortige=4
-15534|gab=13|ge=77|gib=25
+15534|gab=13|ge=77|gib=26
 9175|verwechslungen:
 9176|regenwurm=7
 9177|nachtlebens:
@@ -8924,9 +8938,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9226|radieschens:
 9227|dunger:n,s
 15538|familienlebens:
-15539|geschnitten=1|schn=152
+15539|geschnitten=1|schn=153
 9228|bombenanschlag=0
-9229|entn=212
+9229|entn=213
 9230|expandier=2
 9232|gestarkt=1|stark=2
 9234|dauerhafte=6
@@ -8937,8 +8951,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9238|filets:
 15542|bloss:gestellt,stell,stelle,stellend,stellende,stellendem,stellenden,stellender,stellendes,stellest,stellet,stellst,stellt,stellte,stellten,stelltest,stelltet,zustellen|stell: bloss,e bloss,en bloss,est bloss,et bloss,st bloss,t bloss,te bloss,ten bloss,test bloss,tet bloss
 15543|foderationen:
-9239|geratselt=1|rats=10
-9240|geschaukelt=1|schauk=10
+9239|geratselt=1|rats=11
+9240|geschaukelt=1|schauk=11
 9241|ebben:
 9242|erschwer=2
 9245|geschwacht=1|schwach=2
@@ -8955,23 +8969,23 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9256|gepiept=1|piep=20
 9257|metiers:
 9258|bronzen:
-9259|geworben=1|warb=248|werb=30|wirb=25|wurbe=29
+9259|geworben=1|warb=248|werb=30|wirb=26|wurbe=29
 9260|mentor:en,s
 9261|olwechsel:n,s
 9262|richterliche=4
-15544|hinein=26|kam=186|komm=186
+15544|hinein=27|kam=186|komm=186
 15545|achte=45
-15546|trockene=11|wein=0
+15546|trockene=10|wein=0
 9263|unrecht=14
 9264|begnadigungen:
-9265|aus=403|gl:eich aus,eiche aus,eichen aus,eichest aus,eichet aus,eichst aus,eicht aus,ich aus,iche aus,ichen aus,ichest aus,ichet aus,ichst aus,icht aus
+9265|aus=404|gl:eich aus,eiche aus,eichen aus,eichest aus,eichet aus,eichst aus,eicht aus,ich aus,iche aus,ichen aus,ichest aus,ichet aus,ichst aus,icht aus
 9267|hosentragern:
-9268|auf=404|kleb=17
+9268|auf=405|kleb=17
 9269|lagunen:
-9270|an=405|schl:age an,agee an,ageen an,ageest an,ageet an,agen an,agest an,aget an,agt an,ug an,ugen an,ugst an,ugt an
+9270|an=406|schl:age an,agee an,ageen an,ageest an,ageet an,agen an,agest an,aget an,agt an,ug an,ugen an,ugst an,ugt an
 9271|bartig=3
-9272|an:geklickt,geklickte,geklicktem,geklickten,geklickter,geklicktes,klick,klicke,klickend,klickende,klickendem,klickenden,klickender,klickendes,klickest,klicket,klickst,klickt,klickte,klickten,klicktest,klicktet,zuklicken|klick=27
-15547|an=373|blick=27
+9272|an:geklickt,geklickte,geklicktem,geklickten,geklickter,geklicktes,klick,klicke,klickend,klickende,klickendem,klickenden,klickender,klickendes,klickest,klicket,klickst,klickt,klickte,klickten,klicktest,klicktet,zuklicken|klick=28
+15547|an=374|blick=28
 9273|sauereien:
 9274|reize:,n,s
 9275|mitgiften:
@@ -8987,7 +9001,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9290|leitfadens:
 9291|reifendruck=0
 9292|an:deute,deutend,deutende,deutendem,deutenden,deutender,deutendes,deutest,deutet,deutete,deuteten,deutetest,deutetet,gedeutet,gedeutete,gedeutetem,gedeuteten,gedeuteter,gedeutetes,zudeuten|deute=64
-15548|fuhr: herbei,e herbei,en herbei,est herbei,et herbei,st herbei,t herbei,te herbei,ten herbei,test herbei,tet herbei|herbei=136
+15548|fuhr: herbei,e herbei,en herbei,est herbei,et herbei,st herbei,t herbei,te herbei,ten herbei,test herbei,tet herbei|herbei=137
 9293|besorgnisse:,n
 15549|jahresende:n,s
 9294|traumhafte=6
@@ -8998,7 +9012,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9299|lichtempfindliche=4
 9300|robuste=6
 9301|haushaltsplan=0
-15550|schokoladen:|weisse=11
+15550|schokoladen:|weisse=10
 9302|beschlagnahm=2
 9303|ausmasse:,n,s
 9304|erblick=2
@@ -9007,7 +9021,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9308|master:n,s
 9309|gelassen=1|lass=47|liess=32
 9310|zerquetsch=2
-9311|erw=231
+9311|erw=232
 9312|alufolien:
 9313|getauft=1|tauf=2
 9314|bewunderers:
@@ -9036,7 +9050,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15555|an=119|spr:ach an,ache an,achen an,achest an,achet an,achst an,acht an,eche an,echest an,echet an,echt an,ich an,ichst an,icht an
 9340|ab=114|bau=15
 9341|backenzahn=0
-9342|best=208
+9342|best=209
 9343|gen:as,ase,asen,asest,aset,ast,es,ese,esend,esende,esendem,esenden,esender,esendes,esest,eset,est
 9344|elektriken:
 9345|zahnfleisch=14
@@ -9050,7 +9064,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9353|maskier=2
 9354|auf=318|sch:ieb auf,iebe auf,ieben auf,iebest auf,iebet auf,iebst auf,iebt auf,ob auf,obe auf,oben auf,obest auf,obet auf,obst auf,obt auf
 9355|stachel:n,s
-9356|genommen=1|nahm=13|nehm=30|nimm=25
+9356|genommen=1|nahm=13|nehm=30|nimm=26
 9357|schwindler:n,s
 9358|grapefruits:
 9359|identifikationen:
@@ -9064,7 +9078,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9366|nippel:n,s
 9367|grolle:n,s
 9368|ein:gewilligt,gewilligte,gewilligtem,gewilligten,gewilligter,gewilligtes,willig,willige,willigend,willigende,willigendem,willigenden,willigender,willigendes,willigest,williget,willigst,willigt,willigte,willigten,willigtest,willigtet,zuwilligen|willig=24
-9369|auf=235|teil=17
+9369|auf=236|teil=17
 9371|miseren:
 9372|stell: wieder her,e wieder her,est wieder her,et wieder her,st wieder her,t wieder her,te wieder her,ten wieder her,test wieder her,tet wieder her|wiederher=40
 9373|gerankt=1|rank=2
@@ -9085,7 +9099,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9386|schlittens:
 9387|nettigkeiten:
 9388|knaben:
-9389|gurken:|saure=11
+9389|gurken:|saure=10
 9390|triumph=0
 9391|urinproben:
 9392|landwirtschaften:
@@ -9157,7 +9171,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9455|unerfreulich=3
 9456|fortbildungen:
 9457|kinoleinwande:,n
-9458|entschluss=10
+9458|entschluss=11
 9459|kompetente=6
 9461|zundschlussel:n,s
 9462|bluten:
@@ -9166,17 +9180,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15566|gekommen=1|kam=13|komm=18
 9467|vorfahr:,en
 9468|vergr=284
-9469|an:gestrebt,gestrebte,gestrebtem,gestrebten,gestrebter,gestrebtes,streb,strebe,strebend,strebende,strebendem,strebenden,strebender,strebendes,strebest,strebet,strebst,strebt,strebte,strebten,strebtest,strebtet,zustreben|streb=27
+9469|an:gestrebt,gestrebte,gestrebtem,gestrebten,gestrebter,gestrebtes,streb,strebe,strebend,strebende,strebendem,strebenden,strebender,strebendes,strebest,strebet,strebst,strebt,strebte,strebten,strebtest,strebtet,zustreben|streb=28
 9470|fertigkeiten:
 9471|leistungskurse:,n,s
 9472|revolten:
 9473|fachkundig=3
-9474|vor=162|warf: vor,en vor,st vor,t vor|werf=225|wirf=283|wurfe: vor,n vor,st vor,t vor
+9474|vor=163|warf: vor,en vor,st vor,t vor|werf=226|wirf=283|wurfe: vor,n vor,st vor,t vor
 15567|uberblick=0
 9475|erlang=2
 9476|orientalische=4
 9477|bl:eib fern,eibe fern,eiben fern,eibest fern,eibet fern,eibst fern,eibt fern,ieb fern,iebe fern,ieben fern,iebest fern,iebet fern,iebst fern,iebt fern|fern=175
-9478|kam=361|komm=361|voran=26
+9478|kam=362|komm=362|voran=27
 9480|anstrengend=3
 9482|exotisch=3
 9483|weltkarten:
@@ -9189,10 +9203,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15569|seriennummern:
 9489|wohlergehens:
 9491|befriste=8
-9492|aus=406|werte=34
+9492|aus=407|werte=34
 9493|historiker:n,s
 9495|mott:i,os
-9496|ab=397|mass=73|mess=224|miss: ab,t ab
+9496|ab=398|mass=73|mess=225|miss: ab,t ab
 9497|verzweiflungen:
 9498|bosartig=3
 15570|wortstellungen:
@@ -9203,6 +9217,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15571|weibchens:
 9504|kavallerien:
 9505|interventionen:
+19289|hochspannungen:
+19290|lichtquellen:
 9506|apokalypsen:
 9507|verb=322
 9509|aus=131|rede=34
@@ -9221,7 +9237,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15575|bunker:n,s
 15576|geschossen=1|sch=79
 9519|belesen=3
-9520|gegoogelt=1|goog=10
+9520|gegoogelt=1|goog=11
 9521|konzipier=2
 9523|archen:
 15577|heldinnen:
@@ -9233,7 +9249,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9529|ungnaden:
 15579|zauberspruch=0
 9530|kreuzwortratsel:n,s
-9532|ser=238
+9532|ser=239
 9533|aus:gekundschaftet,gekundschaftete,gekundschaftetem,gekundschafteten,gekundschafteter,gekundschaftetes,kundschafte,kundschaftend,kundschaftende,kundschaftendem,kundschaftenden,kundschaftender,kundschaftendes,kundschaftest,kundschaftet,kundschaftete,kundschafteten,kundschaftetest,kundschaftetet,zukundschaften|kundschafte=34
 9534|paragrafen:
 15580|geschrien=1|schr=338
@@ -9245,10 +9261,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9540|konfrontier=2
 9541|verweil=2
 9542|hennen:
-9543|auf=226|wandte=277|wend: auf,e auf,en auf,est auf,et auf,ete auf,eten auf,etest auf,etet auf
+9543|auf=227|wandte=277|wend: auf,e auf,en auf,est auf,et auf,ete auf,eten auf,etest auf,etet auf
 9544|beb=2|gebebt=1
 9545|komiker:n,s
-9546|ordne=210|zu=378
+9546|ordne=211|zu=379
 9547|gepumpt=1|pump=2
 15581|stellvertreter:n,s
 9549|shrimp:
@@ -9274,11 +9290,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9568|bestand=0
 9569|hundehalsband=55
 9570|unendlichkeiten:
-9571|aus=71|lass=145|liess=145
+9571|aus=71|lass=146|liess=146
 9572|peinen:
 9573|sekt=0
 9574|zopf=0
-9575|gejubelt=1|jub=10
+9575|gejubelt=1|jub=11
 9576|schrott=0
 9577|nesthakchens:
 9578|mitschuldige=4
@@ -9286,9 +9302,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9582|rar=3
 9583|niedertrachtig=3
 9584|gegrinst=1|grins=12
-9585|gehechelt=1|hech=10
+9585|gehechelt=1|hech=11
 9586|durchnasste=4
-9587|bohnen:|grune=11
+9587|bohnen:|grune=10
 9588|geheimtipps:
 9589|temperament=0
 9590|todsichere=4
@@ -9298,7 +9314,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9593|filz=12|gefilzt=1
 9595|ingenieurwesens:
 9596|peitschen:
-15587|gewechselt=1|wechs=10
+15587|gewechselt=1|wechs=11
 9597|gersten:
 9598|sofortige=4
 9599|ethiken:
@@ -9325,7 +9341,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9616|sarkastisch=3
 9618|eskortier=2
 9619|aktivisten:
-9621|auf=141|tr:ag auf,age auf,agen auf,agest auf,aget auf,agst auf,agt auf,ug auf,uge auf,ugen auf,ugest auf,uget auf,ugst auf,ugt auf
+9621|auf=142|tr:ag auf,age auf,agen auf,agest auf,aget auf,agst auf,agt auf,ug auf,uge auf,ugen auf,ugest auf,uget auf,ugst auf,ugt auf
 9622|genippt=1|nipp=2
 9623|blumenkohl=0
 9624|stetige=4
@@ -9375,7 +9391,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9667|minderwertig=3
 9668|blickkontakt=0
 9670|liebenswerte=6
-9671|kleb=66|zu=404
+9671|kleb=66|zu=405
 9672|gebot=0
 9673|bankett=0
 9674|auflauf=0
@@ -9428,7 +9444,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9726|intuitionen:
 9727|geschnurrt=1|schnurr=2
 9729|konkurrier=2
-9730|auf=236|ford=121
+9730|auf=237|ford=121
 9731|brumm=2|gebrummt=1
 15604|aufenthaltsort=0
 9732|abstieg=0
@@ -9440,18 +9456,18 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9739|blank=3
 9740|seitensprung=0
 9741|schmuggler:n,s
-9742|ab=199|fang=22|fing=22
+9742|ab=200|fang=22|fing=22
 9743|ergriffene=4
 9744|gehabt=1|ha=38
 9745|sold=0
 9746|turschwellen:
-9747|kam: zugute,e zugute,en zugute,est zugute,et zugute,st zugute,t zugute|komm: zugute,e zugute,en zugute,est zugute,et zugute,st zugute,t zugute|zugute=407
-9748|dust=150
+9747|kam: zugute,e zugute,en zugute,est zugute,et zugute,st zugute,t zugute|komm: zugute,e zugute,en zugute,est zugute,et zugute,st zugute,t zugute|zugute=408
+9748|dust=151
 9749|bi:n,st|gewesen=1|ist:|sei=56|sind:|war=57
 9750|brockens:
 9751|bau=24|ein=114
 9752|gequatscht=1|quatsch=2
-9753|an=408|spann=85
+9753|an=409|spann=85
 9754|danen:
 9755|schnauzen:
 9756|reparaturbedurftige=4
@@ -9464,14 +9480,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9764|kombis:
 9765|gespickt=1|spick=2
 9766|gartenzwerg=0
-9767|ab=404|kleb=83
+9767|ab=405|kleb=83
 9768|note:,n
-9769|ein=163|raum=24
+9769|ein=164|raum=24
 9770|erweck=2
 9771|untier=0
 9772|durchbruch=0
-9774|gelass=203
-9775|cafeteri=52
+9774|gelass=204
+9775|cafeteri=53
 9776|bakterien:
 9777|verschlei=9
 9778|bohrer:n,s
@@ -9487,7 +9503,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9789|entspr=111
 9790|ab:geschatzt,geschatzte,geschatztem,geschatzten,geschatzter,geschatztes,schatz,schatze,schatzend,schatzende,schatzendem,schatzenden,schatzender,schatzendes,schatzest,schatzet,schatzt,schatzte,schatzten,schatztest,schatztet,zuschatzen|schatz=96
 9791|krautertees:
-9792|gestempelt=1|stemp=10
+9792|gestempelt=1|stemp=11
 9793|aquator:en,s
 9794|geschicklichkeiten:
 9795|note:
@@ -9509,7 +9525,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9814|finster=3
 9815|wegbeschreibungen:
 9816|stickstoff=14
-9817|bett=10|gebettelt=1
+9817|bett=11|gebettelt=1
 9818|an=82|fall=42|fiel=42
 15612|belang=2
 9819|vogelnest=7
@@ -9560,14 +9576,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9863|tiefgaragen:
 9864|renaissancen:
 9865|auf:gestockt,gestockte,gestocktem,gestockten,gestockter,gestocktes,stock,stocke,stockend,stockende,stockendem,stockenden,stockender,stockendes,stockest,stocket,stockst,stockt,stockte,stockten,stocktest,stocktet,zustocken|stock=17
-9866|aus:sortier,sortiere,sortierend,sortierende,sortierendem,sortierenden,sortierender,sortierendes,sortierest,sortieret,sortierst,sortiert,sortierte,sortierten,sortiertest,sortiertet,zusortieren|sortier=143
+9866|aus:sortier,sortiere,sortierend,sortierende,sortierendem,sortierenden,sortierender,sortierendes,sortierest,sortieret,sortierst,sortiert,sortierte,sortierten,sortiertest,sortiertet,zusortieren|sortier=144
 9867|bedienungsanleitungen:
 9868|bock=0
 9869|kindlich=3
 9870|gemaht=1|mah=2
 9871|ber:ief ein,iefe ein,iefen ein,iefest ein,iefet ein,iefst ein,ieft ein,uf ein,ufe ein,ufen ein,ufest ein,ufet ein,ufst ein,uft ein|ein:berief,beriefe,beriefen,beriefest,beriefet,beriefst,berieft,beruf,berufe,berufend,berufende,berufendem,berufenden,berufender,berufendes,berufest,berufet,berufst,beruft,zuberufen
 9872|aussichtslose=6
-9874|ein=137|schn:eide ein,eiden ein,eidest ein,eidet ein,itt ein,itte ein,itten ein,ittest ein,ittet ein
+9874|ein=138|schn:eide ein,eiden ein,eidest ein,eidet ein,itt ein,itte ein,itten ein,ittest ein,ittet ein
 9875|kugelstossens:
 9876|winzling=5
 9877|pflegebedurftig=3
@@ -9576,12 +9592,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9880|eckball=0
 9881|gewahrt=1|wahr=2
 4870|ebenburtige=4
-15619|planeten:|rote=11
+15619|planeten:|rote=10
 9882|formell=3
 9884|verstark=2
 9885|beobachter:n,s
 9886|gezwitschert=1|zwitsch=9
-9887|aus=409|roll=21
+9887|aus=410|roll=21
 9888|dorfbewohner:n,s
 9889|ratgeber:n,s
 9890|entsprechende=4
@@ -9618,11 +9634,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9926|gnadig=3
 9927|beweglich=3
 9929|umfang=0
-9930|plasm=52
+9930|plasm=53
 9931|aus=308|los: aus,e aus,est aus,et aus,t aus,te aus,ten aus,test aus,tet aus
 9932|exkursionen:
 9933|karren:
-9934|arbeite=34|aus=237
+9934|arbeite=34|aus=238
 15622|bat: herein,e herein,en herein,est herein,et herein|bitte: herein,st herein,t herein|herein:bat,bate,baten,batest,batet,bitte,bittend,bittende,bittendem,bittenden,bittender,bittendes,bittest,bittet,gebeten,gebetene,gebetenem,gebetenen,gebetener,gebetenes,zubitten
 9935|sabotier=2
 9936|todernste=4
@@ -9631,22 +9647,22 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9940|stell=66|zu=40
 9942|gehaucht=1|hauch=2
 9944|ab:geleckt,geleckte,gelecktem,geleckten,geleckter,gelecktes,leck,lecke,leckend,leckende,leckendem,leckenden,leckender,leckendes,leckest,lecket,leckst,leckt,leckte,leckten,lecktest,lecktet,zulecken|leck=15
-9946|kam: zuvor,e zuvor,en zuvor,est zuvor,et zuvor,st zuvor,t zuvor|komm: zuvor,e zuvor,en zuvor,est zuvor,et zuvor,st zuvor,t zuvor|zuvor=26
+9946|kam: zuvor,e zuvor,en zuvor,est zuvor,et zuvor,st zuvor,t zuvor|komm: zuvor,e zuvor,en zuvor,est zuvor,et zuvor,st zuvor,t zuvor|zuvor=27
 9947|filter:n,s
 9948|multiplizier=2
 9949|getrotzt=1|trotz=12
 9950|fax=282|gefaxt=1
 9951|bedrang=2
-9952|geschmuggelt=1|schmugg=10
+9952|geschmuggelt=1|schmugg=11
 9953|fiktionen:
 9954|verzug=0
 9955|hinterhalt=0
 9956|garderoben:
 9957|akzeptab=70
-9958|vor:gewarnt,gewarnte,gewarntem,gewarnten,gewarnter,gewarntes,warn,warne,warnend,warnende,warnendem,warnenden,warnender,warnendes,warnest,warnet,warnst,warnt,warnte,warnten,warntest,warntet,zuwarnen|warn=410
+9958|vor:gewarnt,gewarnte,gewarntem,gewarnten,gewarnter,gewarntes,warn,warne,warnend,warnende,warnendem,warnenden,warnender,warnendes,warnest,warnet,warnst,warnt,warnte,warnten,warntest,warntet,zuwarnen|warn=411
 9959|kunstvolle=4
 9962|schlamassel:n,s
-9964|mit:gewirkt,gewirkte,gewirktem,gewirkten,gewirkter,gewirktes,wirk,wirke,wirkend,wirkende,wirkendem,wirkenden,wirkender,wirkendes,wirkest,wirket,wirkst,wirkt,wirkte,wirkten,wirktest,wirktet,zuwirken|wirk=215
+9964|mit:gewirkt,gewirkte,gewirktem,gewirkten,gewirkter,gewirktes,wirk,wirke,wirkend,wirkende,wirkendem,wirkenden,wirkender,wirkendes,wirkest,wirket,wirkst,wirkt,wirkte,wirkten,wirktest,wirktet,zuwirken|wirk=216
 9965|krafttrainings:
 9966|leberfleck=0
 9967|hecht=0
@@ -9665,12 +9681,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9980|verachte=8
 9981|plaketten:
 9983|bogenschiessens:
-9984|entgegen=26|kam=375|komm=375
+9984|entgegen=27|kam=376|komm=376
 9985|einzelhandels:
 9986|leberwurste:,n
 9987|gerobbt=1|robb=2
 9988|geschweift=1|schweif=2
-9989|aus=408|spann=143
+9989|aus=409|spann=144
 9990|pausenbrot=0
 9991|schrein=0
 9992|gestank=14
@@ -9678,7 +9694,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 9995|verstau=2
 9996|zerkratz=12
 9997|gewaltfreie=4
-9999|spektr=238
+9999|spektr=239
 10000|artillerien:
 10001|zuhalter:n,s
 10002|ringfinger:n,s
@@ -9696,7 +9712,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10016|infarkt=0
 10017|gummiband=7
 10018|evangelisch=3
-15626|gekonnt=1|kann:,st|konn=146|— (=147
+15626|gekonnt=1|kann:,st|konn=147|— (=148
 10019|massgeschneiderte=4
 10020|neugeborene=4
 10021|funkgerat=0
@@ -9707,7 +9723,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10025|zerleg=2
 10026|ge=36|ging=13
 15629|lobbys:
-10027|nahm=75|nehm=225|nimm=283|vor=54
+10027|nahm=75|nehm=226|nimm=283|vor=51
 10028|immobilienmakler:n,s
 10029|rind=7
 10030|fuhrungskrafte:,n
@@ -9717,7 +9733,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10035|betriebsrat=0
 10036|geschirrtuch=7
 10037|fernglase=16
-10038|gepokert=1|poker=142
+10038|gepokert=1|poker=143
 10040|boshafte=6
 10041|hefen:
 10042|universal=3
@@ -9734,7 +9750,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10050|bluffs:
 10051|qualen:
 10052|anschein=14
-10053|ein=235|teil=24
+10053|ein=236|teil=24
 10054|geheissen=1|heiss=47|hiess=32
 10055|objekt=0
 10056|frechheiten:
@@ -9745,14 +9761,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10061|internetfor=23
 10062|schottische=4
 10063|spielraum=0
-15638|franzosische=11|revolutionen:
+15638|franzosische=10|revolutionen:
 10064|haselnusse:,n
 10065|versohnungen:
 10066|follower:n,s
 10067|landwirt=0
 15641|ganztagige=4
 10068|unbesiegbare=4
-15642|aus:geritten,gerittene,gerittenem,gerittenen,gerittener,gerittenes,reite,reitend,reitende,reitendem,reitenden,reitender,reitendes,reitest,reitet,ritt,ritte,ritten,rittest,rittet,zureiten|reite=149|ritt: aus,e aus,en aus,est aus,et aus
+15642|aus:geritten,gerittene,gerittenem,gerittenen,gerittener,gerittenes,reite,reitend,reitende,reitendem,reitenden,reitender,reitendes,reitest,reitet,ritt,ritte,ritten,rittest,rittet,zureiten|reite=150|ritt: aus,e aus,en aus,est aus,et aus
 10069|gepellt=1|pell=2
 10071|rotkohl=0
 10073|entlarv=2
@@ -9819,7 +9835,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10127|auf:frisch,frische,frischend,frischende,frischendem,frischenden,frischender,frischendes,frischest,frischet,frischst,frischt,frischte,frischten,frischtest,frischtet,gefrischt,gefrischte,gefrischtem,gefrischten,gefrischter,gefrischtes,zufrischen|frisch=17
 10128|schokokekse:,n,s
 10129|revanchen:
-10131|teil=66|zu=235
+10131|teil=66|zu=236
 10132|behutsam=3
 10134|verb=0
 10135|musikvideos:
@@ -9837,17 +9853,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10148|baumstamm=0
 10149|ausbilder:n,s
 10150|burgerinitiativen:
-10151|getreten=1|tr=153
+10151|getreten=1|tr=154
 10153|kadetten:
 10154|zerspr=111
 10155|klarheiten:
 10157|ruder:n,s
 10158|befristete=4
 10159|ab:geschleppt,geschleppte,geschlepptem,geschleppten,geschleppter,geschlepptes,schlepp,schleppe,schleppend,schleppende,schleppendem,schleppenden,schleppender,schleppendes,schleppest,schleppet,schleppst,schleppt,schleppte,schleppten,schlepptest,schlepptet,zuschleppen|schlepp=15
-10160|tr:ag vor,age vor,agen vor,agest vor,aget vor,agst vor,agt vor,ug vor,uge vor,ugen vor,ugest vor,uget vor,ugst vor,ugt vor|vor=141
+10160|tr:ag vor,age vor,agen vor,agest vor,aget vor,agst vor,agt vor,ug vor,uge vor,ugen vor,ugest vor,uget vor,ugst vor,ugt vor|vor=142
 15654|bestell=2
 10161|bibliothekar=5
-10162|nach=97|weis=140|wies=140
+10162|nach=97|weis=141|wies=141
 10163|abbruch=0
 10164|br:achte unter,achten unter,achtest unter,achtet unter,ing unter,inge unter,ingen unter,ingest unter,inget unter,ingst unter,ingt unter|unter=49
 15655|tagesanbruch=0
@@ -9858,7 +9874,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10170|metallische=4
 10171|mulltonnen:
 10172|parallle=4
-10173|aus=137|schn:eide aus,eiden aus,eidest aus,eidet aus,itt aus,itte aus,itten aus,ittest aus,ittet aus
+10173|aus=138|schn:eide aus,eiden aus,eidest aus,eidet aus,itt aus,itte aus,itten aus,ittest aus,ittet aus
 10174|dialekt=0
 10175|monument=0
 10176|bestrebte=4
@@ -9868,7 +9884,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10179|begebenheiten:
 15658|auf=59|setz=109
 15660|erzahlungen:
-10180|geschmeichelt=1|schmeich=10
+10180|geschmeichelt=1|schmeich=11
 10181|torpedos:
 10182|mittelalterlich=3
 10183|qualifikationen:
@@ -9880,7 +9896,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10189|gezeigt=1|zeig=2
 10190|fingerhut=0
 15662|muhlen:
-10191|kam=63|komm=63|um=26
+10191|kam=63|komm=63|um=27
 10192|ab:beiss,beisse,beissend,beissende,beissendem,beissenden,beissender,beissendes,beissest,beisset,beisst,biss,bisse,bissen,bissest,bisset,bisst,gebissen,gebissene,gebissenem,gebissenen,gebissener,gebissenes,zubeissen|beiss=73|biss=73
 10193|veilchens:
 10194|ladegerat=0
@@ -9901,10 +9917,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10209|mach=66|zu=46
 10210|geknickt=1|knick=2
 10212|kompensier=2
-10214|ab=372|sperr=83
+10214|ab=373|sperr=83
 10215|tischlampen:
 10216|ab:gesaugt,gesaugte,gesaugtem,gesaugten,gesaugter,gesaugtes,saug,sauge,saugend,saugende,saugendem,saugenden,saugender,saugendes,saugest,sauget,saugst,saugt,saugte,saugten,saugtest,saugtet,zusaugen|saug=15
-10217|mute=210|zu:gemutet,gemutete,gemutetem,gemuteten,gemuteter,gemutetes,mute,mutend,mutende,mutendem,mutenden,mutender,mutendes,mutest,mutet,mutete,muteten,mutetest,mutetet,zumuten
+10217|mute=211|zu:gemutet,gemutete,gemutetem,gemuteten,gemuteter,gemutetes,mute,mutend,mutende,mutendem,mutenden,mutender,mutendes,mutest,mutet,mutete,muteten,mutetest,mutetet,zumuten
 10218|aus=264|leb=21
 10219|glutenfreie=4
 10220|geohrfeigent=1|ohrfeig=2
@@ -9930,7 +9946,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10239|unerlaubte=6
 10240|auf:gepumpt,gepumpte,gepumptem,gepumpten,gepumpter,gepumptes,pump,pumpe,pumpend,pumpende,pumpendem,pumpenden,pumpender,pumpendes,pumpest,pumpet,pumpst,pumpt,pumpte,pumpten,pumptest,pumptet,zupumpen|pump=17
 10242|schliessfach=7
-10243|festmahl=28
+10243|festmahl=25
 10244|powerbanks:
 15672|gruppenarbeiten:
 10245|gezischt=1|zisch=2
@@ -9984,7 +10000,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10297|verabreich=2
 10298|exil=5
 10300|fuhler:n,s
-15677|aus=312|wechs=395
+15677|aus=312|wechs=396
 10301|volkslied=7
 10302|grillen:
 10303|versperr=2
@@ -10013,7 +10029,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 5390|kopflose=6
 10318|boxring=0
 10319|turklinken:
-10320|beweise:,n,s|mathematische=11
+10320|beweise:,n,s|mathematische=10
 10321|stinkreiche=4
 10322|frittier=2
 10323|tauch: unter,e unter,en unter,est unter,et unter,st unter,t unter,te unter,ten unter,test unter,tet unter|unter=291
@@ -10051,7 +10067,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10351|geheimzahlen:
 10352|leiterplatten:
 15693|evakuierungen:
-15694|aus=168|reiss=145|riss=145
+15694|aus=168|reiss=146|riss=146
 10353|buddhisten:
 15695|gluckszahlen:
 15696|haushalterinnen:
@@ -10067,7 +10083,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10364|gahn=2|gegahnt=1
 10366|milizen:
 15697|langweiler:n,s
-15699|blutdruck=0|niedrige=11
+15699|blutdruck=0|niedrige=10
 10367|verlegenheiten:
 10368|scharfrichter:n,s
 10369|gekrummt=1|krumm=2
@@ -10088,7 +10104,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10388|monarchien:
 10389|berufungen:
 10390|auf=46|mach=17
-10391|gependelt=1|pend=10
+10391|gependelt=1|pend=11
 10392|stalker:n,s
 10393|konzern=0
 10394|gestutzt=1|stutz=12
@@ -10143,9 +10159,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10444|konsums:
 15706|legendare=4
 10445|schweinebratens:
-10446|aus:gepeitscht,gepeitschte,gepeitschtem,gepeitschten,gepeitschter,gepeitschtes,peitsch,peitsche,peitschend,peitschende,peitschendem,peitschenden,peitschender,peitschendes,peitschest,peitschet,peitschst,peitscht,peitschte,peitschten,peitschtest,peitschtet,zupeitschen|peitsch=143
+10446|aus:gepeitscht,gepeitschte,gepeitschtem,gepeitschten,gepeitschter,gepeitschtes,peitsch,peitsche,peitschend,peitschende,peitschendem,peitschenden,peitschender,peitschendes,peitschest,peitschet,peitschst,peitscht,peitschte,peitschten,peitschtest,peitschtet,zupeitschen|peitsch=144
 10447|australier:n,s
-10448|aus:getrickst,getrickste,getrickstem,getricksten,getrickster,getrickstes,tricks,trickse,tricksend,tricksende,tricksendem,tricksenden,tricksender,tricksendes,tricksest,trickset,trickst,trickste,tricksten,trickstest,trickstet,zutricksen|tricks=160
+10448|aus:getrickst,getrickste,getrickstem,getricksten,getrickster,getrickstes,tricks,trickse,tricksend,tricksende,tricksendem,tricksenden,tricksender,tricksendes,tricksest,trickset,trickst,trickste,tricksten,trickstest,trickstet,zutricksen|tricks=161
 10449|raps:
 10450|nebensachlich=3
 10451|inhaftier=2
@@ -10158,7 +10174,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10459|vorzeitige=4
 10460|furchtlose=6
 10461|gemusesuppen:
-10462|samtliche=11
+10462|samtliche=10
 10463|gewohnungsbedurftig=3
 15707|monatsanfang=0
 10464|ank=9|geankert=1
@@ -10171,7 +10187,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10473|hampelmann=7
 10474|vorahnungen:
 10475|immun=3
-10476|aufbau=244
+10476|aufbau=195
 10477|kobold=5
 10478|ungewisse=6
 15709|wendungen:
@@ -10197,8 +10213,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10495|rampen:
 10496|gewittert=1|witt=9
 10497|attackier=2
-15715|tote=11|winkel:n,s
-15716|geschnitten=1|schn=152
+15715|tote=10|winkel:n,s
+15716|geschnitten=1|schn=153
 10500|nils:
 10501|rubel:n,s
 10502|zitronengelbe=4
@@ -10226,7 +10242,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10526|kohlenhydrat=35
 15720|doubles:
 15721|trinkspruch=0
-15722|gewechselt=1|wechs=10
+15722|gewechselt=1|wechs=11
 15724|mordversuch=0
 10527|aluminiums:
 10528|verschlusse:,n,s
@@ -10249,11 +10265,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10544|abschriften:
 10545|klicks:
 10547|kellen:
-10549|zertr=153
+10549|zertr=154
 10550|bau=95|um=114
 10551|scheiterhaufens:
 10552|aussagekraftig=3
-10553|mens=52
+10553|mens=53
 10554|gerostet=1|roste=8
 10555|schlagzeuger:n,s
 10556|projizier=2
@@ -10272,7 +10288,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10568|konventionell=3
 15734|dachte: mit,n mit,st mit,t mit|denk=101|mit=189
 10569|geraunt=1|raun=2
-10570|gestapelt=1|stap=10
+10570|gestapelt=1|stap=11
 10572|mittelmassig=3
 10573|vorbildlich=3
 10575|strang=0
@@ -10352,12 +10368,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10651|rabattcodes:
 10652|narren:
 10653|druck=2|gedruckt=1
-10654|kassenband=28
+10654|kassenband=25
 10655|verschw:or,ore,orend,orende,orendem,orenden,orender,orendes,orest,oret,orst,ort,ure,uren,urest,uret
 10656|wehrlose=6
 10657|offenkundig=3
 10659|gleichberechtigte=4
-10660|geschwindelt=1|schwind=10
+10660|geschwindelt=1|schwind=11
 10661|depressiv=3
 10662|auswirkungen:
 10663|dosenoffner:n,s
@@ -10374,7 +10390,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10672|arroganzen:
 10673|farbrollen:
 10674|intrigen:
-10675|auf=411|bl:as auf,ase auf,asen auf,asest auf,aset auf,ast auf,ies auf,iese auf,iesen auf,iesest auf,ieset auf,iest auf
+10675|auf=412|bl:as auf,ase auf,asen auf,asest auf,aset auf,ast auf,ies auf,iese auf,iesen auf,iesest auf,ieset auf,iest auf
 10676|skalpell=5
 10677|gipfeltreffens:
 10678|amnesien:
@@ -10384,12 +10400,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10681|abstecher:n,s
 10682|zollfreie=4
 10683|boulevards:
-15748|geschwommen=1|schw=368
+15748|geschwommen=1|schw=369
 10684|putzmunte=45
 15749|strassensperren:
 10685|rechtschreibungen:
 10686|modul=5
-15750|gewickelt=1|wick=10
+15750|gewickelt=1|wick=11
 10688|traumer:n,s
 10689|hochwasser:n,s
 10690|fasern:
@@ -10404,7 +10420,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10698|reh=0
 10699|vertag=2
 10700|defekte=6
-10701|ab=199|fang=22|fing=22
+10701|ab=200|fang=22|fing=22
 10702|eit=70
 10703|fatal=3
 10704|hinderlich=3
@@ -10420,7 +10436,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10711|fernkurse:,n,s
 10712|gew:ebt,ebte,ebtem,ebten,ebter,ebtes,oben,obene,obenem,obenen,obener,obenes|web=2|wob=13
 10713|karawanen:
-15759|dran=407|kam: dran,e dran,en dran,est dran,et dran,st dran,t dran|komm: dran,e dran,en dran,est dran,et dran,st dran,t dran
+15759|dran=408|kam: dran,e dran,en dran,est dran,et dran,st dran,t dran|komm: dran,e dran,en dran,est dran,et dran,st dran,t dran
 10715|maskottchens:
 10716|firewalls:
 10717|anhanglich=3
@@ -10432,8 +10448,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10722|gartenbanke:,n
 10723|bastelns:
 15763|jugendamt=7
-15764|grune=11|salat=0
-10724|getrodelt=1|trod=10
+15764|grune=10|salat=0
+10724|getrodelt=1|trod=11
 10725|fraglich=3
 10726|fahrradhelm=0
 10727|erzitt=9
@@ -10442,22 +10458,22 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10731|stumpf=65
 10732|warnblinkanlagen:
 10733|an:geschleppt,geschleppte,geschlepptem,geschleppten,geschleppter,geschlepptes,schlepp,schleppe,schleppend,schleppende,schleppendem,schleppenden,schleppender,schleppendes,schleppest,schleppet,schleppst,schleppt,schleppte,schleppten,schlepptest,schlepptet,zuschleppen|schlepp=85
-10735|getrampelt=1|tramp=10
+10735|getrampelt=1|tramp=11
 5300|betrau=9
 10736|gesichtserkennungen:
 15766|akt=0
-10737|ein:eingeschuchtert,schuchter,schuchtere,schuchterest,schuchteret,schuchternd,schuchterst,schuchtert,schuchterte,schuchterten,schuchtertest,schuchtertet,schuchtre,schuchtrest,schuchtret,zuschuchtern|schucht=195
+10737|ein:eingeschuchtert,schuchter,schuchtere,schuchterest,schuchteret,schuchternd,schuchterst,schuchtert,schuchterte,schuchterten,schuchtertest,schuchtertet,schuchtre,schuchtrest,schuchtret,zuschuchtern|schucht=196
 10738|desinfizier=2
 10740|bussgeld=7
 15767|ufos:
 10741|verlern=2
-15768|an=191|st=374
+15768|an=191|st=375
 15770|bluhende=4
 15771|ab:gekuhlt,gekuhlte,gekuhltem,gekuhlten,gekuhlter,gekuhltes,kuhl,kuhle,kuhlend,kuhlende,kuhlendem,kuhlenden,kuhlender,kuhlendes,kuhlest,kuhlet,kuhlst,kuhlt,kuhlte,kuhlten,kuhltest,kuhltet,zukuhlen|kuhl=15
 10742|gebell=14
 10743|besorgniserregend=3
 10744|einheimische=4
-15772|neugeborene=11
+15772|neugeborene=10
 10745|ersuch=2
 15773|hinterhof=0
 15774|menschenmengen:
@@ -10467,21 +10483,21 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10748|barbarisch=3
 10749|kuckuck=5
 10750|konsul:n,s
-15778|humor=5|schwarze=11
+15778|humor=5|schwarze=10
 15779|gestanden=1|st=44
 10751|geschoben=1|sch=271
 10753|fusionen:
 10754|unbemerkte=4
 10755|nah=174|zu:genaht,genahte,genahtem,genahten,genahter,genahtes,nah,nahe,nahend,nahende,nahendem,nahenden,nahender,nahendes,nahest,nahet,nahst,naht,nahte,nahten,nahtest,nahtet,zunahen
 10756|junggesellenabschied=0
-10757|ein=378|ordne=90
+10757|ein=379|ordne=90
 10758|geweih=0
-15781|verlangerte=11|wochenende:n,s
+15781|verlangerte=10|wochenende:n,s
 10759|beschlusse:,n,s
 10760|gesurft=1|surf=2
 10761|steuerberater:n,s
 15782|begrundete=4
-10762|davon=26|kam=184|komm=184
+10762|davon=27|kam=184|komm=184
 10763|unauffallig=3
 10765|schrag=3
 10766|handbremsen:
@@ -10506,7 +10522,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15786|tanzpartner:n,s
 10786|imitationen:
 10787|komfortab=316
-10788|aus=405|schl:age aus,agee aus,ageen aus,ageest aus,ageet aus,agen aus,agest aus,aget aus,agt aus,ug aus,ugen aus,ugst aus,ugt aus
+10788|aus=406|schl:age aus,agee aus,ageen aus,ageest aus,ageet aus,agen aus,agest aus,aget aus,agt aus,ug aus,ugen aus,ugst aus,ugt aus
 10789|geschart=1|schar=20
 15787|gemacht=1|mach=2
 10791|gichten:
@@ -10548,9 +10564,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10824|halbzeiten:
 10825|filt=9|gefiltert=1
 10826|rationen:
-10827|versieg=10
+10827|versieg=11
 10828|sozialstaat=0
-15799|fl:ieg weiter,iege weiter,iegest weiter,ieget weiter,iegst weiter,iegt weiter,og weiter,oge weiter,ogen weiter,ogest weiter,oget weiter,ogst weiter,ogt weiter|weiter=243
+15799|fl:ieg weiter,iege weiter,iegest weiter,ieget weiter,iegst weiter,iegt weiter,og weiter,oge weiter,ogen weiter,ogest weiter,oget weiter,ogst weiter,ogt weiter|weiter=244
 10829|gesellig=3
 10831|leisten:
 10832|auslandssemester:n,s
@@ -10569,12 +10585,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10846|bergpasse:,n,s
 10847|freisprechanlagen:
 12662|plural=5
-10849|ab=412|trenn=15
+10849|ab=413|trenn=15
 10850|ged=334
 15805|schweigepflichten:
 15806|gekauft=1|kauf=2
 15807|wissenschaftlerinnen:
-10851|sorg=410|vor:gesorgt,gesorgte,gesorgtem,gesorgten,gesorgter,gesorgtes,sorg,sorge,sorgend,sorgende,sorgendem,sorgenden,sorgender,sorgendes,sorgest,sorget,sorgst,sorgt,sorgte,sorgten,sorgtest,sorgtet,zusorgen
+10851|sorg=411|vor:gesorgt,gesorgte,gesorgtem,gesorgten,gesorgter,gesorgtes,sorg,sorge,sorgend,sorgende,sorgendem,sorgenden,sorgender,sorgendes,sorgest,sorget,sorgst,sorgt,sorgte,sorgten,sorgtest,sorgtet,zusorgen
 10852|wartungen:
 10853|eigenwillig=3
 10854|gequollen=1|qu:elle,ellend,ellende,ellendem,ellenden,ellender,ellendes,ellest,ellet,ellt,ill,illst,illt,oll,olle,ollen,ollest,ollet,ollst,ollt
@@ -10608,7 +10624,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10880|gemobbt=1|mobb=2
 10881|broker:n,s
 10882|hackballchens:
-10883|an=376|samm:el an,ele an,elest an,elet an,elnd an,elst an,elt an,elte an,elten an,eltest an,eltet an,le an,lest an,let an
+10883|an=377|samm:el an,ele an,elest an,elet an,elnd an,elst an,elt an,elte an,elten an,eltest an,eltet an,le an,lest an,let an
 15816|kartenspiel=0
 10884|unerwunschte=6
 10885|gemut=7
@@ -10621,7 +10637,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10890|bundel:n,s
 10891|schafskase:n,s
 10892|kalorienarm=39
-10893|verschluss=10
+10893|verschluss=11
 10894|coupons:
 10895|sturkopf=0
 15820|auf:gewuhlt,gewuhlte,gewuhltem,gewuhlten,gewuhlter,gewuhltes,wuhl,wuhle,wuhlend,wuhlende,wuhlendem,wuhlenden,wuhlender,wuhlendes,wuhlest,wuhlet,wuhlst,wuhlt,wuhlte,wuhlten,wuhltest,wuhltet,zuwuhlen|wuhl=17
@@ -10659,11 +10675,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10926|ammen:
 10927|ungeheuerlich=3
 10928|grafiken:
-15822|grosse=11|wagens:
+15822|grosse=10|wagens:
 10930|schluckauf=5
 10931|unwiderstehlich=3
 10932|uberwaltigende=4
-10933|ab=126|fand=301|finde=165
+10933|ab=126|fand=301|finde=136
 10934|impulsiv=3
 10935|gemeckert=1|meck=9
 10936|liebschaften:
@@ -10704,7 +10720,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10975|bezeug=2
 10976|wrack=0
 10977|sprit=0
-10978|ein:gekreist,gekreiste,gekreistem,gekreisten,gekreister,gekreistes,kreis,kreise,kreisend,kreisende,kreisendem,kreisenden,kreisender,kreisendes,kreisest,kreiset,kreist,kreiste,kreisten,kreistest,kreistet,zukreisen|kreis=392
+10978|ein:gekreist,gekreiste,gekreistem,gekreisten,gekreister,gekreistes,kreis,kreise,kreisend,kreisende,kreisendem,kreisenden,kreisender,kreisendes,kreisest,kreiset,kreist,kreiste,kreisten,kreistest,kreistet,zukreisen|kreis=393
 10979|ablagen:
 10980|sparbuch=7
 10981|beruchtigte=6
@@ -10726,7 +10742,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 10995|ahnungslose=6
 15828|schleusen:
 10996|sarkasmen:
-15829|rechte=11|winkel:n,s
+15829|rechte=10|winkel:n,s
 10997|karamells:
 10998|beteu=9
 10999|tolerante=6
@@ -10768,7 +10784,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15838|umgangsform:
 11036|zwanglose=4
 11037|simulier=2
-11038|aus:geplaudert,geplauderte,geplaudertem,geplauderten,geplauderter,geplaudertes,plauder,plaudere,plauderest,plauderet,plaudernd,plauderst,plaudert,plauderte,plauderten,plaudertest,plaudertet,plaudre,plaudrest,plaudret,zuplaudern|plaud=413
+11038|aus:geplaudert,geplauderte,geplaudertem,geplauderten,geplauderter,geplaudertes,plauder,plaudere,plauderest,plauderet,plaudernd,plauderst,plaudert,plauderte,plauderten,plaudertest,plaudertet,plaudre,plaudrest,plaudret,zuplaudern|plaud=414
 11039|hostessen:
 11042|auf=295|spr:ang auf,ange auf,angen auf,angest auf,anget auf,angst auf,angt auf,ing auf,inge auf,ingen auf,ingest auf,inget auf,ingst auf,ingt auf
 11043|geistesabwesend=3
@@ -10797,13 +10813,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11064|zweitrangig=39
 11065|beherberg=2
 11066|ein:gravier,graviere,gravierend,gravierende,gravierendem,gravierenden,gravierender,gravierendes,gravierest,gravieret,gravierst,graviert,gravierte,gravierten,graviertest,graviertet,zugravieren|gravier=91
-11067|auf=51|fahr: auf,e auf,est auf,et auf,st auf,t auf|fuhr=43
+11067|auf=52|fahr: auf,e auf,est auf,et auf,st auf,t auf|fuhr=43
 11068|honorar=5
 11069|hemdkragens:
 11070|reagenzglase=297
 11071|rohrzuckers:
 11072|gemischt=1|misch=2
-11073|muskelaufbau=244
+11073|muskelaufbau=195
 15843|verletzende=4
 11075|strichcodes:
 11076|gel=0
@@ -10836,7 +10852,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11101|ethisch=3
 11102|bergkamm=0
 11103|krach=0
-11104|verm=198
+11104|verm=199
 11105|exzentrische=4
 11106|ausrutscher:n,s
 11107|koalitionen:
@@ -10871,11 +10887,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11136|konservendosen:
 11138|zeitgenossische=4
 11139|leitartikel:n,s
-15852|herbei=151|rief: herbei,e herbei,en herbei,est herbei,et herbei,st herbei,t herbei|ruf: herbei,e herbei,est herbei,et herbei,st herbei,t herbei
+15852|herbei=152|rief: herbei,e herbei,en herbei,est herbei,et herbei,st herbei,t herbei|ruf: herbei,e herbei,est herbei,et herbei,st herbei,t herbei
 11140|gebrauchlich=3
 11141|restaurier=2
 11142|verdunste=8
-11143|dumme=11
+11143|dumme=10
 11144|hinaus=318|sch:ieb hinaus,iebe hinaus,ieben hinaus,iebest hinaus,iebet hinaus,iebst hinaus,iebt hinaus,ob hinaus,obe hinaus,oben hinaus,obest hinaus,obet hinaus,obst hinaus,obt hinaus
 11145|monopol=5
 11146|barst:,en|berste=58|birst:|geborsten=1
@@ -10904,15 +10920,15 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11162|gerissen=3
 11165|unbegrenzte=4
 11166|kakaobohnen:
-11167|aus=54|nahm=31|nehm=148|nimm=149
+11167|aus=51|nahm=31|nehm=149|nimm=150
 11168|gierig=3
 11169|vorsitzende:n,r
 11170|ignorante=6
 11171|unfruchtbare=4
 11172|heidnische=4
 11173|heruntergekommen=3
-15860|erste=11|weltkrieg=0
-15861|weltkrieg=0|zweite=11
+15860|erste=10|weltkrieg=0
+15861|weltkrieg=0|zweite=10
 11174|verwohnte=6
 11175|buh=2|gebuht=1
 11176|unzen:
@@ -10922,12 +10938,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11179|steppen:
 11180|bildschirmsperren:
 11181|neigungen:
-11182|ab=226|wandte=281|wend: ab,e ab,en ab,est ab,et ab,ete ab,eten ab,etest ab,etet ab
+11182|ab=227|wandte=281|wend: ab,e ab,en ab,est ab,et ab,ete ab,eten ab,etest ab,etet ab
 15863|gespart=1|spar=2
 11183|granatapfel:n,s
 11184|ab=305|bilde=76
 11185|fertig=40|stell: fertig,e fertig,en fertig,est fertig,et fertig,st fertig,t fertig,te fertig,ten fertig,test fertig,tet fertig
-15864|goldene=11|zeitalter:n,s
+15864|goldene=10|zeitalter:n,s
 15865|irritierte=4
 15866|auf=59|setz=109
 11186|privilegierte=6
@@ -10982,11 +10998,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15878|gemeinwohls:
 11226|entwaffne=8
 11228|sabotagen:
-15879|geworfen=1|warf=248|werf=30|wirf=25|wurfe=29
+15879|geworfen=1|warf=248|werf=30|wirf=26|wurfe=29
 11229|quizze:,n
 11230|deserteur=5
 11231|respektvoll=3
-11232|bestr=161
+11232|bestr=162
 11233|tupfer:n,s
 11234|lkw-fahrer:n,s
 11235|atommull:es,s
@@ -11012,11 +11028,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15884|gasthause=16
 15885|eroberungen:
 15887|verpflichtende=4
-11253|geschlungen=1|schl=154
+11253|geschlungen=1|schl=155
 11254|witzbold=0
 15888|seelenfriedens:
 11255|nudelholze=16
-11256|geradelt=1|rad=10
+11256|geradelt=1|rad=11
 15890|jackentaschen:
 15891|baumhause=16
 11257|versteckspiel=0
@@ -11033,7 +11049,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11268|erlasse:,n,s
 11269|weltberuhmte=4
 11270|pionier=5
-15893|ein=312|wechs=377
+15893|ein=312|wechs=378
 11272|falschungen:
 11273|brennnesseln:
 15894|sonderfall=0
@@ -11060,7 +11076,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11295|ungeklarte=6
 11296|konsequente=6
 11297|erganzungen:
-11298|zerf=155
+11298|zerf=156
 11299|ab:gewichen,gewichene,gewichenem,gewichenen,gewichener,gewichenes,weich,weiche,weichend,weichende,weichendem,weichenden,weichender,weichendes,weichest,weichet,weichst,weicht,wich,wiche,wichen,wichest,wichet,wichst,wicht,zuweichen|weich=22|wich=22
 11300|bereitschaften:
 11301|portugiesisch=3
@@ -11071,7 +11087,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11306|empfangsdamen:
 11307|parameter:n,s
 11308|geschluchzt=1|schluchz=12
-11309|uberst=208
+11309|uberst=209
 11312|kutten:
 11313|kommunionen:
 15896|regierungschefs:
@@ -11081,7 +11097,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11317|sadisten:
 15898|oberschichten:
 11318|flugbegleiterinnen:
-15899|reich=0|romische=11
+15899|reich=0|romische=10
 11319|fegefeuers:
 11320|rasierklingen:
 11321|ruckstandige=4
@@ -11130,7 +11146,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11366|amazonen:
 11367|lampenfiebers:
 15904|auf:bewahr,bewahre,bewahrend,bewahrende,bewahrendem,bewahrenden,bewahrender,bewahrendes,bewahrest,bewahret,bewahrst,bewahrt,bewahrte,bewahrten,bewahrtest,bewahrtet,zubewahren|bewahr=17
-11368|an=286|reg=27
+11368|an=286|reg=28
 11369|gepocht=1|poch=2
 11371|dung=14
 11372|renovier=2
@@ -11140,14 +11156,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11376|einsichten:
 11377|kongos:
 11378|zweifache=4
-11379|aus:gepresst,gepresste,gepresstem,gepressten,gepresster,gepresstes,press,presse,pressend,pressende,pressendem,pressenden,pressender,pressendes,pressest,presset,presst,presste,pressten,presstest,presstet,zupressen|press=160
-11380|genuschelt=1|nusch=10
+11379|aus:gepresst,gepresste,gepresstem,gepressten,gepresster,gepresstes,press,presse,pressend,pressende,pressendem,pressenden,pressender,pressendes,pressest,presset,presst,presste,pressten,presstest,presstet,zupressen|press=161
+11380|genuschelt=1|nusch=11
 11381|gatter:n,s
 11382|falscher:n,s
 11383|riechers:
 11384|boxkampf=0
 11385|beschrankungen:
-15907|ab=243|fl:ieg ab,iege ab,iegen ab,iegest ab,ieget ab,iegst ab,iegt ab,og ab,oge ab,ogen ab,ogest ab,oget ab,ogst ab,ogt ab
+15907|ab=244|fl:ieg ab,iege ab,iegen ab,iegest ab,ieget ab,iegst ab,iegt ab,og ab,oge ab,ogen ab,ogest ab,oget ab,ogst ab,ogt ab
 15908|glucksstrahnen:
 11386|ramsch=0
 11387|gullys:
@@ -11193,7 +11209,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11423|kannibalen:
 11424|integrationen:
 11425|hangebrucken:
-11426|gewackelt=1|wack=10
+11426|gewackelt=1|wack=11
 15920|grundrisse:,n,s
 15922|stammkunden:
 15923|tatowier=2
@@ -11236,8 +11252,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11458|pianisten:
 11459|geknetet=1|knete=8
 11460|gepachtet=1|pachte=8
-11461|baum=10|gebaumelt=1
-11462|auf=409|roll=17
+11461|baum=11|gebaumelt=1
+11462|auf=410|roll=17
 11463|appellier=2
 11464|beh:eb,ebe,ebend,ebende,ebendem,ebenden,ebender,ebendes,ebest,ebet,ebst,ebt,ob,obe,oben,obest,obet,obst,obt,ube,uben,ubest,ubet
 15930|gepoltert=1|polt=9
@@ -11245,7 +11261,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11466|geistesblitze:,n,s
 11467|floskeln:
 15931|kreuzzug=35
-11469|verzweif=10
+11469|verzweif=11
 11470|musketier=5
 11471|unentbehrlich=3
 11472|blutergusse:,n,s
@@ -11258,7 +11274,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11478|logos:
 11479|offensiv=3
 11480|nikolause:,n,s
-15933|auf=157|las=132|les=217|lies: auf,t auf
+15933|auf=158|las=132|les=218|lies: auf,t auf
 11481|androiden:
 11482|neurologische=4
 11483|magister:n,s
@@ -11277,7 +11293,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11500|strudel:n,s
 11501|tagesausflug=0
 11502|unvorstellbare=4
-11503|aus=400|statte=34
+11503|aus=401|statte=34
 15936|gleich=80|st:and gleich,ande gleich,anden gleich,andest gleich,andet gleich,eh gleich,ehe gleich,ehest gleich,ehet gleich,ehst gleich,eht gleich,unde gleich,unden gleich,undest gleich,undet gleich
 11504|durchbohr=2
 11505|ethnische=4
@@ -11289,14 +11305,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11512|meditationen:
 11513|schaft=0
 11514|unverzeihlich=3
-11515|externe=11|festplatten:
+11515|externe=10|festplatten:
 11516|miau=2
 11517|sozialismen:
 15937|suchergebnisse:,n,s
 11519|aufruhr=5
-11520|durch=402|str:eich durch,eiche durch,eichen durch,eichest durch,eichet durch,eichst durch,eicht durch,ich durch,iche durch,ichen durch,ichest durch,ichet durch,ichst durch,icht durch
-11521|ein=53|halt=331|hielt=379
-15940|grosse=11|zehen:
+11520|durch=403|str:eich durch,eiche durch,eichen durch,eichest durch,eichet durch,eichst durch,eicht durch,ich durch,iche durch,ichen durch,ichest durch,ichet durch,ichst durch,icht durch
+11521|ein=54|halt=331|hielt=380
+15940|grosse=10|zehen:
 15941|familienfest=0
 11522|geklirrt=1|klirr=2
 11523|auf:getaut,getaute,getautem,getauten,getauter,getautes,tau,taue,tauend,tauende,tauendem,tauenden,tauender,tauendes,tauest,tauet,taust,taut,taute,tauten,tautest,tautet,zutauen|tau=17
@@ -11333,7 +11349,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 15947|waffenhandels:
 5915|rapport=0
 11553|ostereie=297
-15948|braune=11|zucker:n,s
+15948|braune=10|zucker:n,s
 15949|gezahnt=1|zahn=2
 15950|kaiserinnen:
 15951|duz=12|geduzt=1
@@ -11359,9 +11375,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11576|seilbahnen:
 11577|misstrauisch=3
 11578|ungarisch=3
-15952|feen:|gute=11
+15952|feen:|gute=10
 15953|goldmunzen:
-15954|fliegende=11|teppich=5
+15954|fliegende=10|teppich=5
 15955|warteschleifen:
 15956|sicherheitsfragen:
 15957|unfallstellen:
@@ -11377,7 +11393,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11584|whiteboards:
 15963|zeitungsartikel:n,s
 11585|kanalisationen:
-15964|steck=66|zu=233
+15964|steck=66|zu=234
 15965|zutreffend=3
 15966|machtkampf=0
 11586|aberglaubisch=3
@@ -11400,13 +11416,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11599|zehntel:n,s
 11600|pantoffel:n,s
 11601|verhutungen:
-11602|band: los,e los,en los,est los,et los|binde: los,st los,t los|los=241
+11602|band: los,e los,en los,est los,et los|binde: los,st los,t los|los=242
 11605|verl=69
 11606|bratpfannen:
 11607|stecknadeln:
 11608|an:gekettet,gekettete,gekettetem,geketteten,geketteter,gekettetes,kette,kettend,kettende,kettendem,kettenden,kettender,kettendes,kettest,kettet,kettete,ketteten,kettetest,kettetet,zuketten|kette=64
 11609|verbann=2
-11610|div=52
+11610|div=53
 11611|lad=124|lud: nach,e nach,en nach,est nach,et nach,st nach|nach=92
 11612|standhafte=6
 11613|ansturm=0
@@ -11416,10 +11432,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11617|kandidaturen:
 11618|widerstandsfahig=3
 11619|anschaulich=3
-11620|realitaten:|virtuelle=11
+11620|realitaten:|virtuelle=10
 15974|durch=84|schl:ag durch,age durch,agen durch,agest durch,aget durch,agst durch,agt durch,ug durch,uge durch,ugen durch,ugest durch,uget durch,ugst durch,ugt durch
 15975|christkinde:,s
-15976|passwort=7|starke=11
+15976|passwort=7|starke=10
 11622|klettergerust=0
 11623|stockelschuh=0
 11624|vietnamesisch=3
@@ -11428,22 +11444,22 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11627|bachelors:
 11628|verscheuch=2
 15978|erlang: wieder,e wieder,est wieder,et wieder,st wieder,t wieder,te wieder,ten wieder,test wieder,tet wieder|wieder:erlang,erlange,erlangend,erlangende,erlangendem,erlangenden,erlangender,erlangendes,erlangest,erlanget,erlangst,erlangt,erlangte,erlangten,erlangtest,erlangtet,zuerlangen
-15979|chemische=11|reaktionen:
+15979|chemische=10|reaktionen:
 11629|reihenhause=16
 11630|schleifpapier=0
 11631|orakel:n,s
 11632|kommunen:
 11634|lottos:
-15980|halt: inne,e inne,en inne,est inne,et inne,st inne|hielt: inne,e inne,en inne,est inne,et inne|inne=53
+15980|halt: inne,e inne,en inne,est inne,et inne,st inne|hielt: inne,e inne,en inne,est inne,et inne|inne=54
 15981|ab=115|zahl=83
 15982|einreisen:
 15983|verschuttete=4
 15985|lebensqualitaten:
 11635|kelch=0
-11636|mahl=28
+11636|mahl=25
 11637|gesummt=1|summ=2
 11638|schutt:es,s
-11639|bau=239|zusammen=114
+11639|bau=240|zusammen=114
 11641|kokons:
 15987|oberseiten:
 11642|kopierer:n,s
@@ -11522,7 +11538,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11704|magistraten:
 11705|entfach=2
 11706|vollende=8
-11707|beschn=152
+11707|beschn=153
 11708|gelockert=1|lock=9
 16007|spatnachmittag=0
 11709|reiseleiter:n,s
@@ -11541,7 +11557,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11723|verpack=2
 11724|charakterlose=6
 11725|liquidier=2
-16009|erstbeste=11
+16009|erstbeste=10
 11726|gestraubt=1|straub=2
 16010|verantwortungsgefuhl=14
 11727|kompromissbereit=3
@@ -11564,10 +11580,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11741|infrarote=4
 11742|ein:geweicht,geweichte,geweichtem,geweichten,geweichter,geweichtes,weich,weiche,weichend,weichende,weichendem,weichenden,weichender,weichendes,weichest,weichet,weichst,weicht,weichte,weichten,weichtest,weichtet,zuweichen|weich=24
 11743|giesskannen:
-11744|heit=150
+11744|heit=151
 11745|faszinationen:
 11746|meutereien:
-16015|ab=126|fand=301|finde=165
+16015|ab=126|fand=301|finde=136
 16016|sehtest=0
 11747|missionar=5
 11748|uberforderte=4
@@ -11587,7 +11603,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11763|bierzelt=0
 11764|erlosungen:
 11765|nierenstein=35
-16019|wunderland=28
+16019|wunderland=25
 11766|flaschenoffner:n,s
 11767|kooperativ=3
 11768|katastrophal=3
@@ -11600,7 +11616,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11774|prozessor:en,s
 11776|hausarrest=0
 11777|tauwetters:
-11778|aus:geplaudert,geplauderte,geplaudertem,geplauderten,geplauderter,geplaudertes,plauder,plaudere,plauderest,plauderet,plaudernd,plauderst,plaudert,plauderte,plauderten,plaudertest,plaudertet,plaudre,plaudrest,plaudret,zuplaudern|plaud=413
+11778|aus:geplaudert,geplauderte,geplaudertem,geplauderten,geplauderter,geplaudertes,plauder,plaudere,plauderest,plauderet,plaudernd,plauderst,plaudert,plauderte,plauderten,plaudertest,plaudertet,plaudre,plaudrest,plaudret,zuplaudern|plaud=414
 11779|unwirklich=3
 12811|launen:
 11780|extremisten:
@@ -11618,7 +11634,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11792|prognosen:
 11793|eingaben:
 11795|abschleppdienst=0
-16023|entr=389
+16023|entr=390
 16024|folgetag=0
 11797|einkommensteuern:
 11798|blockaden:
@@ -11628,7 +11644,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11803|gartenschlauch=0
 11805|tschechen:
 11806|grufte:,n
-11807|geglitten=1|gl=161
+11807|geglitten=1|gl=162
 11808|insulins:
 16027|beiss=47|biss=32|gebissen=1
 11811|saustall=0
@@ -11664,7 +11680,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11836|platins:
 11837|barrierefrei=3
 11838|auf:brauch,brauche,brauchend,brauchende,brauchendem,brauchenden,brauchender,brauchendes,brauchest,brauchet,brauchst,braucht,brauchte,brauchten,brauchtest,brauchtet,gebraucht,gebrauchte,gebrauchtem,gebrauchten,gebrauchter,gebrauchtes,zubrauchen|brauch=17
-11839|richte=210|zu=134
+11839|richte=211|zu=134
 11840|brandneu=3
 11841|zielstrebige=4
 11842|bereich=9
@@ -11676,14 +11692,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11850|gulasch=5
 16037|umbau:e,en,es,s,ten
 16039|windstarken:
-16040|getreten=1|tr=153
+16040|getreten=1|tr=154
 11852|snobs:
 11853|projektor:en,s
 11854|ball=9|geballert=1
 16041|uberweisungen:
 11855|konkurrenzfahig=3
-16042|begebenheiten:|wahre=11
-16043|auf=54|nahm=43|nehm=217|nimm=348
+16042|begebenheiten:|wahre=10
+16043|auf=51|nahm=43|nehm=218|nimm=348
 11857|taschenmesser:n,s
 11858|dreistigkeiten:
 11859|geschmeidig=3
@@ -11697,7 +11713,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11868|paranusse:,n
 11869|pavillons:
 11870|gestell=0
-11871|funk=10|gefunkelt=1
+11871|funk=11|gefunkelt=1
 11872|backups:
 11874|plattenspieler:n,s
 11875|sonnenfinsternisse:,n
@@ -11705,7 +11721,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11876|verabscheu=2
 11877|berichtig=2
 11878|strohhut=0
-11879|bast=10|gebastelt=1
+11879|bast=11|gebastelt=1
 11880|dokumentationen:
 16046|marshmallows:
 11881|absprachen:
@@ -11735,7 +11751,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11897|mortel:n,s
 11899|geschleudert=1|schleud=9
 16056|stromschlag=0
-16057|ab=400|statte=76
+16057|ab=401|statte=76
 11900|drastisch=3
 16058|steinerne=4
 11901|windelweiche=4
@@ -11750,20 +11766,20 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11912|mohnblumen:
 11913|spanner:n,s
 16059|geschlossen=1|schl=79
-11914|bemang=10
+11914|bemang=11
 11915|programmiersprachen:
 11917|wiederholungen:
 11918|spendenaktionen:
 11919|widerr:ief,iefe,iefen,iefest,iefet,iefst,ieft,uf,ufe,ufend,ufende,ufendem,ufenden,ufender,ufendes,ufest,ufet,ufst,uft
 11920|trios:
-16060|ab:geklappert,geklapperte,geklappertem,geklapperten,geklapperter,geklappertes,klapper,klappere,klapperest,klapperet,klappernd,klapperst,klappert,klapperte,klapperten,klappertest,klappertet,klappre,klapprest,klappret,zuklappern|klapp=164
-11922|gemunkelt=1|munk=10
+16060|ab:geklappert,geklapperte,geklappertem,geklapperten,geklapperter,geklappertes,klapper,klappere,klapperest,klapperet,klappernd,klapperst,klappert,klapperte,klapperten,klappertest,klappertet,klappre,klapprest,klappret,zuklappern|klapp=165
+11922|gemunkelt=1|munk=11
 16061|arbeiterklassen:
 11923|urauffuhrungen:
 11924|geschenkgutschein=0
 16062|susswasser:n,s
 11925|ultraschallbild=55
-16063|entgl=161
+16063|entgl=162
 16064|gartenpartys:
 11926|samariter:n,s
 11927|brennbar=3
@@ -11772,7 +11788,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16066|aus:blute,blutend,blutende,blutendem,blutenden,blutender,blutendes,blutest,blutet,blutete,bluteten,blutetest,blutetet,geblutet,geblutete,geblutetem,gebluteten,gebluteter,geblutetes,zubluten|blute=34
 16067|vergeltungen:
 11929|errichte=8
-11930|geschritten=1|schr=161
+11930|geschritten=1|schr=162
 11931|bildhauer:n,s
 11932|stofftier=0
 4848|entsich=9
@@ -11844,7 +11860,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 11993|sprechanlagen:
 11994|gescrollt=1|scroll=20
 11995|sketch=0
-16079|flaschengeist=28
+16079|flaschengeist=25
 16080|maler:n,s
 16081|ministerprasidenten:
 11996|uneinige=4
@@ -11882,7 +11898,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12026|tschechische=4
 12027|wildschweinbratens:
 12028|strafrechtliche=4
-12030|bei=290|fug=399
+12030|bei=290|fug=400
 16089|kunstlernamen:,s
 12032|unterleib=7
 16090|genier=2
@@ -11900,7 +11916,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12042|abscheulichkeiten:
 12043|uberlegenheiten:
 12044|hugelig=3
-12045|geschwungen=1|schw=154
+12045|geschwungen=1|schw=155
 12046|presslufthammer:n,s
 16093|sporttaschen:
 12047|schirmmutzen:
@@ -11920,13 +11936,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12062|juristen:
 12063|symphonien:
 12064|hepatitiden:
-12065|schlagstock=28
+12065|schlagstock=25
 12067|banal=3
 12068|mafios:i,os
 12069|reizvoll=3
 12070|ab:geraten,geratene,geratenem,geratenen,geratener,geratenes,rat,rate,ratend,ratende,ratendem,ratenden,ratender,ratendes,ratest,ratet,ratst,riet,riete,rieten,rietest,rietet,zuraten|rat=300|riet=301
 12071|hypothetische=4
-12072|verrieg=10
+12072|verrieg=11
 12073|kaffeefilter:n,s
 12074|vaterschaften:
 12075|backpapier=0
@@ -11983,10 +11999,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12122|halbjahr=0
 12123|gekratzt=1|kratz=12
 12124|ungeniessbar=3
-12125|vermitt=10
+12125|vermitt=11
 12126|bedruck=2
 12127|neutralisier=2
-12128|soj=52
+12128|soj=53
 12129|sorglose=6
 12130|mythologien:
 12131|eckzahn=0
@@ -12018,7 +12034,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12149|teekannen:
 12150|verwisch=2
 12151|gesehnt=1|sehn=2
-12152|geschlafwandelt=1|schlafwand=10
+12152|geschlafwandelt=1|schlafwand=11
 12153|sadistisch=3
 12155|handwerkliche=4
 12156|puzzleteil=0
@@ -12045,7 +12061,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12175|kettensagen:
 12176|kollapse:,n,s
 16119|nachthimmel:n,s
-16120|fadens:|rote=11
+16120|fadens:|rote=10
 16121|verschworungstheorien:
 12177|gehalten=1|halt=74|hielt=41
 12178|blende=8|geblendet=1
@@ -12056,7 +12072,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12183|geweiht=1|weih=2
 12184|vortrefflich=3
 12185|aus:gestochen,gestochene,gestochenem,gestochenen,gestochener,gestochenes,stach,stache,stachen,stachest,stachet,stachst,stacht,steche,stechend,stechende,stechendem,stechenden,stechender,stechendes,stechest,stechet,stecht,stich,stichst,sticht,zustechen|st=303
-12186|an:gehauft,gehaufte,gehauftem,gehauften,gehaufter,gehauftes,hauf,haufe,haufend,haufende,haufendem,haufenden,haufender,haufendes,haufest,haufet,haufst,hauft,haufte,hauften,hauftest,hauftet,zuhaufen|hauf=27
+12186|an:gehauft,gehaufte,gehauftem,gehauften,gehaufter,gehauftes,hauf,haufe,haufend,haufende,haufendem,haufenden,haufender,haufendes,haufest,haufet,haufst,hauft,haufte,hauften,hauftest,hauftet,zuhaufen|hauf=28
 12187|saxofon=5
 12188|gurus:
 12189|butterbrot=0
@@ -12138,7 +12154,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12260|geschlussfolgert=1|schlussfolg=9
 12261|fiktiv=3
 12262|fand: zurecht,e zurecht,en zurecht,est zurecht,et zurecht|finde: zurecht,st zurecht,t zurecht|zurecht=126
-12263|fort=391|pflanz: fort,e fort,en fort,est fort,et fort,t fort,te fort,ten fort,test fort,tet fort
+12263|fort=392|pflanz: fort,e fort,en fort,est fort,et fort,t fort,te fort,ten fort,test fort,tet fort
 12265|sah: vorher,e vorher,en vorher,est vorher,et vorher,st vorher,t vorher|seh:e vorher,en vorher,est vorher,et vorher,t vorher|sieh: vorher,e vorher,st vorher,t vorher|vorher=87
 12266|federball=0
 12267|nachvollziehbar=3
@@ -12221,7 +12237,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12330|otter:n,s
 12331|uberfullte=4
 12332|cholesterins:
-12333|gegurgelt=1|gurg=10
+12333|gegurgelt=1|gurg=11
 12334|abenteurer:n,s
 16159|gastebuch=7
 12335|uberheblich=3
@@ -12266,9 +12282,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12368|endungen:
 12369|softwarefehler:n,s
 12370|sternbild=7
-12372|ents=206
+12372|ents=207
 12373|imam=5
-12374|tr:ag zu,age zu,agen zu,agest zu,aget zu,agst zu,agt zu,ug zu,uge zu,ugen zu,ugest zu,uget zu,ugst zu,ugt zu|zu=141
+12374|tr:ag zu,age zu,agen zu,agest zu,aget zu,agst zu,agt zu,ug zu,uge zu,ugen zu,ugest zu,uget zu,ugst zu,ugt zu|zu=142
 16174|modenschauen:
 12375|kotflugel:n,s
 16175|ruckhalt=0
@@ -12292,7 +12308,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16182|feinfuhlig=3
 16183|kronungen:
 16184|endergebnisse:,n,s
-12390|getrommelt=1|tromm=10
+12390|getrommelt=1|tromm=11
 12391|gesoffen=1|sauf=18|soff=13
 12392|rollstuhlfahrer:n,s
 16186|betreffzeilen:
@@ -12308,14 +12324,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12399|gemassigt=3
 12400|lokomotiven:
 12401|schrumpf=2
-12402|gestammelt=1|stamm=10
+12402|gestammelt=1|stamm=11
 12403|duett=0
 12404|stripteases:
 12405|arsens:
 16191|einschreibens:
 12406|propeller:n,s
 12408|geschmiedet=1|schmiede=8
-12410|an=414|grenz=292
+12410|an=415|grenz=292
 12411|rechtskraftige=4
 12412|heuhaufens:
 12413|brauereien:
@@ -12327,7 +12343,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12416|unklarheiten:
 12417|schleim=0
 16196|einschaltquoten:
-16197|sah=398|schwarz=87|seh:e schwarz,en schwarz,est schwarz,et schwarz,t schwarz|sieh: schwarz,e schwarz,st schwarz,t schwarz
+16197|sah=399|schwarz=87|seh:e schwarz,en schwarz,est schwarz,et schwarz,t schwarz|sieh: schwarz,e schwarz,st schwarz,t schwarz
 12418|feurig=3
 12419|fertig=2|gefertigt=1
 16198|tierfreund=0
@@ -12343,7 +12359,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16203|trinkspiel=0
 12426|ausrufezeichens:
 12427|tsunamis:
-12428|aus:getobt,getobte,getobtem,getobten,getobter,getobtes,tob,tobe,tobend,tobende,tobendem,tobenden,tobender,tobendes,tobest,tobet,tobst,tobt,tobte,tobten,tobtest,tobtet,zutoben|tob=143
+12428|aus:getobt,getobte,getobtem,getobten,getobter,getobtes,tob,tobe,tobend,tobende,tobendem,tobenden,tobender,tobendes,tobest,tobet,tobst,tobt,tobte,tobten,tobtest,tobtet,zutoben|tob=144
 12429|blasphemien:
 12430|rhetoriken:
 12431|ausgrabungen:
@@ -12353,12 +12369,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16204|gemeinschaftsbad=7
 16205|haarausfall=0
 16206|heimspiel=0
-12435|erl=393
+12435|erl=394
 12436|irakische=4
 12437|torheiten:
 12438|okkulte=6
 12439|bruckenpfeiler:n,s
-16207|fall=201|fiel=201|her=82
+16207|fall=202|fiel=202|her=82
 16208|fernsehabend=5
 16209|schlafsa=110
 16210|grundgedanken:,s
@@ -12368,7 +12384,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12443|volt:es,s
 12445|stichhaltig=3
 12446|rebellier=2
-16211|dunkle=11|materien:
+16211|dunkle=10|materien:
 16212|kuchenchefs:
 12447|geknotet=1|knote=8
 12448|gutig=3
@@ -12399,7 +12415,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12468|wahrheitsgemasse=4
 16220|manikuren:
 12469|zickig=3
-12470|benutzerkont=396
+12470|benutzerkont=397
 12471|durchforst=68
 16223|spottes:
 12472|schuhsohlen:
@@ -12407,7 +12423,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12474|weichspuler:n,s
 12475|abteien:
 12477|getickt=1|tick=2
-12478|besied=10
+12478|besied=11
 12479|algebren:
 12480|unparteiisch=3
 12481|gepaukt=1|pauk=2
@@ -12416,7 +12432,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12485|verstauchungen:
 12486|an=67|lauf=42|lief=42
 12487|unvorhersehbar=3
-12488|gerasselt=1|rass=10
+12488|gerasselt=1|rass=11
 16224|frei=37|leg: frei,e frei,est frei,et frei,st frei,t frei,te frei,ten frei,test frei,tet frei
 16225|personalchefs:
 16226|arbeitswochen:
@@ -12431,16 +12447,16 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12494|aufgeblasene=4
 12495|bojen:
 12496|wunderkerzen:
-12497|abhanden=407|kam: abhanden,e abhanden,en abhanden,est abhanden,et abhanden,st abhanden,t abhanden|komm: abhanden,e abhanden,en abhanden,est abhanden,et abhanden,st abhanden,t abhanden
+12497|abhanden=408|kam: abhanden,e abhanden,en abhanden,est abhanden,et abhanden,st abhanden,t abhanden|komm: abhanden,e abhanden,en abhanden,est abhanden,et abhanden,st abhanden,t abhanden
 12499|grosshandels:
-12501|gezappelt=1|zapp=10
+12501|gezappelt=1|zapp=11
 16230|hurden:
 12502|simse:,n,s
 16231|gemacht=1|mach=2
 12503|vaterlich=3
 12504|dokumentier=2
 16232|werdegang=0
-16233|an:droh,drohe,drohend,drohende,drohendem,drohenden,drohender,drohendes,drohest,drohet,drohst,droht,drohte,drohten,drohtest,drohtet,gedroht,gedrohte,gedrohtem,gedrohten,gedrohter,gedrohtes,zudrohen|droh=27
+16233|an:droh,drohe,drohend,drohende,drohendem,drohenden,drohender,drohendes,drohest,drohet,drohst,droht,drohte,drohten,drohtest,drohtet,gedroht,gedrohte,gedrohtem,gedrohten,gedrohter,gedrohtes,zudrohen|droh=28
 16234|jagdhund=0
 16235|staatsverschuldungen:
 16236|gesetzentwurf=0
@@ -12468,7 +12484,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12518|gestromt=1|strom=2
 16251|unbeantwortete=4
 16252|firmenwagens:
-12519|gewinselt=1|wins=10
+12519|gewinselt=1|wins=11
 12520|warndreieck=0
 12521|klimaneutrale=4
 12522|industriegebiet=0
@@ -12497,14 +12513,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12543|zwielichtig=3
 16259|hauptsitze:,n,s
 12544|makrelen:
-12545|obl=393
+12545|obl=394
 16260|uberw=182
 12546|gelauert=1|lau=9
 12547|verkommen=3
 12548|mangelhafte=4
 12549|genesungen:
 12550|gezirpt=1|zirp=2
-16261|aus=157|las=145|les=148|lies: aus,t aus
+16261|aus=158|las=146|les=149|lies: aus,t aus
 16262|mittelschichten:
 12551|sturmer:n,s
 12552|hastig=3
@@ -12515,14 +12531,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12556|engstirnig=3
 12557|topfdeckel:n,s
 16265|stromschnellen:
-12558|geschlottert=1|schlotter=142
+12558|geschlottert=1|schlotter=143
 16267|gangig=3
 12560|genagt=1|nag=2
 16268|rucklicht=55
 12561|gemahlen=1|mahl=2|muhl=13
 12562|spickzettel:n,s
 12563|patrouillier=2
-12564|anbau=244
+12564|anbau=195
 12566|getrampt=1|tramp=2
 12567|gemuseladens:
 16269|kursier=20
@@ -12570,7 +12586,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16280|wurfelspiel=0
 16281|zeitweilige=4
 12606|guillotinen:
-12607|gemurmelt=1|murm=10
+12607|gemurmelt=1|murm=11
 16283|ausweglose=6
 12608|verklemmte=6
 12609|ruck=0
@@ -12586,7 +12602,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12617|wohlstand=14
 16288|kommilitonen:
 12618|einsiedler:n,s
-12619|armad=52
+12619|armad=53
 16289|pflichtverteidiger:n,s
 12620|schlaflied=7
 12621|podeste:,n,s
@@ -12608,9 +12624,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12637|pilgerfahrten:
 16293|abenteuerurlaub=0
 12639|eskalier=2
-16294|bl:as weg,ase weg,asest weg,aset weg,ast weg,ies weg,iese weg,iesen weg,iesest weg,ieset weg,iest weg|weg=411
+16294|bl:as weg,ase weg,asest weg,aset weg,ast weg,ies weg,iese weg,iesen weg,iesest weg,ieset weg,iest weg|weg=412
 16295|gruppenkarten:
-16296|aus:geklammert,geklammerte,geklammertem,geklammerten,geklammerter,geklammertes,klammer,klammere,klammerest,klammeret,klammernd,klammerst,klammert,klammerte,klammerten,klammertest,klammertet,klammre,klammrest,klammret,zuklammern|klamm=242
+16296|aus:geklammert,geklammerte,geklammertem,geklammerten,geklammerter,geklammertes,klammer,klammere,klammerest,klammeret,klammernd,klammerst,klammert,klammerte,klammerten,klammertest,klammertet,klammre,klammrest,klammret,zuklammern|klamm=243
 16297|verknallte=6
 12640|auf=264|leb=117
 16298|gelatscht=1|latsch=20
@@ -12636,13 +12652,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16305|kaffeetassen:
 16306|aufnahmeprufungen:
 12656|parteiisch=3
-16307|ein=296|zeichne=383
+16307|ein=296|zeichne=384
 16309|musikerinnen:
-12657|verf=155
+12657|verf=156
 12658|derb=3
 12659|unfugs:
-16310|an:gespuckt,gespuckte,gespucktem,gespuckten,gespuckter,gespucktes,spuck,spucke,spuckend,spuckende,spuckendem,spuckenden,spuckender,spuckendes,spuckest,spucket,spuckst,spuckt,spuckte,spuckten,spucktest,spucktet,zuspucken|spuck=27
-16311|gesammelt=1|samm=10
+16310|an:gespuckt,gespuckte,gespucktem,gespuckten,gespuckter,gespucktes,spuck,spucke,spuckend,spuckende,spuckendem,spuckenden,spuckender,spuckendes,spuckest,spucket,spuckst,spuckt,spuckte,spuckten,spucktest,spucktet,zuspucken|spuck=28
+16311|gesammelt=1|samm=11
 16312|rastplatze:,n,s
 16313|notdienst=0
 12660|galopp=5
@@ -12701,7 +12717,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12704|kieselstein=0
 12705|terrari=23
 16332|markennamen:,s
-16333|absatze:,n,s|hohe=11
+16333|absatze:,n,s|hohe=10
 12706|dung=2|gedungt=1
 12707|sumpfige=4
 12708|bergig=3
@@ -12725,7 +12741,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12726|diskreditier=2
 16338|bruckentag=0
 12727|belagerungen:
-12728|geschaufelt=1|schauf=10
+12728|geschaufelt=1|schauf=11
 12729|stieftochtern:
 12731|abflussrohr=0
 16340|mehrbettzimmer:n,s
@@ -12785,7 +12801,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16354|empfehlungsschreibens:
 12782|immunsystem=5
 12783|basar=5
-12784|aus=151|rief=31|ruf=31
+12784|aus=152|rief=31|ruf=31
 12786|nerze:,n,s
 16355|geburtsnamen:,s
 16356|obergrenzen:
@@ -12847,7 +12863,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12833|aufschnitt=14
 12834|geschnauft=1|schnauf=2
 12835|gouvernanten:
-16376|ein:geschlafert,geschlaferte,geschlafertem,geschlaferten,geschlaferter,geschlafertes,schlafer,schlafere,schlaferest,schlaferet,schlafernd,schlaferst,schlafert,schlaferte,schlaferten,schlafertest,schlafertet,schlafre,schlafrest,schlafret,zuschlafern|schlaf=195
+16376|ein:geschlafert,geschlaferte,geschlafertem,geschlaferten,geschlaferter,geschlafertes,schlafer,schlafere,schlaferest,schlaferet,schlafernd,schlaferst,schlafert,schlaferte,schlaferten,schlafertest,schlafertet,schlafre,schlafrest,schlafret,zuschlafern|schlaf=196
 16377|gewolbe:n,s
 16378|ab:getippt,getippte,getipptem,getippten,getippter,getipptes,tipp,tippe,tippend,tippende,tippendem,tippenden,tippender,tippendes,tippest,tippet,tippst,tippt,tippte,tippten,tipptest,tipptet,zutippen|tipp=15
 16379|gedankenaustausch=0
@@ -12864,7 +12880,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12844|muckenstich=0
 12845|skeptiker:n,s
 12846|zwanghafte=6
-12847|gekurbelt=1|kurb=10
+12847|gekurbelt=1|kurb=11
 12848|nektar=5
 12849|frisbees:
 12850|aufschrei=0
@@ -12923,7 +12939,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16400|ein:gerenkt,gerenkte,gerenktem,gerenkten,gerenkter,gerenktes,renk,renke,renkend,renkende,renkendem,renkenden,renkender,renkendes,renkst,renkt,renkte,renkten,renktest,renktet,zurenken|renk: ein,e ein,st ein,t ein,te ein,ten ein,test ein,tet ein
 16401|tabellen:
 12898|missbillig=2
-16402|gewidert=1|wider=142
+16402|gewidert=1|wider=143
 16403|gestanden=1|st=44
 12901|missverstandliche=4
 12902|schmieren:
@@ -12941,7 +12957,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12915|synonym:a,e,en,s
 12916|angeborene=4
 12917|akrobaten:
-12918|ungerade=11|zahlen:
+12918|ungerade=10|zahlen:
 12919|glitzers:
 12920|verlos=2
 12921|unglaubwurdig=3
@@ -12954,7 +12970,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12925|bisexuelle=4
 12926|huhnerauge:n,s
 12927|korsett=5
-12928|blinz=10|geblinzelt=1
+12928|blinz=11|geblinzelt=1
 16409|allgemeinwissens:
 12929|krawall=0
 12930|import=0
@@ -12965,7 +12981,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12936|themsen:
 16412|pfortner:n,s
 12939|spekulier=2
-12940|gewimmelt=1|wimm=10
+12940|gewimmelt=1|wimm=11
 12941|neurologen:
 12942|gejammers:
 12943|traumatisier=2
@@ -12977,7 +12993,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16414|bauchmuskel:,s
 12948|aus:gemerzt,gemerzte,gemerztem,gemerzten,gemerzter,gemerztes,merz,merze,merzend,merzende,merzendem,merzenden,merzender,merzendes,merzest,merzet,merzst,merzt,merzte,merzten,merztest,merztet,zumerzen|merz=21
 12951|zugestandnisse:,n,s
-12952|aus=359|lief=242
+12952|aus=359|lief=243
 12953|uberreife=4
 12954|luftdruck=14
 16416|reis=190
@@ -12998,13 +13014,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 12970|rettungsring=0
 16419|gemacht=1|mach=2
 16420|phantombild=7
-12971|ab=403|gl:eich ab,eiche ab,eichest ab,eichet ab,eichst ab,eicht ab,ich ab,iche ab,ichen ab,ichest ab,ichet ab,ichst ab,icht ab
+12971|ab=404|gl:eich ab,eiche ab,eichest ab,eichet ab,eichst ab,eicht ab,ich ab,iche ab,ichen ab,ichest ab,ichet ab,ichst ab,icht ab
 12972|gluten:
 12973|unzulassige=4
 12974|nikotins:
 12975|weizenbier=0
 12976|unfehlbare=4
-12977|an:dock,docke,dockend,dockende,dockendem,dockenden,dockender,dockendes,dockest,docket,dockst,dockt,dockte,dockten,docktest,docktet,gedockt,gedockte,gedocktem,gedockten,gedockter,gedocktes,zudocken|dock=27
+12977|an:dock,docke,dockend,dockende,dockendem,dockenden,dockender,dockendes,dockest,docket,dockst,dockt,dockte,dockten,docktest,docktet,gedockt,gedockte,gedocktem,gedockten,gedockter,gedocktes,zudocken|dock=28
 12978|tabue=4
 16422|buchmacher:n,s
 12979|tabus:
@@ -13052,14 +13068,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16434|erwarm=2
 13016|nacktheiten:
 13017|etagenbett=0
-13018|geschnuppert=1|schnupper=142
+13018|geschnuppert=1|schnupper=143
 13019|ohrlappchens:
 13020|bahnbrechend=3
 13021|weinrote=4
 16436|belebte=6
 13022|subjektive=4
 13023|gezankt=1|zank=2
-13024|gegrubelt=1|grub=10
+13024|gegrubelt=1|grub=11
 13025|irr: umher,e umher,est umher,et umher,st umher,t umher,te umher,ten umher,test umher,tet umher|umher:geirrt,geirrte,geirrtem,geirrten,geirrter,geirrtes,irr,irre,irrend,irrende,irrendem,irrenden,irrender,irrendes,irrest,irret,irrst,irrt,irrte,irrten,irrtest,irrtet,zuirren
 13026|eunuchen:
 16437|tromm:el zusammen,ele zusammen,elest zusammen,elet zusammen,elnd zusammen,elst zusammen,elt zusammen,elte zusammen,elten zusammen,eltest zusammen,eltet zusammen,le zusammen,lest zusammen,let zusammen|zusammen:getrommelt,getrommelte,getrommeltem,getrommelten,getrommelter,getrommeltes,trommel,trommele,trommelest,trommelet,trommelnd,trommelst,trommelt,trommelte,trommelten,trommeltest,trommeltet,trommle,trommlest,trommlet,zutrommeln
@@ -13073,8 +13089,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16442|kontinuierlich=3
 13030|schr:eib vor,eibe vor,eiben vor,eibest vor,eibet vor,eibst vor,eibt vor,ieb vor,iebe vor,ieben vor,iebest vor,iebet vor,iebst vor,iebt vor|vor=93
 16443|verfuhrerisch=3
-13031|plazent=52
-13032|gewedelt=1|wed=10
+13031|plazent=53
+13032|gewedelt=1|wed=11
 13033|vikar=5
 13034|pfandhause=297
 16444|bevorstehende=4
@@ -13104,11 +13120,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13054|plumpe=6
 13055|euphorien:
 13056|erfreulich=3
-16451|gesponnen=1|sp=206
+16451|gesponnen=1|sp=207
 16452|verkehrskontrollen:
 16453|notgroschens:
 16455|blumenstrausse:,n,s
-13057|gekochelt=1|koch=10
+13057|gekochelt=1|koch=11
 16456|versohl=2
 13058|quartett=0
 13059|verzier=2
@@ -13123,17 +13139,17 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13064|ehevertrag=0
 16463|gehabt=1|ha=38
 13065|monopolys:
-16464|all-inclusive=11
+16464|all-inclusive=10
 16465|bergsee:n,s
 13066|saum=0
 13067|lieblose=6
-13068|ab=26|kam=22|komm: ab,e ab,est ab,et ab,st ab,t ab
+13068|ab=27|kam=22|komm: ab,e ab,est ab,et ab,st ab,t ab
 13070|folgenschwer=3
 13071|volksfest=0
 16467|flirts:
 13072|cloud-speicher:n,s
 16468|tischmanier:
-13073|hochland=28
+13073|hochland=25
 16469|waschraum=0
 16470|schlagloch=7
 16471|kutscher:n,s
@@ -13147,7 +13163,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16477|ubernahmen:
 16478|verwunsch=2
 13082|inzest=0
-16479|spul=410|vor=274
+16479|spul=411|vor=274
 16480|brunette=4
 16481|verl=69
 13083|vetos:
@@ -13177,7 +13193,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16494|bepflanz=12
 13099|schmerzlos=3
 16496|smileys:
-13100|ein=226|wandte=384|wend: ein,e ein,en ein,est ein,et ein,ete ein,eten ein,etest ein,etet ein
+13100|ein=227|wandte=385|wend: ein,e ein,en ein,est ein,et ein,ete ein,eten ein,etest ein,etet ein
 13101|stimulationen:
 13102|verwegen=3
 13103|buckel:n,s
@@ -13189,7 +13205,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13108|waschetrockner:n,s
 13109|abschiebungen:
 13110|kraulens:
-16498|landsleut=196
+16498|landsleut=197
 13111|missgeschick=0
 13113|logistiken:
 13115|zepter:n,s
@@ -13265,7 +13281,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16522|fahrwerk=0
 16524|kunstlehrer:n,s
 16525|trockenzeiten:
-13173|gepaddelt=1|padd=10
+13173|gepaddelt=1|padd=11
 16527|sportschuh=35
 13174|wohltater:n,s
 13176|flick=2|geflickt=1
@@ -13288,7 +13304,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13189|ketzereien:
 13190|gossen:
 13191|barrens:
-13192|gekegelt=1|keg=10
+13192|gekegelt=1|keg=11
 13193|ausschnitt=0
 13194|komposthaufens:
 13195|scherben:
@@ -13311,7 +13327,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13212|handlanger:n,s
 16536|schutzraum=0
 16537|begreifliche=4
-16538|fuhl=215|mit:fuhl,fuhle,fuhlend,fuhlende,fuhlendem,fuhlenden,fuhlender,fuhlendes,fuhlest,fuhlet,fuhlst,fuhlt,fuhlte,fuhlten,fuhltest,fuhltet,gefuhlt,gefuhlte,gefuhltem,gefuhlten,gefuhlter,gefuhltes,zufuhlen
+16538|fuhl=216|mit:fuhl,fuhle,fuhlend,fuhlende,fuhlendem,fuhlenden,fuhlender,fuhlendes,fuhlest,fuhlet,fuhlst,fuhlt,fuhlte,fuhlten,fuhltest,fuhltet,gefuhlt,gefuhlte,gefuhltem,gefuhlten,gefuhlter,gefuhltes,zufuhlen
 16539|lowinnen:
 16540|pflegerinnen:
 13215|getrabt=1|trab=2
@@ -13327,7 +13343,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13221|saboteurs:
 13222|beifall:es,s
 13223|dahlien:
-13225|aus=387|trockne=34
+13225|aus=388|trockne=34
 13226|filzstift=0
 13227|elstern:
 13228|geizkragens:
@@ -13373,12 +13389,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13253|rohrleitungen:
 13254|harpunen:
 16563|sprachniveaus:
-16564|bestimm=371|mit:bestimm,bestimme,bestimmend,bestimmende,bestimmendem,bestimmenden,bestimmender,bestimmendes,bestimmest,bestimmet,bestimmst,bestimmt,bestimmte,bestimmten,bestimmtest,bestimmtet,zubestimmen
+16564|bestimm=372|mit:bestimm,bestimme,bestimmend,bestimmende,bestimmendem,bestimmenden,bestimmender,bestimmendes,bestimmest,bestimmet,bestimmst,bestimmt,bestimmte,bestimmten,bestimmtest,bestimmtet,zubestimmen
 16565|kartoffelchip:
 16566|urkomische=4
 16567|leistungsdruck=0
 16568|kork=0
-13256|gekrabbelt=1|krabb=10
+13256|gekrabbelt=1|krabb=11
 13257|scharnier=5
 13258|wachsmalstift=0
 13259|gepiepst=1|pieps=12
@@ -13470,7 +13486,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13329|ab:geprallt,geprallte,gepralltem,geprallten,geprallter,gepralltes,prall,pralle,prallend,prallende,prallendem,prallenden,prallender,prallendes,prallest,prallet,prallst,prallt,prallte,prallten,pralltest,pralltet,zuprallen|prall=15
 13330|trommelfell=0
 16593|fischereien:
-16594|kleine=11|portionen:
+16594|kleine=10|portionen:
 13331|wohlriechende=4
 13332|rasereien:
 13333|winterschlaf=14
@@ -13480,8 +13496,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13337|steilkusten:
 16595|spassvogel:n,s
 13338|konstruktive=4
-13339|getafelt=1|taf=10
-13340|durch=412|trenn=156
+13339|getafelt=1|taf=11
+13340|durch=413|trenn=157
 13341|abartig=3
 13342|dominanzen:
 13343|hartherzig=3
@@ -13507,7 +13523,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13359|unverbindlich=3
 16602|schuleraustausch=0
 13360|ukrainische=4
-16603|ein=408|spann=24
+16603|ein=409|spann=24
 16604|schwarzarbeiten:
 13361|ungleichgewicht=0
 16605|flachdach=7
@@ -13542,7 +13558,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 6933|verpfleg=2
 6970|formier=2
 7001|salutier=2
-9279|an=405|schl:age an,agee an,ageen an,ageest an,ageet an,agen an,agest an,aget an,agt an,ug an,ugen an,ugst an,ugt an
+9279|an=406|schl:age an,agee an,ageen an,ageest an,ageet an,agen an,agest an,aget an,agt an,ug an,ugen an,ugst an,ugt an
 16617|persisch=3
 16618|radiosendungen:
 13385|degradier=20
@@ -13558,7 +13574,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16627|austauschschuler:n,s
 13391|ab=49|br:achte ab,achten ab,achtest ab,achtet ab,ing ab,inge ab,ingen ab,ingest ab,inget ab,ingst ab,ingt ab
 16628|meersalze:,n,s
-13392|ausgeglich=203
+13392|ausgeglich=204
 13393|half: nach,en nach,st nach,t nach|helf:e nach,est nach,et nach,t nach|hilf: nach,st nach,t nach|hulfe: nach,n nach,st nach,t nach|nach=272
 16629|kassiererinnen:
 13396|belanglose=6
@@ -13575,7 +13591,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13407|wohlerzogene=4
 13408|geschmort=1|schmor=2
 13409|konditor:en,s
-13410|gekoppelt=1|kopp=10
+13410|gekoppelt=1|kopp=11
 16631|erstausgaben:
 16632|stadtbummel:n,s
 16633|wiederbelebungen:
@@ -13587,7 +13603,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13416|fanfaren:
 16635|widerstandskampfer:n,s
 16636|einmarsche:,n,s
-16637|heraus:geragt,geragte,geragtem,geragten,geragter,geragtes,rag,rage,ragend,ragende,ragendem,ragenden,ragender,ragendes,ragest,raget,ragst,ragt,ragte,ragten,ragtest,ragtet,zuragen|rag=370
+16637|heraus:geragt,geragte,geragtem,geragten,geragter,geragtes,rag,rage,ragend,ragende,ragendem,ragenden,ragender,ragendes,ragest,raget,ragst,ragt,ragte,ragten,ragtest,ragtet,zuragen|rag=371
 13418|lukrativ=3
 13419|zaum=0
 16638|liebesfilm=0
@@ -13599,7 +13615,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13425|wassermuhlen:
 16641|an:genaht,genahte,genahtem,genahten,genahter,genahtes,nah,nahe,nahend,nahende,nahendem,nahenden,nahender,nahendes,nahest,nahet,nahst,naht,nahte,nahten,nahtest,nahtet,zunahen|nah=85
 16642|hauskatzen:
-16643|elektrische=11|zahnbursten:
+16643|elektrische=10|zahnbursten:
 13426|unbeschwerte=6
 13427|abhang=0
 13428|mountainbikes:
@@ -13619,7 +13635,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13441|aus:gemistet,gemistete,gemistetem,gemisteten,gemisteter,gemistetes,miste,mistend,mistende,mistendem,mistenden,mistender,mistendes,mistest,mistet,mistete,misteten,mistetest,mistetet,zumisten|miste=34
 16648|verkrampfte=4
 13442|vogelhause=16
-13443|gekuschelt=1|kusch=10
+13443|gekuschelt=1|kusch=11
 13444|melodramatisch=3
 13445|orientier=2
 16649|durchwahlen:
@@ -13630,8 +13646,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13451|schmackhafte=6
 13452|auf:erleg,erlege,erlegend,erlegende,erlegendem,erlegenden,erlegender,erlegendes,erlegest,erleget,erlegst,erlegt,erlegte,erlegten,erlegtest,erlegtet,zuerlegen|erleg=17
 16650|getuscht=1|tusch=2
-16651|demoliert=381
-16653|hoch=92|lad=103|lud=363
+16651|demoliert=382
+16653|hoch=92|lad=103|lud=364
 13453|streitpunkt=0
 16654|durch=119|spr:ach durch,ache durch,achen durch,achest durch,achet durch,achst durch,acht durch,eche durch,echest durch,echet durch,echt durch,ich durch,ichst durch,icht durch
 13454|turban=5
@@ -13646,7 +13662,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16660|programmfehler:n,s
 16661|tierhandlungen:
 13461|lassos:
-16662|fachsimp=10|gefachsimpelt=1
+16662|fachsimp=11|gefachsimpelt=1
 13462|amputationen:
 16663|abstosse:,n,s
 13463|rapide=4
@@ -13666,7 +13682,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13471|wunschenswerte=4
 13472|eisbergsalat=0
 13473|argentinier:n,s
-16671|aus=411|bl:as aus,ase aus,asest aus,aset aus,ast aus,ies aus,iese aus,iesen aus,iesest aus,ieset aus,iest aus
+16671|aus=412|bl:as aus,ase aus,asest aus,aset aus,ast aus,ies aus,iese aus,iesen aus,iesest aus,ieset aus,iest aus
 16672|schreibblockaden:
 16673|einsichtig=3
 13474|kameradschaften:
@@ -13684,8 +13700,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16678|entspannungen:
 13484|matsch=0
 13485|serpentinen:
-13486|fas=10|gefaselt=1
-13487|geplatschert=1|platscher=142
+13486|fas=11|gefaselt=1
+13487|geplatschert=1|platscher=143
 13489|artischocken:
 16679|schonheitsideal=5
 16681|berichterstattungen:
@@ -13718,7 +13734,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13508|brotdosen:
 16690|kurztrips:
 13509|halbmarathons:
-13510|vereit=10
+13510|vereit=11
 13511|hornissen:
 13512|heimtuckisch=3
 16691|serbische=4
@@ -13735,7 +13751,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13519|getobt=1|tob=2
 13520|geschwarmt=1|schwarm=2
 13521|herrsch=88|vor:geherrscht,geherrschte,geherrschtem,geherrschten,geherrschter,geherrschtes,herrsch,herrsche,herrschend,herrschende,herrschendem,herrschenden,herrschender,herrschendes,herrschest,herrschet,herrschst,herrscht,herrschte,herrschten,herrschtest,herrschtet,zuherrschen
-16701|fahr=310|fest=51|fuhr=310
+16701|fahr=310|fest=52|fuhr=310
 16702|wunderlampen:
 13522|messings:
 13524|wegweiser:n,s
@@ -13798,7 +13814,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13571|wackelig=3
 16725|nationalspieler:n,s
 16727|uneingeschrankte=4
-16728|entfess=10
+16728|entfess=11
 13574|kerosins:
 16729|resultier=20
 13575|gewildert=1|wild=9
@@ -13807,13 +13823,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13576|abscheus:
 13577|verschrotte=8
 13578|linden:
-13579|gehumpelt=1|hump=10
+13579|gehumpelt=1|hump=11
 13580|muhsam=3
 16733|zerstrittene=4
 13581|luchse:,n,s
 16734|gemacht=1|mach=2
 16735|erze:,n,s
-16736|gute=11|vorsatze:,n,s
+16736|gute=10|vorsatze:,n,s
 13583|furs:
 16737|verspielte=4
 13584|entweih=2
@@ -13929,14 +13945,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16774|kaltewellen:
 16775|chefredakteur=5
 13668|treulose=6
-13669|an:fertig,fertige,fertigend,fertigende,fertigendem,fertigenden,fertigender,fertigendes,fertigest,fertiget,fertigst,fertigt,fertigte,fertigten,fertigtest,fertigtet,gefertigt,gefertigte,gefertigtem,gefertigten,gefertigter,gefertigtes,zufertigen|fertig=27
+13669|an:fertig,fertige,fertigend,fertigende,fertigendem,fertigenden,fertigender,fertigendes,fertigest,fertiget,fertigst,fertigt,fertigte,fertigten,fertigtest,fertigtet,gefertigt,gefertigte,gefertigtem,gefertigten,gefertigter,gefertigtes,zufertigen|fertig=28
 13670|brenzlig=3
 13671|umhangetaschen:
 13672|ponchos:
 13673|regenjacken:
 16776|hotelgast=0
 13674|trojaner:n,s
-13675|an:angezettelt,zettel,zettele,zettelest,zettelet,zettelnd,zettelst,zettelt,zettelte,zettelten,zetteltest,zetteltet,zettle,zettlest,zettlet,zuzetteln|zett=232
+13675|an:angezettelt,zettel,zettele,zettelest,zettelet,zettelnd,zettelst,zettelt,zettelte,zettelten,zetteltest,zetteltet,zettle,zettlest,zettlet,zuzetteln|zett=233
 16777|blech=0
 13676|alphabetische=4
 13677|getarnt=1|tarn=2
@@ -13946,13 +13962,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16780|gesusst=1|suss=12
 16781|halbschwestern:
 16782|huhnerstall=0
-16783|alleinerziehende=11|vater:n,s
+16783|alleinerziehende=10|vater:n,s
 16784|geschlossen=1|schl=79
 13680|unbewohnte=4
 13681|terrier:n,s
 16785|vertragsbruch=0
 13682|zerfleisch=2
-13683|uberschn=152
+13683|uberschn=153
 13684|massigungen:
 16786|kreuzritter:n,s
 13685|spiessig=3
@@ -14002,12 +14018,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16807|unbeobachtete=4
 13715|ammoniaks:
 13716|monatskarten:
-16808|tr:ag zusammen,age zusammen,agest zusammen,aget zusammen,agst zusammen,agt zusammen,ug zusammen,uge zusammen,ugen zusammen,ugest zusammen,uget zusammen,ugst zusammen,ugt zusammen|zusammen=141
+16808|tr:ag zusammen,age zusammen,agest zusammen,aget zusammen,agst zusammen,agt zusammen,ug zusammen,uge zusammen,ugen zusammen,ugest zusammen,uget zusammen,ugst zusammen,ugt zusammen|zusammen=142
 16809|kartenhause=16
 13717|unvergleichliche=4
 16812|malerinnen:
 13719|navigationsgerat=0
-13720|energien:|erneuerbare=11
+13720|energien:|erneuerbare=10
 13721|funker:n,s
 13722|verank=9
 13723|pfeffersprays:
@@ -14027,7 +14043,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13730|scharfsinnig=3
 13731|ungenau=3
 16822|bowlingkugeln:
-16823|geheuchelt=1|heuch=10
+16823|geheuchelt=1|heuch=11
 16824|nom=194
 13732|entgegenkommend=3
 13733|blech=2|geblecht=1
@@ -14043,7 +14059,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16828|prufungsangste:,n
 16829|unterschichten:
 13742|wohnhafte=4
-13743|geraschelt=1|rasch=10
+13743|geraschelt=1|rasch=11
 13744|vernasch=2
 13745|hain=0
 13746|schamlose=6
@@ -14071,7 +14087,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13759|vervielfach=2
 13760|schafott=5
 13761|ungepflegt=3
-13762|herum=144|tr:eib herum,eibe herum,eiben herum,eibest herum,eibet herum,eibst herum,eibt herum,ieb herum,iebe herum,ieben herum,iebest herum,iebet herum,iebst herum,iebt herum
+13762|herum=145|tr:eib herum,eibe herum,eiben herum,eibest herum,eibet herum,eibst herum,eibt herum,ieb herum,iebe herum,ieben herum,iebest herum,iebet herum,iebst herum,iebt herum
 13763|ungebildet=3
 13764|geschmiert=1|schmier=2
 13765|gaul=0
@@ -14136,12 +14152,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13799|getues:
 16874|duellier=2
 16875|kinosa=110
-13800|alkoholfreie=11|bier=0
+13800|alkoholfreie=10|bier=0
 16876|crem=91|ein:crem,creme,cremend,cremende,cremendem,cremenden,cremender,cremendes,cremest,cremet,cremst,cremt,cremte,cremten,cremtest,cremtet,gecremt,gecremte,gecremtem,gecremten,gecremter,gecremtes,zucremen
 13803|saaten:
 13804|nichtraucher:n,s
 13805|bitterkeiten:
-13806|auf=406|werte=104
+13806|auf=407|werte=104
 13807|beharr=2
 13808|homeoffices:
 13809|bek=179
@@ -14155,7 +14171,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13814|schnelligkeiten:
 16883|mindestalters:
 13815|entschadig=2
-16884|auseinander=53|halt: auseinander,e auseinander,en auseinander,est auseinander,et auseinander,st auseinander|hielt: auseinander,e auseinander,en auseinander,est auseinander,et auseinander
+16884|auseinander=54|halt: auseinander,e auseinander,en auseinander,est auseinander,et auseinander,st auseinander|hielt: auseinander,e auseinander,en auseinander,est auseinander,et auseinander
 16885|hausier=2
 16886|dubiose=6
 16889|schriftgrossen:
@@ -14167,14 +14183,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16893|gasmasken:
 16894|haaransatze:,n,s
 13819|ungleichheiten:
-16895|aus:gewildert,gewilderte,gewildertem,gewilderten,gewilderter,gewildertes,wilder,wildere,wilderest,wilderet,wildernd,wilderst,wildert,wilderte,wilderten,wildertest,wildertet,wildre,wildrest,wildret,zuwildern|wild=413
+16895|aus:gewildert,gewilderte,gewildertem,gewilderten,gewilderter,gewildertes,wilder,wildere,wilderest,wilderet,wildernd,wilderst,wildert,wilderte,wilderten,wildertest,wildertet,wildre,wildrest,wildret,zuwildern|wild=414
 13820|genascht=1|nasch=2
 13821|kolbens:
 16896|tomatensalat=0
 13822|unrealistisch=3
 16897|drehbuchautor:en,s
 13824|saisonale=4
-13825|fumm=10|gefummelt=1
+13825|fumm=11|gefummelt=1
 13826|safran=5
 13827|geschwirrt=1|schwirr=2
 13828|auf:gelockert,gelockerte,gelockertem,gelockerten,gelockerter,gelockertes,locker,lockere,lockerest,lockeret,lockernd,lockerst,lockert,lockerte,lockerten,lockertest,lockertet,lockre,lockrest,lockret,zulockern|lock=121
@@ -14210,7 +14226,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 16913|enthaupte=8
 16914|geschnorrt=1|schnorr=2
 13844|unbegrundet=3
-13847|halt: vor,e vor,en vor,est vor,et vor,st vor|hielt: vor,e vor,en vor,est vor,et vor|vor=53
+13847|halt: vor,e vor,en vor,est vor,et vor,st vor|hielt: vor,e vor,en vor,est vor,et vor|vor=54
 13848|delikate=6
 16915|raumanzug=0
 16916|leselampen:
@@ -14358,7 +14374,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13920|unbekummerte=6
 13921|brustbein=0
 13922|anspruchslose=6
-13923|einstweilige=11|verfugungen:
+13923|einstweilige=10|verfugungen:
 13924|besitzergreifend=3
 13925|geknutscht=1|knutsch=2
 13926|oboen:
@@ -14440,7 +14456,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17035|auswartsspiel=0
 17036|versicherungsfall=0
 17038|erlesen=3
-17039|spul=222|zuruck=274
+17039|spul=223|zuruck=274
 17040|abschlussarbeiten:
 13980|farn=0
 17041|schutzausrustungen:
@@ -14459,12 +14475,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 13988|schattenwirtschaften:
 13989|ringordner:n,s
 17047|messerstechereien:
-13990|aus:gequetscht,gequetschte,gequetschtem,gequetschten,gequetschter,gequetschtes,quetsch,quetsche,quetschend,quetschende,quetschendem,quetschenden,quetschender,quetschendes,quetschest,quetschet,quetschst,quetscht,quetschte,quetschten,quetschtest,quetschtet,zuquetschen|quetsch=143
+13990|aus:gequetscht,gequetschte,gequetschtem,gequetschten,gequetschter,gequetschtes,quetsch,quetsche,quetschend,quetschende,quetschendem,quetschenden,quetschender,quetschendes,quetschest,quetschet,quetschst,quetscht,quetschte,quetschten,quetschtest,quetschtet,zuquetschen|quetsch=144
 17048|abschlusszeugnisse:,n,s
 13991|abfindungen:
 13992|langlebig=3
-13993|getuftelt=1|tuft=10
-13994|entrump=10
+13993|getuftelt=1|tuft=11
+13994|entrump=11
 13995|schurfwunden:
 17049|highscores:
 17050|miesepeter:n,s
@@ -14508,7 +14524,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14017|baumkronen:
 14018|stubenreine=4
 14019|keusche=6
-14020|ein:fette,fettend,fettende,fettendem,fettenden,fettender,fettendes,fettest,fettet,fettete,fetteten,fettetest,fettetet,gefettet,gefettete,gefettetem,gefetteten,gefetteter,gefettetes,zufetten|fette=383
+14020|ein:fette,fettend,fettende,fettendem,fettenden,fettender,fettendes,fettest,fettet,fettete,fetteten,fettetest,fettetet,gefettet,gefettete,gefettetem,gefetteten,gefetteter,gefettetes,zufetten|fette=384
 14021|gewinde:n,s
 14022|gerafft=1|raff=2
 14023|tischler:n,s
@@ -14537,7 +14553,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14035|gutglaubig=3
 17084|vollbart=0
 14036|altglase:,s
-17085|aus:geufert,geuferte,geufertem,geuferten,geuferter,geufertes,ufer,ufere,uferest,uferet,ufernd,uferst,ufert,uferte,uferten,ufertest,ufertet,ufre,ufrest,ufret,zuufern|uf=242
+17085|aus:geufert,geuferte,geufertem,geuferten,geuferter,geufertes,ufer,ufere,uferest,uferet,ufernd,uferst,ufert,uferte,uferten,ufertest,ufertet,ufre,ufrest,ufret,zuufern|uf=243
 14037|vererbungen:
 17086|warenzeichens:
 14038|gelabt=1|lab=2
@@ -14551,10 +14567,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17088|lebenslustig=3
 14045|vergesslich=3
 14046|trenchcoats:
-14048|brod=10|gebrodelt=1
+14048|brod=11|gebrodelt=1
 17089|kinokassen:
 14049|synapsen:
-17090|bose=11|stiefmuttern:
+17090|bose=10|stiefmuttern:
 17091|burgherr:en,n
 17092|herrisch=3
 17093|erfolgserlebnisse:,n,s
@@ -14583,7 +14599,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17101|sozialwohnungen:
 17103|auf:gestutzt,gestutzte,gestutztem,gestutzten,gestutzter,gestutztes,stutz,stutze,stutzend,stutzende,stutzendem,stutzenden,stutzender,stutzendes,stutzest,stutzet,stutzt,stutzte,stutzten,stutztest,stutztet,zustutzen|stutz: auf,e auf,est auf,et auf,t auf,te auf,ten auf,test auf,tet auf
 17104|wassermann=55
-14068|bejub=10
+14068|bejub=11
 14069|tragheiten:
 14070|systematisch=3
 17105|goldbraune=4
@@ -14591,7 +14607,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14072|konklave:n,s
 14073|kolibris:
 17108|rechenfehler:n,s
-14074|ein=414|grenz=392
+14074|ein=415|grenz=393
 14075|rhabarber:n,s
 17109|leihmuttern:
 17110|reichhaltig=3
@@ -14605,11 +14621,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17115|sportkurse:,n,s
 14080|heiligenschein=5
 14081|dickicht=5
-14082|ab=402|str:eich ab,eiche ab,eichest ab,eichet ab,eichst ab,eicht ab,ich ab,iche ab,ichen ab,ichest ab,ichet ab,ichst ab,icht ab
+14082|ab=403|str:eich ab,eiche ab,eichest ab,eichet ab,eichst ab,eicht ab,ich ab,iche ab,ichen ab,ichest ab,ichet ab,ichst ab,icht ab
 14083|marokkaner:n,s
 14084|multiplikationen:
 17116|computertomografien:
-17117|erdross=10
+17117|erdross=11
 17118|dampf=2|gedampft=1
 14086|fadenscheinig=3
 14087|speiserohren:
@@ -14643,7 +14659,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14103|beachtlich=3
 14104|geizhalse:,n,s
 14106|konjunktionen:
-17134|drilling=196
+17134|drilling=197
 17135|gehsteig=0
 14108|betrachtungen:
 14109|isomatten:
@@ -14665,11 +14681,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14113|sonnenblumenkern=0
 14114|desinteressierte=4
 14116|umsichtig=3
-17151|br:annte ein,annten ein,anntest ein,anntet ein,enn ein,enne ein,ennen ein,ennest ein,ennet ein,ennst ein,ennt ein,ennte ein,ennten ein,enntest ein,enntet ein|ein=240
+17151|br:annte ein,annten ein,anntest ein,anntet ein,enn ein,enne ein,ennen ein,ennest ein,ennet ein,ennst ein,ennt ein,ennte ein,ennten ein,enntest ein,enntet ein|ein=241
 17152|rettungshubschrauber:n,s
 17153|gravuren:
 17154|scheinwerferlicht=7
-17155|an:gesiedelt,gesiedelte,gesiedeltem,gesiedelten,gesiedelter,gesiedeltes,siedel,siedele,siedelest,siedelet,siedelnd,siedelst,siedelt,siedelte,siedelten,siedeltest,siedeltet,siedle,siedlest,siedlet,zusiedeln|sied=232
+17155|an:gesiedelt,gesiedelte,gesiedeltem,gesiedelten,gesiedelter,gesiedeltes,siedel,siedele,siedelest,siedelet,siedelnd,siedelst,siedelt,siedelte,siedelten,siedeltest,siedeltet,siedle,siedlest,siedlet,zusiedeln|sied=233
 14117|fensterputzer:n,s
 17156|glascontainer:n,s
 17157|erdgeschosswohnungen:
@@ -14704,7 +14720,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14128|brotaufstrich=0
 17179|an:gerannt,gerannte,geranntem,gerannten,gerannter,geranntes,rannte,rannten,ranntest,ranntet,renn,renne,rennend,rennende,rennendem,rennenden,rennender,rennendes,rennest,rennet,rennst,rennt,rennte,rennten,renntest,renntet,zurennen|rannte=127|renn=85
 17180|computerkenntnis:,sen
-17181|an=230|melde=64
+17181|an=231|melde=64
 17182|gehabt=1|ha=38
 17183|verraterisch=3
 17184|buhnenvorhang=0
@@ -14713,7 +14729,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17186|waschkeller:n,s
 14130|schilf=0
 14131|knochig=3
-14132|an=133|spiel=27
+14132|an=133|spiel=28
 17187|castingshows:
 17189|nachrichtensprecher:n,s
 14133|penib=70
@@ -14731,13 +14747,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14142|niederlander:n,s
 14143|uhrmacher:n,s
 17195|handwaschen:
-17196|industrielle=11|revolutionen:
+17196|industrielle=10|revolutionen:
 14144|kitzlig=3
 14145|berauschend=3
 14146|apfelschorlen:
-17197|halt: her,e her,en her,est her,et her,st her|her=53|hielt: her,e her,en her,est her,et her
+17197|halt: her,e her,en her,est her,et her,st her|her=54|hielt: her,e her,en her,est her,et her
 17198|gipfelkreuze:,n,s
-17199|gewechselt=1|wechs=10
+17199|gewechselt=1|wechs=11
 17200|asylantrag=0
 17201|schaumbad=7
 17202|zaghafte=6
@@ -14759,7 +14775,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14159|durchgehende=4
 14160|unersetzlich=3
 14161|ein:gerieben,geriebene,geriebenem,geriebenen,geriebener,geriebenes,reib,reibe,reibend,reibende,reibendem,reibenden,reibender,reibendes,reibest,reibet,reibst,reibt,rieb,riebe,rieben,riebest,riebet,riebst,riebt,zureiben|reib: ein,e ein,est ein,et ein,st ein,t ein|rieb=61
-14162|verkupp=10
+14162|verkupp=11
 14163|spachtel:n,s
 14164|entgleis=12
 14165|wurzelbehandlungen:
@@ -14774,7 +14790,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14168|unpersonlich=3
 14169|vulkanausbruch=0
 14170|geklappert=1|klapp=9
-14171|getischlert=1|tischler=142
+14171|getischlert=1|tischler=143
 17216|bluttransfusionen:
 14172|geplappert=1|plapp=9
 14173|seeigel:n,s
@@ -14793,7 +14809,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17219|vogelbeobachtungen:
 14185|kalibrier=2
 14186|erkennbar=3
-14187|geschimmelt=1|schimm=10
+14187|geschimmelt=1|schimm=11
 17221|textfeld=55
 14188|erl=106
 14189|nichtstuns:
@@ -14812,7 +14828,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17227|comichelden:
 17228|warnstreik=0
 17229|ein:geubt,geubte,geubtem,geubten,geubter,geubtes,ub,ube,ubend,ubende,ubendem,ubenden,ubender,ubendes,ubest,ubet,ubst,ubt,ubte,ubten,ubtest,ubtet,zuuben|ub=91
-17230|gequasselt=1|quass=10
+17230|gequasselt=1|quass=11
 17231|verquirl=2
 17232|verkehrsgunstig=39
 17233|sachbeschadigungen:
@@ -14842,7 +14858,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17249|rettungsdecken:
 17250|lidschattens:
 14211|vollmachten:
-14212|zerbrock=10
+14212|zerbrock=11
 17251|plumpsklos:
 17252|entbindungsstationen:
 17253|weitverbreitet=3
@@ -14852,7 +14868,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17256|musterschuler:n,s
 14214|ladendieb=0
 17257|reisewarnungen:
-17258|bei=397|mass: bei,e bei,en bei,est bei,et bei,t bei|mess:e bei,est bei,et bei,t bei|miss: bei,t bei
+17258|bei=398|mass: bei,e bei,en bei,est bei,et bei,t bei|mess:e bei,est bei,et bei,t bei|miss: bei,t bei
 14217|zerrungen:
 17259|chlors:
 14218|subtrahier=2
@@ -14868,7 +14884,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17267|lesebestatigungen:
 17268|freundschaftsspiel=0
 14223|technos:
-17269|geschenkband=28
+17269|geschenkband=25
 14224|diskriminier=2
 17270|verlink=2
 17271|beispielhafte=6
@@ -14922,12 +14938,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17301|eigentumlich=3
 14244|kundigungsfristen:
 14245|geheimnistuereien:
-17302|soziale=11|ungerechtigkeiten:
+17302|soziale=10|ungerechtigkeiten:
 14246|schweisser:n,s
 14247|schimmelig=3
 14248|legierungen:
 17303|zeitformen:
-17304|an:eck,ecke,eckend,eckende,eckendem,eckenden,eckender,eckendes,eckest,ecket,eckst,eckt,eckte,eckten,ecktest,ecktet,geecktt,geecktte,geeckttem,geecktten,geecktter,geeckttes,zuecken|eck=27
+17304|an:eck,ecke,eckend,eckende,eckendem,eckenden,eckender,eckendes,eckest,ecket,eckst,eckt,eckte,eckten,ecktest,ecktet,geecktt,geecktte,geeckttem,geecktten,geecktter,geeckttes,zuecken|eck=28
 14249|radrennens:
 17305|surfbrett=55
 17306|ruckenmuskulaturen:
@@ -14968,7 +14984,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14269|kopierpapier=0
 14270|redselig=3
 14271|volksentscheid=0
-14272|botanische=11|gartens:
+14272|botanische=10|gartens:
 17326|bahnstrecken:
 17327|gegossen=1|giess=47|goss=32
 17328|erubrig=2
@@ -15018,7 +15034,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17359|spendengeld:,e,ern,es,s
 17360|fahrradtouren:
 17361|fallschirmspringer:n,s
-17363|feiertag=0|gesetzliche=11
+17363|feiertag=0|gesetzliche=10
 17364|zellkern=0
 14295|missmutig=3
 14296|geworden=1|werde=58|wir:d,st|worden:|wurde=29
@@ -15028,7 +15044,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14298|moor=0
 14299|suppenkellen:
 17367|kollidier=2
-17368|verdunk=10
+17368|verdunk=11
 17369|abgas=190
 17370|gruppenphasen:
 14300|verhangnisvoll=3
@@ -15038,7 +15054,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17374|genom=5
 14302|fichten:
 17375|episch=3
-14304|gewirbelt=1|wirb=10
+14304|gewirbelt=1|wirb=11
 17376|ausgehviertel:n,s
 14305|ausschreibungen:
 17378|zerhack=2
@@ -15060,9 +15076,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17387|defizit=0
 17390|zivildienst=0
 14314|formatier=2
-17391|gescheffelt=1|scheff=10
+17391|gescheffelt=1|scheff=11
 17392|behellig=2
-17393|fliegende=11|untertassen:
+17393|fliegende=10|untertassen:
 17394|isolierungen:
 17395|hellblonde=4
 17396|hausstauballergien:
@@ -15109,11 +15125,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14329|schotter:n,s
 17427|bergwachten:
 17428|spirituosen:
-14330|flick=239|zusammen:flick,flicke,flickend,flickende,flickendem,flickenden,flickender,flickendes,flickest,flicket,flickst,flickt,flickte,flickten,flicktest,flicktet,geflickt,geflickte,geflicktem,geflickten,geflickter,geflicktes,zuflicken
+14330|flick=240|zusammen:flick,flicke,flickend,flickende,flickendem,flickenden,flickender,flickendes,flickest,flicket,flickst,flickt,flickte,flickten,flicktest,flicktet,geflickt,geflickte,geflicktem,geflickten,geflickter,geflicktes,zuflicken
 14331|gack=9|gegackert=1
 17429|rechtshander:n,s
 14333|hobel:n,s
-14334|lass=140|liess=140|nach=71
+14334|lass=141|liess=141|nach=71
 17430|an:bettel,bettele,bettelest,bettelet,bettelnd,bettelst,bettelt,bettelte,bettelten,betteltest,betteltet,bettle,bettlest,bettlet,gebettelt,gebettelte,gebetteltem,gebettelten,gebettelter,gebetteltes,zubetteln|bett:el an,ele an,elest an,elet an,elnd an,elst an,elt an,elte an,elten an,eltest an,eltet an,le an,lest an,let an
 17431|gescheuert=1|scheu=9
 17432|interstellare=4
@@ -15149,7 +15165,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14345|bissig=3
 14347|vorbestimmte=4
 14348|beschwichtig=2
-17454|tr:eib zusammen,eibe zusammen,eibest zusammen,eibet zusammen,eibst zusammen,eibt zusammen,ieb zusammen,iebe zusammen,ieben zusammen,iebest zusammen,iebet zusammen,iebst zusammen,iebt zusammen|zusammen=144
+17454|tr:eib zusammen,eibe zusammen,eibest zusammen,eibet zusammen,eibst zusammen,eibt zusammen,ieb zusammen,iebe zusammen,ieben zusammen,iebest zusammen,iebet zusammen,iebst zusammen,iebt zusammen|zusammen=145
 17455|maisfeld=7
 17456|umweltschutzer:n,s
 17457|taschenbuch=7
@@ -15180,7 +15196,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17478|ab:gesackt,gesackte,gesacktem,gesackten,gesackter,gesacktes,sack,sacke,sackend,sackende,sackendem,sackenden,sackender,sackendes,sackest,sacket,sackst,sackt,sackte,sackten,sacktest,sacktet,zusacken|sack=83
 17479|sprachkenntnis:,sen
 17480|achtelfinal=329
-17481|makab=150
+17481|makab=151
 17482|schwerfallig=3
 14358|nervenaufreibend=3
 17484|fussballfans:
@@ -15224,7 +15240,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17513|fondues:
 17514|gedichtband=0
 14372|dackel:n,s
-17515|getuschelt=1|tusch=10
+17515|getuschelt=1|tusch=11
 17516|fusionier=2
 17517|unmut=14
 17518|onlinehandels:
@@ -15263,7 +15279,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17544|livestreams:
 17545|sodawasser:n,s
 17548|unwetterwarnungen:
-14391|gepolstert=1|polster=142
+14391|gepolstert=1|polster=143
 17550|sauerstoffmasken:
 17551|regenwassers:
 14392|buchhandler:n,s
@@ -15286,7 +15302,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14402|wuchers:
 17563|blitzblanke=4
 17564|lottogewinn=0
-14403|geschwafelt=1|schwaf=10
+14403|geschwafelt=1|schwaf=11
 17566|leuchtreklamen:
 17567|digitalkameras:
 14404|ben:annte um,annten um,anntest um,anntet um,enn um,enne um,ennen um,ennest um,ennet um,ennst um,ennt um,ennte um,ennten um,enntest um,enntet um|um:benannt,benannte,benannten,benanntest,benanntet,benenn,benenne,benennend,benennende,benennendem,benennenden,benennender,benennendes,benennest,benennet,benennst,benennt,benennte,benennten,benenntest,benenntet,zubenennen
@@ -15309,7 +15325,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14408|kreisel:n,s
 17582|lithiums:
 17583|apparaturen:
-14409|verschimm=10
+14409|verschimm=11
 14410|vielseitig=3
 14411|unterlegscheiben:
 17585|zulassige=4
@@ -15317,7 +15333,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14412|kniekehlen:
 17587|meeresbrisen:
 13879|weib:e,er,ern,es,s,sen
-14413|gekribbelt=1|kribb=10
+14413|gekribbelt=1|kribb=11
 17589|seezungen:
 17590|trodelladens:
 17592|befremdlich=3
@@ -15370,7 +15386,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17632|sprungbrett=7
 17633|beglaubigte=4
 17634|speicherplatze:,n,s
-14426|gehobelt=1|hob=10
+14426|gehobelt=1|hob=11
 14427|undankbarkeiten:
 17635|skylines:
 17636|spiegelglatte=4
@@ -15412,7 +15428,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17662|selbstgerechte=6
 17663|oden:
 17664|bildnisse:,n,s
-17665|an=205|stimm=85
+17665|an=206|stimm=85
 17666|grossspurig=3
 17667|duschkabinen:
 14442|ungleiche=4
@@ -15424,7 +15440,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14447|uberw:ieg,iege,iegend,iegende,iegendem,iegenden,iegender,iegendes,iegest,ieget,iegst,iegt,iegte,iegten,iegtest,iegtet,og,oge,ogen,ogest,oget,ogst,ogt
 17669|imbissstand=0
 14448|geknetet=1|knete=8
-14449|gesprudelt=1|sprud=10
+14449|gesprudelt=1|sprud=11
 17670|heckscheiben:
 17671|kammerjager:n,s
 17672|urkundenfalschungen:
@@ -15445,7 +15461,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17679|nordwestliche=4
 17680|erbsensuppen:
 17681|sonntagsbratens:
-17682|kirchliche=11|trauungen:
+17682|kirchliche=10|trauungen:
 17683|zweckmassig=3
 14464|veruntreuungen:
 14465|erzfeind=0
@@ -15494,7 +15510,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14481|kopfstand=0
 14482|gefrassig=3
 14483|sperrmulls:
-14484|genorgelt=1|norg=10
+14484|genorgelt=1|norg=11
 17718|kultfilm=0
 17719|eisbahnen:
 14486|kompost:es,s
@@ -15597,8 +15613,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17780|gewitterwolken:
 17781|schalthebel:n,s
 17782|einarmige=4
-17783|mantr=52
-14535|kremp=401|um:gekrempelt,gekrempelte,gekrempeltem,gekrempelten,gekrempelter,gekrempeltes,krempel,krempele,krempelest,krempelet,krempelnd,krempelst,krempelt,krempelte,krempelten,krempeltest,krempeltet,kremple,kremplest,kremplet,zukrempeln
+17783|mantr=53
+14535|kremp=402|um:gekrempelt,gekrempelte,gekrempeltem,gekrempelten,gekrempelter,gekrempeltes,krempel,krempele,krempelest,krempelet,krempelnd,krempelst,krempelt,krempelte,krempelten,krempeltest,krempeltet,kremple,kremplest,kremplet,zukrempeln
 14536|start-ups:
 17784|wiedervereinigungen:
 17785|currypulver:n,s
@@ -15614,7 +15630,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14542|bewass=9
 14543|most=0
 17792|braus=12|gebraust=1
-17793|sied=401|um:gesiedelt,gesiedelte,gesiedeltem,gesiedelten,gesiedelter,gesiedeltes,siedel,siedele,siedelest,siedelet,siedelnd,siedelst,siedelt,siedelte,siedelten,siedeltest,siedeltet,siedle,siedlest,siedlet,zusiedeln
+17793|sied=402|um:gesiedelt,gesiedelte,gesiedeltem,gesiedelten,gesiedelter,gesiedeltes,siedel,siedele,siedelest,siedelet,siedelnd,siedelst,siedelt,siedelte,siedelten,siedeltest,siedeltet,siedle,siedlest,siedlet,zusiedeln
 14544|minigolfs:
 14546|segelflugzeug=0
 17794|aus:gerenkt,gerenkte,gerenktem,gerenkten,gerenkter,gerenktes,renk,renke,renkend,renkende,renkendem,renkenden,renkender,renkendes,renkst,renkt,renkte,renkten,renktest,renktet,zurenken|renk: aus,e aus,st aus,t aus,te aus,ten aus,test aus,tet aus
@@ -15625,7 +15641,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17800|nahnadeln:
 17801|mausefallen:
 17802|steuererstattungen:
-17803|gequengelt=1|queng=10
+17803|gequengelt=1|queng=11
 17804|erfinderische=4
 17805|epizentr=23
 17806|asthmaanfall=0
@@ -15660,7 +15676,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14558|reiher:n,s
 14560|nordlicht=7
 17830|linienrichter:n,s
-14561|ab:gerackert,gerackerte,gerackertem,gerackerten,gerackerter,gerackertes,racker,rackere,rackerest,rackeret,rackernd,rackerst,rackert,rackerte,rackerten,rackertest,rackertet,rackre,rackrest,rackret,zurackern|rack=164
+14561|ab:gerackert,gerackerte,gerackertem,gerackerten,gerackerter,gerackertes,racker,rackere,rackerest,rackeret,rackernd,rackerst,rackert,rackerte,rackerten,rackertest,rackertet,rackre,rackrest,rackret,zurackern|rack=165
 17832|zugabteil=0
 14562|sudokus:
 17833|collagen:
@@ -15668,8 +15684,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17835|breitschultrig=3
 17837|akustische=4
 17838|etuis:
-17839|aus:geklappt,geklappte,geklapptem,geklappten,geklappter,geklapptes,klapp,klappe,klappend,klappende,klappendem,klappenden,klappender,klappendes,klappest,klappet,klappst,klappt,klappte,klappten,klapptest,klapptet,zuklappen|klapp=143
-17840|standesamtliche=11|trauungen:
+17839|aus:geklappt,geklappte,geklapptem,geklappten,geklappter,geklapptes,klapp,klappe,klappend,klappende,klappendem,klappenden,klappender,klappendes,klappest,klappet,klappst,klappt,klappte,klappten,klapptest,klapptet,zuklappen|klapp=144
+17840|standesamtliche=10|trauungen:
 17841|hybridautos:
 14563|alpakas:
 17842|dreitagebart=0
@@ -15704,7 +15720,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17860|gepfuscht=1|pfusch=2
 17861|arbeitszeugnisse:,n,s
 17862|torchancen:
-14582|he:b hervor,be hervor,ben hervor,best hervor,bet hervor,bst hervor,bt hervor,rvorgehoben,rvorgehobene,rvorgehobenem,rvorgehobenen,rvorgehobener,rvorgehobenes,rvorheb,rvorhebe,rvorhebend,rvorhebende,rvorhebendem,rvorhebenden,rvorhebender,rvorhebendes,rvorhebest,rvorhebet,rvorhebst,rvorhebt,rvorhob,rvorhobe,rvorhoben,rvorhobest,rvorhobet,rvorhobst,rvorhobt,rvorhube,rvorhuben,rvorhubest,rvorhubet,rvorzuheben|hob=388|hube: hervor,n hervor,st hervor,t hervor
+14582|he:b hervor,be hervor,ben hervor,best hervor,bet hervor,bst hervor,bt hervor,rvorgehoben,rvorgehobene,rvorgehobenem,rvorgehobenen,rvorgehobener,rvorgehobenes,rvorheb,rvorhebe,rvorhebend,rvorhebende,rvorhebendem,rvorhebenden,rvorhebender,rvorhebendes,rvorhebest,rvorhebet,rvorhebst,rvorhebt,rvorhob,rvorhobe,rvorhoben,rvorhobest,rvorhobet,rvorhobst,rvorhobt,rvorhube,rvorhuben,rvorhubest,rvorhubet,rvorzuheben|hob=389|hube: hervor,n hervor,st hervor,t hervor
 14583|pfannenwender:n,s
 14584|umgehungsstrassen:
 17864|mulldeponien:
@@ -15730,7 +15746,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17881|ab:gemahnt,gemahnte,gemahntem,gemahnten,gemahnter,gemahntes,mahn,mahne,mahnend,mahnende,mahnendem,mahnenden,mahnender,mahnendes,mahnest,mahnet,mahnst,mahnt,mahnte,mahnten,mahntest,mahntet,zumahnen|mahn=15
 14590|gewissenhafte=6
 17882|irreparable=4
-17883|frost=10|gefrostelt=1
+17883|frost=11|gefrostelt=1
 14591|solidarisier=2
 17884|aktenmappen:
 17885|kundenzufriedenheiten:
@@ -15792,8 +15808,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 17925|feminismen:
 17926|mozzarellas:
 14616|strampler:n,s
-17927|fuhr: herum,e herum,en herum,est herum,et herum,st herum,t herum,te herum,ten herum,test herum,tet herum|herum=136
-14617|nachgeschmack=28
+17927|fuhr: herum,e herum,en herum,est herum,et herum,st herum,t herum,te herum,ten herum,test herum,tet herum|herum=137
+14617|nachgeschmack=25
 17928|schulranzens:
 17929|campingausrustungen:
 17930|saugroboter:n,s
@@ -15831,19 +15847,19 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14627|quitten:
 17957|erweich=2
 17958|halbzeitpausen:
-17959|fuhr: irre,e irre,en irre,est irre,et irre,st irre,t irre,te irre,ten irre,test irre,tet irre|irre=136
+17959|fuhr: irre,e irre,en irre,est irre,et irre,st irre,t irre,te irre,ten irre,test irre,tet irre|irre=137
 17960|walderdbeeren:
 14628|kopfsteinpflaster:n,s
 14629|unwegsam=3
 17961|seebarsch=0
 17964|mobiliar=5
 14630|abgetragene=4
-14631|hag=150
+14631|hag=151
 17966|perfektionisten:
 17967|medikamentenschrank=0
 14632|larchen:
 14633|schneeglockchens:
-14634|verkab=10
+14634|verkab=11
 17969|behordengang=0
 14635|elfmeter:n,s
 17971|revolutionier=2
@@ -15893,7 +15909,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14644|oktoberfest=0
 18014|segment=0
 18015|geglattet=1|glatte=8
-18016|gekrumelt=1|krum=10
+18016|gekrumelt=1|krum=11
 18017|eintraglich=3
 14645|liegestutze:,n,s
 14646|gehockt=1|hock=2
@@ -15904,9 +15920,9 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18023|stirnlampen:
 18024|leertasten:
 14648|verschraub=2
-14649|getadelt=1|tad=10
+14649|getadelt=1|tad=11
 18025|mittater:n,s
-14650|dominikanische=11|republiken:
+14650|dominikanische=10|republiken:
 18026|kajaks:
 18027|teilzeitstellen:
 14652|kontraproduktiv=3
@@ -15921,7 +15937,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18034|mieterschutze:,n,s
 18035|chaoten:
 18036|generationenkonflikt=0
-18037|tiefkuhlpizz=52
+18037|tiefkuhlpizz=53
 18038|windboen:
 18039|grippeimpfungen:
 14655|lehrreich=3
@@ -15933,7 +15949,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18044|kletterseil=0
 18045|kleinkarierte=6
 18046|desinteresses:
-18047|ab:gemagert,gemagerte,gemagertem,gemagerten,gemagerter,gemagertes,mager,magere,magerest,mageret,magernd,magerst,magert,magerte,magerten,magertest,magertet,magre,magrest,magret,zumagern|mag=164
+18047|ab:gemagert,gemagerte,gemagertem,gemagerten,gemagerter,gemagertes,mager,magere,magerest,mageret,magernd,magerst,magert,magerte,magerten,magertest,magertet,magre,magrest,magret,zumagern|mag=165
 18048|geologische=4
 18050|geschaumt=1|schaum=2
 18051|hahnchenfilets:
@@ -15955,7 +15971,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18067|fitnesstrainer:n,s
 18068|an:dunste,dunstend,dunstende,dunstendem,dunstenden,dunstender,dunstendes,dunstest,dunstet,dunstete,dunsteten,dunstetest,dunstetet,gedunstet,gedunstete,gedunstetem,gedunsteten,gedunsteter,gedunstetes,zudunsten|dunste: an,st an,t an,te an,ten an,test an,tet an
 18069|zoowarter:n,s
-14660|hortensie=11
+14660|hortensie=10
 18070|bauschutt=14
 14661|treuherzig=3
 18071|bevolkerungswachstums:
@@ -15988,13 +16004,13 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18095|layouts:
 18096|psychotherapien:
 18097|satiren:
-18098|aus:gekugelt,gekugelte,gekugeltem,gekugelten,gekugelter,gekugeltes,kugel,kugele,kugelest,kugelet,kugelnd,kugelst,kugelt,kugelte,kugelten,kugeltest,kugeltet,kugle,kuglest,kuglet,zukugeln|kug=395
+18098|aus:gekugelt,gekugelte,gekugeltem,gekugelten,gekugelter,gekugeltes,kugel,kugele,kugelest,kugelet,kugelnd,kugelst,kugelt,kugelte,kugelten,kugeltest,kugeltet,kugle,kuglest,kuglet,zukugeln|kug=396
 18100|lernkarten:
 14670|periodensystems:
 18101|millionenstadte:,n
 14671|schornsteinfeger:n,s
 18102|headhunter:n,s
-14672|auf=221|heb=43|hob=43|hube=277
+14672|auf=222|heb=43|hob=43|hube=277
 18103|gemuht=1|muh=2
 18104|artensterbens:
 18105|heissklebepistolen:
@@ -16007,7 +16023,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18110|weinproben:
 14675|tapezier=2
 14676|dekorativ=3
-18111|besud=10
+18111|besud=11
 18112|walzer:n,s
 18113|rollfeld=7
 18114|verhute=8
@@ -16017,7 +16033,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18119|mautstellen:
 18120|ordnungswidrigkeiten:
 18121|novellen:
-18122|prise=11
+18122|prise=10
 14677|sesshafte=6
 18123|wollmutzen:
 14678|ab:gehartet,gehartete,gehartetem,geharteten,geharteter,gehartetes,harte,hartend,hartende,hartendem,hartenden,hartender,hartendes,hartest,hartet,hartete,harteten,hartetest,hartetet,zuharten|harte=193
@@ -16031,11 +16047,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18130|gurtelschnallen:
 14682|feuerfeste=6
 14683|drang=2|gedrangt=1
-18131|betaubungen:|ortliche=11
+18131|betaubungen:|ortliche=10
 14684|gegenseitigkeiten:
 14685|unterholze=16
 14686|qualende=4
-14687|ein:gewandert,gewanderte,gewandertem,gewanderten,gewanderter,gewandertes,wander,wandere,wanderest,wanderet,wandernd,wanderst,wandert,wanderte,wanderten,wandertest,wandertet,wandre,wandrest,wandret,zuwandern|wand=195
+14687|ein:gewandert,gewanderte,gewandertem,gewanderten,gewanderter,gewandertes,wander,wandere,wanderest,wanderet,wandernd,wanderst,wandert,wanderte,wanderten,wandertest,wandertet,wandre,wandrest,wandret,zuwandern|wand=196
 18132|kunstfasern:
 14688|zweisprachige=4
 14689|operetten:
@@ -16124,7 +16140,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18204|ausflugsziel=0
 14714|beglaubigungen:
 14715|pradikat=5
-14716|heb: unter,e unter,est unter,et unter,st unter,t unter|hob=234|hube: unter,n unter,st unter,t unter|unter=221
+14716|heb: unter,e unter,est unter,et unter,st unter,t unter|hob=235|hube: unter,n unter,st unter,t unter|unter=222
 18205|gartenteich=0
 18206|grabrauber:n,s
 18207|darmspiegelungen:
@@ -16145,7 +16161,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18219|orcas:
 18220|hundesitter:n,s
 18222|gehaltsverhandlungen:
-18223|mahnmal=28
+18223|mahnmal=25
 14722|zugbrucken:
 14723|setz: voraus,e voraus,en voraus,est voraus,et voraus,t voraus,te voraus,ten voraus,test voraus,tet voraus|voraus=59
 14724|verdunn=2
@@ -16209,7 +16225,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18261|reiseapotheken:
 18262|stornierungen:
 18263|bronzezeiten:
-14750|geknebelt=1|kneb=10
+14750|geknebelt=1|kneb=11
 18264|kutter:n,s
 14751|imker:n,s
 18265|ebne=8|geebnet=1
@@ -16223,7 +16239,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18273|sprints:
 18274|stiefelette:
 14753|heizlufter:n,s
-14754|gewatschelt=1|watsch=10
+14754|gewatschelt=1|watsch=11
 14755|verharmlos=12
 14756|sch:ieb unter,iebe unter,ieben unter,iebest unter,iebet unter,iebst unter,iebt unter,ob unter,obe unter,oben unter,obest unter,obet unter,obst unter,obt unter|unter=318
 14757|hagelkorn=7
@@ -16299,11 +16315,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18319|gleich=40|stell: gleich,e gleich,en gleich,est gleich,et gleich,st gleich,t gleich,te gleich,ten gleich,test gleich,tet gleich
 18320|bullauge:n,s
 18321|backgammons:
-18322|magm=52
+18322|magm=53
 18323|futternapf=0
 14791|haarreif=0
 18324|bauerchens:
-18326|ein=409|roll=91
+18326|ein=410|roll=91
 18327|savannen:
 18329|silvesterabend=5
 14792|nagelschneider:n,s
@@ -16333,7 +16349,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14797|krokusse:,n
 18352|schmuddelig=3
 18353|strafraum=0
-18354|gestalte=362|um:gestalte,gestaltend,gestaltende,gestaltendem,gestaltenden,gestaltender,gestaltendes,gestaltest,gestaltet,gestaltete,gestalteten,gestaltetest,gestaltetet,zugestalten
+18354|gestalte=363|um:gestalte,gestaltend,gestaltende,gestaltendem,gestaltenden,gestaltender,gestaltendes,gestaltest,gestaltet,gestaltete,gestalteten,gestaltetest,gestaltetet,zugestalten
 18355|mieder:n,s
 14798|topf: um,e um,st um,t um,te um,ten um,test um,tet um|um:getopft,getopfte,getopftem,getopften,getopfter,getopftes,topf,topfe,topfend,topfende,topfendem,topfenden,topfender,topfendes,topfst,topft,topfte,topften,topftest,topftet,zutopfen
 18356|gotisch=3
@@ -16350,7 +16366,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18367|insektensprays:
 18368|dachbalkens:
 18369|lippenbalsam=5
-18370|leibeigene=11
+18370|leibeigene=10
 18371|geistesgegenwartige=4
 18372|knappheiten:
 14800|mahdrescher:n,s
@@ -16382,15 +16398,15 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18400|rettich=5
 18401|karaffen:
 18402|nummerier=2
-18403|geruckelt=1|ruck=10
-18404|zweckehe=11
+18403|geruckelt=1|ruck=11
+18404|zweckehe=10
 18405|zeckenbisse:,n,s
 18406|zuschauerraum=0
 18407|steinbock=0
 18408|gartnereien:
 14804|abholzungen:
 14806|mittelfeldspieler:n,s
-18409|fresk=396
+18409|fresk=397
 18410|schlusseldienst=0
 18411|ruckenlehnen:
 18412|quereinsteiger:n,s
@@ -16433,14 +16449,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14831|bundestag=0
 14832|fremdenfeindlichkeiten:
 14833|winzer:n,s
-14840|ab=414|grenz=96
-14841|ab=406|werte=76
+14840|ab=415|grenz=96
+14841|ab=407|werte=76
 14842|befeuchte=8
 14843|enteigne=8
 14844|entwerte=8
 14845|gestikulier=2
 14846|prophezei=2
-14847|full: um,e um,est um,et um,st um,t um,te um,ten um,test um,tet um|um=220
+14847|full: um,e um,est um,et um,st um,t um,te um,ten um,test um,tet um|um=221
 14848|unterteil=2
 14849|verallgemein=9
 14850|anpassungsfahig=3
@@ -16467,20 +16483,20 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14873|missverhaltnisse:,n,s
 14874|griesse:,n,s
 14875|pfifferling=5
-14877|an:gespornt,gespornte,gesporntem,gespornten,gespornter,gesporntes,sporn,sporne,spornend,spornende,spornendem,spornenden,spornender,spornendes,spornest,spornet,spornst,spornt,spornte,spornten,sporntest,sporntet,zuspornen|sporn=27
+14877|an:gespornt,gespornte,gesporntem,gespornten,gespornter,gesporntes,sporn,sporne,spornend,spornende,spornendem,spornenden,spornender,spornendes,spornest,spornet,spornst,spornt,spornte,spornten,sporntest,sporntet,zuspornen|sporn=28
 14878|vereinheitlich=20
 14879|aufzahlungen:
 14880|farbenblinde=4
 14881|ozonloch=7
 14882|grossraumburos:
-14883|getaumelt=1|taum=10
+14883|getaumelt=1|taum=11
 14884|nordmazedoniene=4
 14885|weltlich=3
 14886|rechenschaftspflichten:
 14887|abbau=0
 14888|blatterteig=0
 14889|unermudlich=3
-14890|insel:|kanarische=138
+14890|insel:|kanarische=139
 14891|semmelbroseln:
 14892|benachteiligt=3
 14893|brache=4
@@ -16510,7 +16526,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14921|besonnen=3
 14922|strandkorb=0
 14923|erhasch=2
-14924|ausgelass=203
+14924|ausgelass=204
 14925|gemeinnutzig=3
 14926|unbefristete=4
 14927|stichsagen:
@@ -16558,7 +16574,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14974|stillschweigende=4
 14975|entlock=2
 14976|ger=89
-14977|gekritzelt=1|kritz=10
+14977|gekritzelt=1|kritz=11
 14978|multivitaminsaft=0
 14979|laubwald=7
 14980|nadelwald=7
@@ -16569,22 +16585,22 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 14985|abschreckungen:
 14986|klettersteig=5
 14987|gekauert=1|kau=9
-14988|aus:gelagert,gelagerte,gelagertem,gelagerten,gelagerter,gelagertes,lager,lagere,lagerest,lageret,lagernd,lagerst,lagert,lagerte,lagerten,lagertest,lagertet,lagre,lagrest,lagret,zulagern|lag=242
+14988|aus:gelagert,gelagerte,gelagertem,gelagerten,gelagerter,gelagertes,lager,lagere,lagerest,lageret,lagernd,lagerst,lagert,lagerte,lagerten,lagertest,lagertet,lagre,lagrest,lagret,zulagern|lag=243
 14991|ausgrenzungen:
-14992|an:gehimmelt,gehimmelte,gehimmeltem,gehimmelten,gehimmelter,gehimmeltes,himmel,himmele,himmelest,himmelet,himmelnd,himmelst,himmelt,himmelte,himmelten,himmeltest,himmeltet,himmle,himmlest,himmlet,zuhimmeln|himm=232
+14992|an:gehimmelt,gehimmelte,gehimmeltem,gehimmelten,gehimmelter,gehimmeltes,himmel,himmele,himmelest,himmelet,himmelnd,himmelst,himmelt,himmelte,himmelten,himmeltest,himmeltet,himmle,himmlest,himmlet,zuhimmeln|himm=233
 14993|halbleiter:n,s
-14995|getorkelt=1|tork=10
-14996|gehakelt=1|hak=10
-14998|gerunzelt=1|runz=10
+14995|getorkelt=1|tork=11
+14996|gehakelt=1|hak=11
+14998|gerunzelt=1|runz=11
 15000|eselsbrucken:
-15001|arabische=138|emirat=35|vereinigte=138
+15001|arabische=139|emirat=35|vereinigte=139
 18430|gestrampelt=1|stramp=122
 18431|umgarn=2
 18432|geteert=1|teer=2
 18433|verleumde=8
 18434|geprasselt=1|prass=122
 18435|verschanz=12
-18436|ein:gemauert,gemauerte,gemauertem,gemauerten,gemauerter,gemauertes,mauer,mauere,mauerest,maueret,mauernd,mauerst,mauert,mauerte,mauerten,mauertest,mauertet,maure,maurest,mauret,zumauern|mau=195
+18436|ein:gemauert,gemauerte,gemauertem,gemauerten,gemauerter,gemauertes,mauer,mauere,mauerest,maueret,mauernd,mauerst,mauert,mauerte,mauerten,mauertest,mauertet,maure,maurest,mauret,zumauern|mau=196
 18437|strukturier=2
 18438|verseng=2
 18439|exkommunizier=20
@@ -16593,7 +16609,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18442|einsiedlerkrebse:,n,s
 18443|katamaran=5
 18444|tretboot=0
-18445|geschnorchelt=1|schnorch=10
+18445|geschnorchelt=1|schnorch=11
 18446|neoprenanzug=5
 18447|regatten:
 18448|pottwal=0
@@ -16607,8 +16623,8 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18456|regentonnen:
 18457|beerenstrauch=7
 18458|kletterpflanzen:
-18459|vered=10
-18460|schn:eide zuruck,eidest zuruck,eidet zuruck,itt zuruck,itte zuruck,itten zuruck,ittest zuruck,ittet zuruck|zuruck=137
+18459|vered=11
+18460|schn:eide zuruck,eidest zuruck,eidet zuruck,itt zuruck,itte zuruck,itten zuruck,ittest zuruck,ittet zuruck|zuruck=138
 18461|mehrjahrige=4
 18462|petunien:
 18463|chrysanthemen:
@@ -16639,7 +16655,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18489|flohhalsband=7
 18490|rennmause:,n
 18491|co2-ausstosse:,n,s
-18492|fussabdruck=0|okologische=11
+18492|fussabdruck=0|okologische=10
 18496|mehrwegflaschen:
 18497|verwerte: wieder,n wieder,st wieder,t wieder,te wieder,ten wieder,test wieder,tet wieder|wieder:verwerte,verwertend,verwertende,verwertendem,verwertenden,verwertender,verwertendes,verwertest,verwertet,verwertete,verwerteten,verwertetest,verwertetet,zuverwerten
 18498|kompostier=2
@@ -16664,7 +16680,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18519|altersfreigaben:
 18520|sachbuch=7
 18521|dichterinnen:
-18522|vorwort=28
+18522|vorwort=25
 18523|nachwort=0
 18524|horbuch=7
 18525|geschmokert=1|schmok=9
@@ -16711,23 +16727,23 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18572|festreden:
 18573|hexenkessel:n,s
 18574|feuerspeiende=4
-18575|gestiefelte=11|kater:n,s
+18575|gestiefelte=10|kater:n,s
 18576|tarnkappen:
 18577|zentauren:
 18578|halbgott=7
 18579|burggrabens:
 18581|cliffhanger:n,s
 18582|erzahlstil=0
-18583|glaserne=11|schuh=0
+18583|glaserne=10|schuh=0
 18584|garnrollen:
 18585|nadelkissens:
 18586|gesaumt=1|saum=2
-18587|auf=412|trenn=17
+18587|auf=413|trenn=17
 18588|klettverschlusse:,n,s
 18589|spinnrad=7
 18590|steppdecken:
 18591|bastelscheren:
-18592|auf:fadel,fadele,fadelest,fadelet,fadelnd,fadelst,fadelt,fadelte,fadelten,fadeltest,fadeltet,fadle,fadlest,fadlet,gefadelt,gefadelte,gefadeltem,gefadelten,gefadelter,gefadeltes,zufadeln|fad=382
+18592|auf:fadel,fadele,fadelest,fadelet,fadelnd,fadelst,fadelt,fadelte,fadelten,fadeltest,fadeltet,fadle,fadlest,fadlet,gefadelt,gefadelte,gefadeltem,gefadelten,gefadelter,gefadeltes,zufadeln|fad=383
 18593|origamis:
 18594|schablonen:
 18595|modellbaus:
@@ -16752,7 +16768,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18616|o-busse:,n,s
 18617|haltestangen:
 18618|ersatzverkehr=0
-18619|ermassigte=11|fahrkarten:
+18619|ermassigte=10|fahrkarten:
 18621|hotelketten:
 18622|ferienresorts:
 18623|kuhlwassers:
@@ -16792,7 +16808,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18661|entkalk=2
 18663|verfarb=2
 18664|topfkratzer:n,s
-18665|aus=163|raum=21
+18665|aus=164|raum=21
 18666|teppichklopfer:n,s
 18667|durch:geluftet,geluftete,geluftetem,gelufteten,gelufteter,geluftetes,lufte,luftend,luftende,luftendem,luftenden,luftender,luftendes,luftest,luftet,luftete,lufteten,luftetest,luftetet,zuluften|lufte: durch,n durch,st durch,t durch,te durch,ten durch,test durch,tet durch
 18668|duftkerzen:
@@ -16821,10 +16837,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18691|abrissbirnen:
 18692|dachstuhl=0
 18693|giebel:n,s
-18694|tragende=11|wande:,n
+18694|tragende=10|wande:,n
 18695|gipskartonplatten:
 18696|spachtelmassen:
-18697|verspacht=10
+18697|verspacht=11
 18698|lackier=2
 18699|kleister:n,s
 18700|fliesenleger:n,s
@@ -16851,11 +16867,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18722|kommunikativ=3
 18723|gehaltsvorstellungen:
 18724|initiativbewerbungen:
-18725|auswahlen:|engere=11
+18725|auswahlen:|engere=10
 18728|beglaubig=2
-18729|beglaubigte=11|kopien:
-18730|doppelte=11|staatsburgerschaften:
-18731|burg=195|ein:burger,burgere,burgerest,burgeret,burgernd,burgerst,burgert,burgerte,burgerten,burgertest,burgertet,burgre,burgrest,burgret,geburgert,geburgerte,geburgertem,geburgerten,geburgerter,geburgertes,zuburgern
+18729|beglaubigte=10|kopien:
+18730|doppelte=10|staatsburgerschaften:
+18731|burg=196|ein:burger,burgere,burgerest,burgeret,burgernd,burgerst,burgert,burgerte,burgerten,burgertest,burgertet,burgre,burgrest,burgret,geburgert,geburgerte,geburgertem,geburgerten,geburgerter,geburgertes,zuburgern
 18732|steuerklassen:
 18733|ab=59|setz=96
 18734|steuerbescheid=0
@@ -16883,7 +16899,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18759|mandelentzundungen:
 18760|hexenschusses:
 18761|bandscheiben:
-18766|seitenlagen:|stabile=11
+18766|seitenlagen:|stabile=10
 18767|druckverband=0
 18768|nachbebens:
 18769|atemschutzmasken:
@@ -16903,7 +16919,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18785|haarklammern:
 18786|milchpumpen:
 18787|babytragen:
-18788|befruchtungen:|kunstliche=11
+18788|befruchtungen:|kunstliche=10
 18789|ge=36|ging=13
 18790|babysocke:
 18791|draufgangerisch=3
@@ -16932,7 +16948,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18814|zahnlose=4
 18815|sechseck=0
 18816|achteck=0
-18817|prism=52
+18817|prism=53
 18818|zickzacklinien:
 18819|diagonalen:
 18820|dreieckige=4
@@ -16943,7 +16959,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18826|halbkreise:,n,s
 18828|gemacht=1|mach=2
 18830|gesessen=1|sass=32|sitz=47
-18831|punkt=0|springende=11
+18831|punkt=0|springende=10
 18832|dazu=50|gab: dazu,e dazu,en dazu,est dazu,et dazu,st dazu,t dazu|geb:e dazu,en dazu,est dazu,et dazu,t dazu|gib: dazu,st dazu,t dazu
 18833|br=123|gebracht=1
 18834|verg=79
@@ -16968,7 +16984,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18863|kirschtorten:
 18864|waffeleisens:
 18865|baisers:
-18866|gehackte=138|mandel:
+18866|gehackte=139|mandel:
 18867|zitronenschalen:
 18868|industrialisierungen:
 18869|nachkriegszeiten:
@@ -16982,10 +16998,10 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18879|rudergerat=0
 18880|yogamatten:
 18881|dehnubungen:
-18882|schweissband=28
+18882|schweissband=25
 18883|schrittzahler:n,s
 18884|trizepse:,n,s
-18885|eiweissshake=11
+18885|eiweissshake=10
 18886|dopings:
 18887|marathonlaufer:n,s
 18888|walkings:
@@ -16996,7 +17012,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18893|elfmeterschiessens:
 18894|videobeweise:,n,s
 18895|konter:n,s
-18896|dribb=10|gedribbelt=1
+18896|dribb=11|gedribbelt=1
 18897|latten:
 18898|schienbeinschoner:n,s
 18899|tabellenfuhrer:n,s
@@ -17056,14 +17072,14 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18968|unternehmensberatungen:
 18969|energiesparlampen:
 18970|auswanderer:n,s
-18971|ab:blatter,blattere,blatterest,blatteret,blatternd,blatterst,blattert,blatterte,blatterten,blattertest,blattertet,blattre,blattrest,blattret,geblattert,geblatterte,geblattertem,geblatterten,geblatterter,geblattertes,zublattern|blatt=164
+18971|ab:blatter,blattere,blatterest,blatteret,blatternd,blatterst,blattert,blatterte,blatterten,blattertest,blattertet,blattre,blattrest,blattret,geblattert,geblatterte,geblattertem,geblatterten,geblatterter,geblattertes,zublattern|blatt=165
 18972|ab:geklungen,geklungene,geklungenem,geklungenen,geklungener,geklungenes,klang,klange,klangen,klangest,klanget,klangst,klangt,kling,klinge,klingend,klingende,klingendem,klingenden,klingender,klingendes,klingest,klinget,klingst,klingt,zuklingen|kl:ang ab,ange ab,angen ab,angest ab,anget ab,angst ab,angt ab,ing ab,inge ab,ingen ab,ingest ab,inget ab,ingst ab,ingt ab
 18973|ab=296|zeichne=76
-18974|an=403|gl:eich an,eiche an,eichen an,eichest an,eichet an,eichst an,eicht an,ich an,iche an,ichen an,ichest an,ichet an,ichst an,icht an
+18974|an=404|gl:eich an,eiche an,eichen an,eichest an,eichet an,eichst an,eicht an,ich an,iche an,ichen an,ichest an,ichet an,ichst an,icht an
 18975|auf:geknopft,geknopfte,geknopftem,geknopften,geknopfter,geknopftes,knopf,knopfe,knopfend,knopfende,knopfendem,knopfenden,knopfender,knopfendes,knopfest,knopfet,knopfst,knopft,knopfte,knopften,knopftest,knopftet,zuknopfen|knopf=17
 18976|auf:gerustet,gerustete,gerustetem,gerusteten,gerusteter,gerustetes,ruste,rustend,rustende,rustendem,rustenden,rustender,rustendes,rustest,rustet,rustete,rusteten,rustetest,rustetet,zurusten|ruste=104
 18977|auf:gespalten,gespaltene,gespaltenem,gespaltenen,gespaltener,gespaltenes,spalte,spaltend,spaltende,spaltendem,spaltenden,spaltender,spaltendes,spaltest,spaltet,spaltete,spalteten,spaltetest,spaltetet,zuspalten|spalte=104
-18978|auf:gestapelt,gestapelte,gestapeltem,gestapelten,gestapelter,gestapeltes,stapel,stapele,stapelest,stapelet,stapelnd,stapelst,stapelt,stapelte,stapelten,stapeltest,stapeltet,staple,staplest,staplet,zustapeln|stap=382
+18978|auf:gestapelt,gestapelte,gestapeltem,gestapelten,gestapelter,gestapeltes,stapel,stapele,stapelest,stapelet,stapelnd,stapelst,stapelt,stapelte,stapelten,stapeltest,stapeltet,staple,staplest,staplet,zustapeln|stap=383
 18979|aus:gelotet,gelotete,gelotetem,geloteten,geloteter,gelotetes,lote,lotend,lotende,lotendem,lotenden,lotender,lotendes,lotest,lotet,lotete,loteten,lotetest,lotetet,zuloten|lote=34
 18980|dosier=2
 18981|dos=12|gedost=1
@@ -17074,16 +17090,16 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 18986|entstell=2
 18987|flimm=9|geflimmert=1
 18988|geknittert=1|knitt=9
-18989|gelispelt=1|lisp=10
+18989|gelispelt=1|lisp=11
 18990|gelodert=1|lod=9
 18991|modernisier=2
 18992|bess:er nach,ere nach,erest nach,eret nach,ernd nach,erst nach,ert nach,erte nach,erten nach,ertest nach,ertet nach,re nach,rest nach,ret nach|nach:besser,bessere,besserest,besseret,bessernd,besserst,bessert,besserte,besserten,bessertest,bessertet,bessre,bessrest,bessret,gebessert,gebesserte,gebessertem,gebesserten,gebesserter,gebessertes,zubessern
 18993|genieselt=1|nies=122
 18994|privatisier=2
 18995|randalier=2
-18996|geraspelt=1|rasp=10
+18996|geraspelt=1|rasp=11
 18997|gesattigt=1|sattig=2
-18998|geschlangelt=1|schlang=10
+18998|geschlangelt=1|schlang=11
 18999|subventionier=2
 19000|majoran=5
 19001|kapern:
@@ -17092,7 +17108,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 19004|entenbruste:,n
 19005|lammkotelett=5
 19006|rinderfilets:
-19008|ei=55|gekochte=11
+19008|ei=55|gekochte=10
 19009|nuss-nougat-creme:n,s
 19010|tiefkuhlgemuse:n,s
 19011|zwischenmahlzeiten:
@@ -17195,7 +17211,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 19120|amphibien:
 19121|weichtier=0
 19122|wirbeltier=0
-19123|bedrohte=11|tierarten:
+19123|bedrohte=10|tierarten:
 19124|galoppier=2
 19125|gleitsichtbrillen:
 19127|weitsichtigkeiten:
@@ -17233,12 +17249,12 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 19166|deinstallier=20
 19167|sattelschlepper:n,s
 19168|bremsspuren:
-19169|benzin=5|bleifreie=11
+19169|benzin=5|bleifreie=10
 19170|mittelstreifens:
 19171|ein:geparkt,geparkte,geparktem,geparkten,geparkter,geparktes,park,parke,parkend,parkende,parkendem,parkenden,parkender,parkendes,parkest,parket,parkst,parkt,parkte,parkten,parktest,parktet,zuparken|park=91
 19172|reiseadapter:n,s
 19173|aussichtsturm=0
-19174|einkaufens:|zollfreie=11
+19174|einkaufens:|zollfreie=10
 19175|fachwerkhause=16
 19176|schiebeturen:
 19177|turspion=5
@@ -17246,11 +17262,11 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 19179|himmelbett=0
 19180|handtuchhalter:n,s
 19181|seifenschalen:
-19185|misstrauensvot=238
+19185|misstrauensvot=239
 19186|ausnahmeregelungen:
 19187|amtsgericht=0
 19188|verfassungsgericht=0
-19189|aussergerichtliche=11|vergleich=0
+19189|aussergerichtliche=10|vergleich=0
 19190|widerrufsrecht=0
 19191|migrationshintergrund=5
 19192|einburgerungstest:es,s
@@ -17270,7 +17286,7 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 19207|schultuten:
 19208|collegeblock=0
 19209|zwischenprufungen:
-19211|befristete=11|vertrag=0
+19211|befristete=10|vertrag=0
 19212|teekuchen:
 19213|saisonarbeiter:n,s
 19214|hilfsarbeiter:n,s
@@ -17318,4 +17334,55 @@ gegrenzt,gegrenzte,gegrenztem,gegrenzten,gegrenzter,gegrenztes,grenz,grenze,gren
 19266|diagonale=4
 19267|prahistorische=4
 19269|atzend=3
+19291|messwert=0
+19292|messgerat=0
+19293|messfehler:n,s
+19294|messunsicherheiten:
+19295|messreihen:
+19296|versuchsaufbau=195
+19297|physikerinnen:
+19298|doktorandinnen:
+19299|betreuer:n,s
+19300|fachzeitschriften:
+19301|laborbuch=7
+19302|strahlenschutze:,s
+19303|stromstarken:
+19304|ladungen:
+19305|elektrische=10|feld=25
+19306|leiter:n,s
+19307|geleitet=1|leite=8
+19308|supraleiter:n,s
+19309|oszilloskop=5
+19310|rauschens:
+19311|linsen:
+19312|laserstrahl=0
+19313|glasfasern:
+19314|reflexionen:
+19315|schwingungen:
+19316|schall=0
+19318|raumtemperaturen:
+19319|flussige=10|stickstoff=14
+19320|gasformige=4
+19321|leistungen:
+19322|impulse:,n,s
+19323|drehimpulse:,n,s
+19324|wechselwirkungen:
+19325|grossen:|physikalische=10
+19326|naturgesetze:,n,s
+19327|variablen:
+19328|konstanten:
+19329|naherungen:
+19330|ableitungen:
+19331|integral=5
+19332|vektor:en,s
+19333|achsen:
+19334|messpunkt=0
+19335|histogramm=5
+19336|standardabweichungen:
+19338|proportional=3
+19339|skript=0
+19340|halbwertszeiten:
+19341|kernfusionen:
+19342|teilchenbeschleuniger:n,s
+19343|neutrinos:
 ` };

@@ -2498,6 +2498,7 @@ window.WORDS = `
 2337|die Straßenbahn|the tram|el tranvía|трамвай|le tramway|il tram|travel vehicles train city
 2338|Erinnerst du dich?|Do you remember?|¿Te acuerdas?|Ты помнишь?|Tu te souviens ?|Ti ricordi?|phrases thinking
 2339|der Zeh|the toe|el dedo del pie|палец ноги|l'orteil|il dito del piede|health body
+19271|die Wärme|the warmth|el calor (agradable)|тепло|la chaleur (douce)|il calore|nature weather home
 2340|duschen|to shower|ducharse|принимать душ|se doucher|fare la doccia|home verbs care
 2341|der Neffe|the nephew|el sobrino|племянник|le neveu|il nipote (di zio)|home family
 2342|der Aufzug|the lift|el ascensor|лифт|l'ascenseur|l'ascensore|travel hotel renting vehicles
@@ -2998,6 +2999,7 @@ window.WORDS = `
 2740|dennoch|even so|aun así|всё-таки|malgré tout|eppure|basics
 2741|amerikanisch|American|estadounidense|американский|américain|americano|basics adjectives countries
 2742|herankommen|to come closer|acercarse (llegar hasta)|подойти близко|approcher|avvicinarsi (farsi sotto)|movement verbs
+19272|abnehmen (weniger werden)|to decrease|disminuir|уменьшаться|diminuer|diminuire (calare)|physics verbs
 2743|hinstellen|to put down (upright)|colocar de pie|поставить|poser debout|mettere in piedi|movement verbs
 2744|der Dämon|the demon|el demonio|демон|le démon|il demone|society religion fairytales
 2745|die Tropfen|the drops|las gotas|капли|les gouttes|le gocce|health doctor care
@@ -3198,6 +3200,7 @@ window.WORDS = `
 18910|achtundachtzig|eighty-eight|ochenta y ocho|восемьдесят восемь|quatre-vingt-huit|ottantotto|numbers
 2851|eintreten|to step inside|pasar adentro|входить внутрь|entrer à l'intérieur|entrare (passo)|movement verbs
 2852|dankbar|grateful|agradecido|благодарный|reconnaissant|grato|feelings adjectives
+19273|Gibt es noch Fragen?|Are there any more questions?|¿Hay más preguntas?|Есть ещё вопросы?|Y a-t-il encore des questions ?|Ci sono altre domande?|phrases physics work school
 2853|betrügen (Partner)|to cheat on|poner los cuernos|изменять|tromper (son partenaire)|tradire (partner)|feelings love verbs
 2854|der Besitzer|the owner|el dueño|владелец|le possesseur|il proprietario|law renting
 15151|Vorsicht, Stufe!|Mind the step!|¡Cuidado con el escalón!|Осторожно, ступенька!|Attention à la marche !|Attenti al gradino!|phrases travel
@@ -3298,6 +3301,7 @@ window.WORDS = `
 2947|die Spielregel|the rule of the game|la regla del juego|правило игры|la règle du jeu|la regola del gioco|leisure games
 2948|startklar|ready to go|listo para salir|готовый к старту|prêt à partir|pronto a partire|travel
 15160|Halten Sie bitte hier!|Please stop here!|¡Pare aquí, por favor!|Остановите здесь, пожалуйста!|Arrêtez-vous ici, s'il vous plaît !|Si fermi qui, per favore!|phrases travel
+19274|einstellen (Gerät)|to adjust (device)|ajustar (aparato)|настраивать|régler (appareil)|regolare (apparecchio)|physics technology verbs
 2949|duften|to smell nice|oler bien|благоухать|sentir bon|profumare|movement verbs
 2950|der Schmuck|the jewellery|las joyas|украшения|les bijoux|i gioielli|shopping clothes crafts
 2951|Schön, dich kennenzulernen.|Nice to meet you.|Encantado de conocerte.|Приятно познакомиться.|Ravi de faire ta connaissance.|Piacere di conoscerti.|phrases basics smalltalk
@@ -4498,6 +4502,7 @@ window.WORDS = `
 8060|die Bohrmaschine|the drill|el taladro|дрель|la perceuse|il trapano|home tools building
 8250|der Praktikant|the intern|el becario|стажёр|le stagiaire|il tirocinante|work jobs application office
 3993|der Datenschutz|data protection|la protección de datos|защита данных|la protection des données|la protezione dei dati|law technology computer authorities internet
+19275|die Arbeitsgruppe|the working group|el grupo de trabajo|рабочая группа|le groupe de travail|il gruppo di lavoro|physics science work
 3994|herausholen|to get out (take)|sacar fuera|доставать наружу|extraire (sortir)|tirare fuori|movement verbs
 3996|erstaunlich|astonishing|asombroso|удивительный|étonnant|sorprendente|basics adjectives
 3997|ledern|leather (adj.)|de cuero|кожаный|en cuir|di pelle|shopping adjectives
@@ -4798,6 +4803,7 @@ window.WORDS = `
 1925|spendieren|to treat someone|invitar (pagar)|угощать|offrir (payer)|offrire (pagare)|restaurant verbs
 1941|die Kugel (Waffe)|the bullet|la bala|пуля|la balle|il proiettile|law military
 2009|der Dummkopf|the fool|el tonto|дурак|l'imbécile|lo sciocco|feelings
+19276|Woran arbeiten Sie gerade?|What are you working on at the moment?|¿En qué está trabajando ahora?|Над чем вы сейчас работаете?|Sur quoi travaillez-vous en ce moment ?|A cosa sta lavorando adesso?|phrases physics work smalltalk
 2043|zugreifen|to help oneself|servirse (tomar)|угощаться|se servir|servirsi|movement verbs
 2065|die Kehle|the throat|la garganta|горло|la gorge|la gola (corpo)|health body
 8552|auschecken|to check out|dejar el hotel|выписаться из гостиницы|libérer la chambre|fare il check-out|travel verbs hotel
@@ -4998,6 +5004,8 @@ window.WORDS = `
 4423|der Manager|the manager|el directivo|менеджер|le cadre|il manager|work jobs
 4424|die Postkarte|the postcard|la postal|открытка|la carte postale|la cartolina|travel
 4425|das Klavier|the piano|el piano|пианино|le piano|il pianoforte|leisure music
+19277|Das Gerät funktioniert nicht richtig.|The device isn't working properly.|El aparato no funciona bien.|Прибор работает неправильно.|L'appareil ne fonctionne pas correctement.|L'apparecchio non funziona bene.|phrases physics technology
+19278|das Phänomen|the phenomenon|el fenómeno|явление|le phénomène|il fenomeno|physics science thinking
 4426|haufenweise|heaps of|a montones|кучами|des tas de|a mucchi|basics
 4427|zuschlagen|to slam|cerrar de golpe|захлопнуть|claquer (la porte)|sbattere (porta)|movement verbs
 15229|zufolge|according to (reports)|según (fuentes)|согласно|selon (une source)|stando a|thinking
@@ -5198,6 +5206,7 @@ window.WORDS = `
 4627|schleunigst|without delay|cuanto antes|незамедлительно|au plus vite|al più presto|basics
 4628|die Verbrennung|the burn|la quemadura|ожог|la brûlure|la scottatura|health illness emergency
 4629|die Feier|the celebration|la celebración|празднование|la célébration|la celebrazione|home celebrations
+19279|die Folie (Vortrag)|the slide (presentation)|la diapositiva (presentación)|слайд (презентация)|la diapositive (présentation)|la diapositiva (presentazione)|physics work school
 4630|gründen|to found|fundar|основывать|fonder|fondare|society verbs history
 4631|weiterziehen|to move on|seguir su camino|двинуться дальше|poursuivre sa route|proseguire (spostarsi)|movement verbs
 4632|der Pfad|the path|el sendero|тропа|le sentier|il sentiero|nature landscape camping
@@ -5498,6 +5507,8 @@ window.WORDS = `
 4811|die Passion|the passion (strong interest)|la pasión (afición)|страсть (увлечение)|la passion (hobby)|la passione (hobby)|feelings
 4812|das Verhör|the interrogation|el interrogatorio|допрос|l'interrogatoire|l'interrogatorio|law crime
 4813|anklopfen|to knock (at the door)|llamar a la puerta|постучаться|frapper à la porte|bussare alla porta|movement verbs
+19280|Das Programm stürzt immer ab.|The program keeps crashing.|El programa se cuelga todo el rato.|Программа постоянно вылетает.|Le programme plante tout le temps.|Il programma si blocca sempre.|phrases physics computer
+19281|die Berechnung|the calculation|el cálculo|расчёт|le calcul|il calcolo|physics science school
 4814|währenddessen|meanwhile|entretanto|тем временем|pendant ce temps|intanto|time
 4815|der Schnabel|the beak|el pico|клюв|le bec|il becco|nature body animals
 4816|Kannst du mir das erklären?|Can you explain it to me?|¿Me lo puedes explicar?|Можешь мне это объяснить?|Tu peux me l'expliquer ?|Me lo puoi spiegare?|phrases school
@@ -5598,6 +5609,7 @@ window.WORDS = `
 4917|gute Laune haben|to be in high spirits|estar de buenas|быть в духе|être de bonne humeur|essere di buon umore|feelings verbs
 4918|der Schwamm|the sponge|la esponja|губка|l'éponge|la spugna|home housework
 4919|der Abfall|the refuse|los desperdicios|мусор (отбросы)|les détritus|gli scarti|home camping environment
+19282|die Veröffentlichung|the publication (paper)|la publicación (científica)|научная публикация|la publication (scientifique)|la pubblicazione|physics science
 4920|der Schlafanzug|the pyjamas|el pijama|пижама|le pyjama|il pigiama|shopping clothes
 4921|die Anweisung|the instruction|la instrucción (orden)|указание|l'instruction (consigne)|l'istruzione (direttiva)|work
 4922|die Bevölkerung|the population|la población|население|la population|la popolazione|society
@@ -6998,6 +7010,7 @@ window.WORDS = `
 6169|Dänemark|Denmark|Dinamarca|Дания|le Danemark|la Danimarca|travel countries
 6170|übrig|left over|sobrante|оставшийся|restant|rimanente|basics
 6171|die Regie|the direction (film)|la dirección (cine)|режиссура|la mise en scène|la regia|leisure cinema
+19283|die Abbildung|the figure (illustration)|la figura (ilustración)|рисунок (в тексте)|la figure (illustration)|la figura (illustrazione)|physics science
 6172|abbestellen|to cancel (an order)|dar de baja (un pedido)|отменить заказ|annuler (une commande)|disdire (un ordine)|shopping verbs internet
 6173|die Ausrüstung|the equipment (gear)|el equipo (equipamiento)|снаряжение|l'équipement|l'equipaggiamento|work
 6174|unter der Hand|under the counter|bajo cuerda|из-под полы|sous le manteau|sottobanco|crime
@@ -7498,6 +7511,7 @@ window.WORDS = `
 14470|die Magen-Darm-Grippe|the stomach bug|la gastroenteritis|кишечный грипп|la gastro-entérite|l'influenza intestinale|health illness
 17717|der Naturjoghurt|the plain yoghurt|el yogur natural|натуральный йогурт|le yaourt nature|lo yogurt bianco|food
 17772|die Brotscheibe|the slice of bread|la rebanada de pan|ломтик хлеба|la tranche de pain|la fetta di pane|food
+19284|die Spannung (Strom)|the voltage|el voltaje|электрическое напряжение|la tension électrique|la tensione elettrica|physics technology
 14566|die Lastschrift|the direct debit|la domiciliación bancaria|автоматическое списание|le prélèvement automatique|l'addebito diretto|money
 18058|das Waschpulver|the washing powder|el detergente en polvo|стиральный порошок|la lessive en poudre|il detersivo in polvere|home housework
 14821|der Adapter|the adapter|el adaptador|адаптер|l'adaptateur|l'adattatore|technology
@@ -7998,6 +8012,7 @@ window.WORDS = `
 17008|das Büromaterial|the office supplies|el material de oficina|канцелярские товары|les fournitures de bureau|gli articoli da ufficio|work office
 17037|das Fertiggericht|the ready meal|el plato precocinado|готовое блюдо|le plat cuisiné|il piatto pronto|food
 17142|das Schulbuch|the schoolbook|el libro de texto escolar|школьный учебник|le livre scolaire|il libro di scuola|school
+19285|die Schutzbrille|the safety goggles|las gafas de protección|защитные очки|les lunettes de protection|gli occhiali protettivi|physics science
 17206|eine Glühbirne wechseln|to change a light bulb|cambiar una bombilla|поменять лампочку|changer une ampoule|cambiare una lampadina|home verbs
 14315|der Anspitzer|the pencil sharpener|el sacapuntas|точилка|le taille-crayon|il temperamatite|school
 14346|der Tippfehler|the typo|la errata|опечатка|la faute de frappe|l'errore di battitura|school computer internet
@@ -8498,6 +8513,7 @@ window.WORDS = `
 3223|die Wiederkehr|the return (recurrence)|el retorno|возвращение (повтор)|le retour (récurrence)|il ritorno (ricorrenza)|movement
 3304|die Garde|the guard|la guardia|гвардия|la garde|la guardia|society military
 3335|das Lebenszeichen|the sign of life|la señal de vida|признак жизни|le signe de vie|il segno di vita|health
+19286|die Kühlung|the cooling|la refrigeración|охлаждение|le refroidissement|il raffreddamento|physics technology
 3360|die Richtungsänderung|the change of direction|el cambio de dirección|смена направления|le changement de direction|il cambio di direzione|movement
 3545|die Obduktion|the autopsy|la autopsia|вскрытие|l'autopsie|l'autopsia|health
 3656|tatenlos|idle (doing nothing)|sin hacer nada|бездеятельный|sans rien faire|senza far niente|basics
@@ -8798,6 +8814,7 @@ window.WORDS = `
 7873|faszinieren|to fascinate|fascinar|завораживать|fasciner|affascinare|feelings verbs
 7874|die Galaxis|the galaxy (Milky Way)|la galaxia (Vía Láctea)|наша галактика|la Galaxie (Voie lactée)|la nostra galassia|science space
 7875|herzlos|heartless|despiadado|бессердечный|sans cœur|spietato|feelings adjectives character
+19287|der Datensatz|the data set|el conjunto de datos|набор данных|le jeu de données|l'insieme di dati|physics science computer
 7876|der Ordner (Computer)|the computer folder|la carpeta (ordenador)|папка (в компьютере)|le dossier informatique|la cartella (computer)|technology computer
 7877|strafen|to penalise|castigar|карать|punir|punire|law verbs
 7878|durchsehen|to look through (check)|repasar (revisar)|просматривать|parcourir|scorrere (testo)|school verbs
@@ -9498,6 +9515,7 @@ window.WORDS = `
 18781|sich die Haare färben|to dye one's hair|teñirse el pelo|красить волосы|se teindre les cheveux|tingersi i capelli|health colours verbs looks
 18783|der Kulturbeutel|the sponge bag|el neceser|косметичка|la trousse de toilette|il beauty case|health travel care
 18846|der Tropfen, der das Fass zum Überlaufen bringt|the last straw|la gota que colma el vaso|последняя капля|la goutte d'eau qui fait déborder le vase|la goccia che fa traboccare il vaso|feelings idioms
+19288|das Netzteil|the power supply unit|la fuente de alimentación|блок питания|le bloc d'alimentation|l'alimentatore|physics computer technology
 19134|die Krebsvorsorge|the cancer screening|el cribado del cáncer|обследование на рак|le dépistage du cancer|lo screening oncologico|health
 19151|der USB-Anschluss|the USB port|el puerto USB|USB-порт|le port USB|la porta USB|computer
 19162|der Rasierapparat|the electric shaver|la afeitadora eléctrica|электробритва|le rasoir électrique|il rasoio elettrico|technology home
@@ -10498,6 +10516,8 @@ window.WORDS = `
 15571|das Weibchen|the female (animal)|la hembra|самка|la femelle|la femmina (animale)|animals pets
 9504|die Kavallerie|the cavalry|la caballería|кавалерия|la cavalerie|la cavalleria|society military
 9505|die Intervention|the intervention|la intervención (militar)|интервенция|l'intervention militaire|l'intervento militare|society
+19289|die Hochspannung|the high voltage|la alta tensión|высокое напряжение|la haute tension|l'alta tensione|physics technology
+19290|die Lichtquelle|the light source|la fuente de luz|источник света|la source de lumière|la sorgente luminosa|physics science
 9506|die Apokalypse|the apocalypse|el apocalipsis|апокалипсис|l'apocalypse|l'apocalisse|society
 9507|verbiegen|to bend out of shape|torcer (doblar)|погнуть|tordre|piegare (deformare)|movement verbs
 9508|das Jenseits|the afterlife|el más allá|загробный мир|l'au-delà|l'aldilà|society religion
@@ -19216,8 +19236,80 @@ window.WORDS = `
 19267|prähistorisch|prehistoric|prehistórico|доисторический|préhistorique|preistorico|science history adjectives
 19268|wie am Schnürchen|like clockwork|sobre ruedas|как по маслу|comme sur des roulettes|a gonfie vele|basics idioms
 19269|ätzend|corrosive|corrosivo|едкий|corrosif|corrosivo|basics adjectives
+19291|der Messwert|the reading (measurement)|el valor medido|измеренное значение|la valeur mesurée|il valore misurato|physics science
+19292|das Messgerät|the measuring device|el aparato de medida|измерительный прибор|l'appareil de mesure|lo strumento di misura|physics technology
+19293|der Messfehler|the measurement error|el error de medida|погрешность измерения|l'erreur de mesure|l'errore di misura|physics science
+19294|die Messunsicherheit|the measurement uncertainty|la incertidumbre de medida|неопределённость измерения|l'incertitude de mesure|l'incertezza di misura|physics science
+19295|die Messreihe|the series of measurements|la serie de mediciones|серия измерений|la série de mesures|la serie di misure|physics science
+19296|der Versuchsaufbau|the experimental set-up|el montaje experimental|экспериментальная установка|le montage expérimental|l'apparato sperimentale|physics science
+19297|die Physikerin|the female physicist|la física (científica)|женщина-физик|la physicienne|la fisica (scienziata)|physics science jobs
+19298|die Doktorandin|the female PhD student|la doctoranda|аспирантка|la doctorante|la dottoranda|physics science school
+19299|der Betreuer (Doktorarbeit)|the supervisor (thesis)|el director de tesis|научный руководитель|le directeur de thèse|il relatore di tesi|physics science school
+19300|die Fachzeitschrift|the scientific journal|la revista científica|научный журнал|la revue scientifique|la rivista scientifica|physics science
+19301|das Laborbuch|the lab notebook|el cuaderno de laboratorio|лабораторный журнал|le cahier de laboratoire|il quaderno di laboratorio|physics science
+19302|der Strahlenschutz|radiation protection|la protección radiológica|радиационная защита|la radioprotection|la radioprotezione|physics science
+19303|die Stromstärke|the current (amperes)|la intensidad de corriente|сила тока|l'intensité du courant|l'intensità di corrente|physics technology
+19304|die Ladung (elektrisch)|the electric charge|la carga eléctrica|электрический заряд|la charge électrique|la carica elettrica|physics science
+19305|das elektrische Feld|the electric field|el campo eléctrico|электрическое поле|le champ électrique|il campo elettrico|physics science
+19306|der Leiter (Strom)|the conductor (electricity)|el conductor (electricidad)|проводник (тока)|le conducteur (électricité)|il conduttore (elettricità)|physics technology
+19307|leiten (Strom)|to conduct (electricity)|conducir (electricidad)|проводить (ток)|conduire (l'électricité)|condurre (elettricità)|physics science verbs
+19308|der Supraleiter|the superconductor|el superconductor|сверхпроводник|le supraconducteur|il superconduttore|physics science
+19309|das Oszilloskop|the oscilloscope|el osciloscopio|осциллограф|l'oscilloscope|l'oscilloscopio|physics
+19310|das Rauschen (Signal)|the noise (signal)|el ruido (señal)|шум (сигнала)|le bruit (signal)|il rumore (segnale)|physics technology
+19311|die Linse (Optik)|the lens (optics)|la lente|линза|la lentille (optique)|la lente|physics science
+19312|der Laserstrahl|the laser beam|el rayo láser|лазерный луч|le faisceau laser|il raggio laser|physics science
+19313|die Glasfaser|the optical fibre|la fibra óptica|оптоволокно|la fibre optique|la fibra ottica|physics technology internet
+19314|die Reflexion|the reflection (light)|la reflexión (luz)|отражение (света)|la réflexion (lumière)|la riflessione (luce)|physics science
+19315|die Schwingung|the oscillation|la oscilación|колебание|l'oscillation|l'oscillazione|physics science
+19316|der Schall|sound (physics)|el sonido (física)|звук (физика)|le son (physique)|il suono (fisica)|physics science
+19317|die Wärme (Physik)|the heat (physics)|el calor (física)|теплота|la chaleur (physique)|il calore (fisica)|physics science
+19318|die Raumtemperatur|room temperature|la temperatura ambiente|комнатная температура|la température ambiante|la temperatura ambiente|physics science
+19319|der flüssige Stickstoff|liquid nitrogen|el nitrógeno líquido|жидкий азот|l'azote liquide|l'azoto liquido|physics science
+19320|gasförmig|gaseous|gaseoso|газообразный|gazeux|gassoso|physics science adjectives
+19321|die Leistung (Physik)|the power (physics)|la potencia|мощность|la puissance|la potenza|physics science
+19322|der Impuls (Physik)|the momentum (physics)|la cantidad de movimiento|импульс (физика)|la quantité de mouvement|la quantità di moto|physics science
+19323|der Drehimpuls|the angular momentum|el momento angular|момент импульса|le moment cinétique|il momento angolare|physics science
+19324|die Wechselwirkung|the interaction (forces)|la interacción (fuerzas)|взаимодействие (сил)|l'interaction (forces)|l'interazione (forze)|physics science
+19325|die physikalische Größe|the physical quantity|la magnitud física|физическая величина|la grandeur physique|la grandezza fisica|physics science
+19326|das Naturgesetz|the law of nature|la ley de la naturaleza|закон природы|la loi de la nature|la legge di natura|physics science
+19327|die Variable|the variable|la variable|переменная|la variable|la variabile|physics science school
+19328|die Konstante|the constant|la constante|константа|la constante|la costante|physics science school
+19329|die Näherung|the approximation|la aproximación|приближение (расчёт)|l'approximation|l'approssimazione|physics science
+19330|die Ableitung (Mathematik)|the derivative|la derivada|производная|la dérivée|la derivata|physics science school
+19331|das Integral|the integral|la integral|интеграл|l'intégrale|l'integrale|physics science school
+19332|der Vektor|the vector|el vector|вектор|le vecteur|il vettore|physics science school
+19333|die Achse (Diagramm)|the axis|el eje (gráfico)|ось (графика)|l'axe|l'asse (grafico)|physics science school
+19334|der Messpunkt|the data point|el punto de medida|точка измерения|le point de mesure|il punto di misura|physics science
+19335|das Histogramm|the histogram|el histograma|гистограмма|l'histogramme|l'istogramma|physics science
+19336|die Standardabweichung|the standard deviation|la desviación típica|стандартное отклонение|l'écart type|la deviazione standard|physics science
+19337|statistisch signifikant|statistically significant|estadísticamente significativo|статистически значимый|statistiquement significatif|statisticamente significativo|physics science adjectives
+19338|proportional|proportional|proporcional|пропорциональный|proportionnel|proporzionale|physics science adjectives
+19339|das Skript (Computer)|the script (computer)|el script (informática)|скрипт|le script (informatique)|lo script (informatica)|physics computer
+19340|die Halbwertszeit|the half-life|el periodo de semidesintegración|период полураспада|la demi-vie|il tempo di dimezzamento|physics science
+19341|die Kernfusion|nuclear fusion|la fusión nuclear|ядерный синтез|la fusion nucléaire|la fusione nucleare|physics science
+19342|der Teilchenbeschleuniger|the particle accelerator|el acelerador de partículas|ускоритель частиц|l'accélérateur de particules|l'acceleratore di particelle|physics science
+19343|das Neutrino|the neutrino|el neutrino|нейтрино|le neutrino|il neutrino|physics science
+19344|die Quantenmechanik|quantum mechanics|la mecánica cuántica|квантовая механика|la mécanique quantique|la meccanica quantistica|physics science
+19345|die Thermodynamik|thermodynamics|la termodinámica|термодинамика|la thermodynamique|la termodinamica|physics science
+19346|die Teilchenphysik|particle physics|la física de partículas|физика элементарных частиц|la physique des particules|la fisica delle particelle|physics science
+19347|die Kernphysik|nuclear physics|la física nuclear|ядерная физика|la physique nucléaire|la fisica nucleare|physics science
+19348|die Festkörperphysik|solid-state physics|la física del estado sólido|физика твёрдого тела|la physique du solide|la fisica dello stato solido|physics science
+19349|die Astrophysik|astrophysics|la astrofísica|астрофизика|l'astrophysique|l'astrofisica|physics science space
+19350|Wie groß ist der Fehler?|How big is the error?|¿De cuánto es el error?|Какова погрешность?|De combien est l'erreur ?|Quanto è grande l'errore?|phrases physics
+19351|Können Sie mir das Ergebnis erklären?|Can you explain the result to me?|¿Me puede explicar el resultado?|Можете объяснить мне результат?|Pouvez-vous m'expliquer le résultat ?|Può spiegarmi il risultato?|phrases physics
+19352|Wie haben Sie das gemessen?|How did you measure that?|¿Cómo lo ha medido?|Как вы это измерили?|Comment avez-vous mesuré cela ?|Come l'ha misurato?|phrases physics
+19353|Die Messung läuft noch.|The measurement is still running.|La medición aún está en marcha.|Измерение ещё идёт.|La mesure est encore en cours.|La misura è ancora in corso.|phrases physics
+19354|Wir müssen die Messung wiederholen.|We have to repeat the measurement.|Tenemos que repetir la medición.|Нам нужно повторить измерение.|Nous devons refaire la mesure.|Dobbiamo ripetere la misura.|phrases physics
+19355|Die Daten passen gut zum Modell.|The data fit the model well.|Los datos se ajustan bien al modelo.|Данные хорошо согласуются с моделью.|Les données correspondent bien au modèle.|I dati si accordano bene con il modello.|phrases physics
+19356|Das Signal ist zu schwach.|The signal is too weak.|La señal es demasiado débil.|Сигнал слишком слабый.|Le signal est trop faible.|Il segnale è troppo debole.|phrases physics
+19357|Ist der Strom ausgeschaltet?|Is the power switched off?|¿Está cortada la corriente?|Электричество отключено?|Le courant est coupé ?|La corrente è staccata?|phrases physics
+19358|Vorsicht, der Laser ist an!|Careful, the laser is on!|¡Cuidado, el láser está encendido!|Осторожно, лазер включён!|Attention, le laser est allumé !|Attenzione, il laser è acceso!|phrases physics
+19359|Setzen Sie bitte die Schutzbrille auf.|Please put on the safety goggles.|Póngase las gafas de protección, por favor.|Наденьте, пожалуйста, защитные очки.|Mettez les lunettes de protection, s'il vous plaît.|Indossi gli occhiali protettivi, per favore.|phrases physics
+19360|Können Sie mir die Daten schicken?|Can you send me the data?|¿Me puede enviar los datos?|Можете прислать мне данные?|Pouvez-vous m'envoyer les données ?|Può mandarmi i dati?|phrases physics work
+19361|Was zeigt diese Kurve?|What does this curve show?|¿Qué muestra esta curva?|Что показывает эта кривая?|Que montre cette courbe ?|Che cosa mostra questa curva?|phrases physics
+19362|Auf dieser Folie sehen Sie den Aufbau.|On this slide you can see the set-up.|En esta diapositiva pueden ver el montaje.|На этом слайде вы видите установку.|Sur cette diapositive, vous voyez le montage.|In questa diapositiva vedete l'apparato.|phrases physics
 `;
 // The next free number
-window.NEXT_NUMBER = 19271;
+window.NEXT_NUMBER = 19363;
 // Merged words (old number: today's number)
 window.MERGED = {"15005": "335", "15030": "253", "15606": "2626", "744": "558", "950": "926", "1454": "1153", "2312": "1558", "2621": "1081", "3322": "1527", "3686": "3509", "3934": "2202", "4712": "2877", "4926": "6012", "5773": "3722", "5791": "15046", "6497": "4543", "6800": "4353", "8134": "3432", "8228": "4691", "8545": "8505", "8841": "8783", "10346": "4152", "10533": "10273", "10752": "10581", "10764": "2324", "10848": "12662", "11670": "1672", "12533": "8848", "12755": "12095", "12874": "11887", "12963": "12313", "13534": "641", "14454": "14527", "14932": "14765", "15079": "2096", "15105": "2078", "15155": "2076", "15206": "510", "15222": "2822", "15740": "6740", "16022": "6457", "16241": "7302", "16336": "2342", "16609": "5425", "19153": "12061", "19226": "14787", "10498": "9534", "9961": "3067", "13012": "13919", "8920": "5838", "3152": "1069", "4702": "2464", "15152": "2916", "15186": "5626", "12498": "16207", "15939": "2882", "13488": "8020"};

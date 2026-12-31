@@ -61,11 +61,11 @@ nda,ndano,nde,ndemmo,ndendo,ndente,ndera,nderai,nderanno,nderebbe,nderebbero,nde
 a,ano,e,ei,emmo,endo,ente,era,erai,eranno,erebbe,erebbero,erei,eremmo,eremo,ereste,eresti,erete,ero,esse,essero,essi,essimo,este,esti,ete,ette,ettero,eva,evamo,evano,evate,evi,evo,i,iamo,iate,o,ono,uta,ute,uti,uto
 da,dano,de,demmo,dendo,dera,derai,deranno,derebbe,derebbero,derei,deremmo,deremo,dereste,deresti,derete,dero,desse,dessero,dessi,dessimo,deste,desti,dete,deva,devamo,devano,devate,devi,devo,di,diamo,diate,do,dono,se,sero,si,sta,ste,sti,sto
 a,ano,e,ei,emmo,endo,ente,era,erai,eranno,erebbe,erebbero,erei,eremmo,eremo,ereste,eresti,erete,ero,esse,essero,essi,essimo,este,esti,ete,ette,ettero,eva,evamo,evano,evate,evi,evo,i,iamo,iate,ita,ite,iti,ito,o,ono
+otta,otte,otti,otto,uca,ucano,uce,ucemmo,ucendo,ucente,ucesse,ucessero,ucessi,ucessimo,uceste,ucesti,ucete,uceva,ucevamo,ucevano,ucevate,ucevi,ucevo,uci,uciamo,uciate,uco,ucono,urra,urrai,urranno,urrebbe,urrebbero,urrei,urremmo,urremo,urreste,urresti,urrete,urro,usse,ussero,ussi
 e,i,ia
 otta,otte,otti,otto,uca,ucano,uce,ucemmo,ucendo,ucesse,ucessero,ucessi,ucessimo,uceste,ucesti,ucete,uceva,ucevamo,ucevano,ucevate,ucevi,ucevo,uci,uciamo,uciate,uco,ucono,urra,urrai,urranno,urrebbe,urrebbero,urrei,urremmo,urremo,urreste,urresti,urrete,urro,usse,ussero,ussi
 nda,ndano,nde,ndemmo,ndendo,ndente,ndera,nderai,nderanno,nderebbe,nderebbero,nderei,nderemmo,nderemo,ndereste,nderesti,nderete,ndero,ndesse,ndessero,ndessi,ndessimo,ndeste,ndesti,ndete,ndeva,ndevamo,ndevano,ndevate,ndevi,ndevo,ndi,ndiamo,ndiate,ndo,ndono,se,sero,si,sta,ste,sti,sto
 nda,ndano,nde,ndemmo,ndendo,ndendomi,ndendosi,ndendoti,ndera,nderai,nderanno,nderci,ndere,nderebbe,nderebbero,nderei,nderemmo,nderemo,ndereste,nderesti,nderete,ndermi,ndero,nderti,ndervi,ndesse,ndessero,ndessi,ndessimo,ndeste,ndesti,ndete,ndeva,ndevamo,ndevano,ndevate,ndevi,ndevo,ndi,ndiamo,ndiate,ndo,ndono,sa,se,sero,si,so
-otta,otte,otti,otto,uca,ucano,uce,ucemmo,ucendo,ucente,ucesse,ucessero,ucessi,ucessimo,uceste,ucesti,ucete,uceva,ucevamo,ucevano,ucevate,ucevi,ucevo,uci,uciamo,uciate,uco,ucono,urra,urrai,urranno,urrebbe,urrebbero,urrei,urremmo,urremo,urreste,urresti,urrete,urro,usse,ussero,ussi
 ,ca,cano,ce,cemmo,cendo,cesse,cessero,cessi,cessimo,ceste,cesti,ceva,cevamo,cevano,cevate,cevi,cevo,ci,ciamo,ciate,co,cono,ra,rai,ranno,rebbe,rebbero,rei,remmo,remo,reste,resti,rete,ro,sse,ssero,ssi,te
 endo,i,iamo,iate,ii,immo,ira,irai,iranno,irebbe,irebbero,irei,iremmo,iremo,ireste,iresti,irete,iro,irono,isse,issero,issi,issimo,iste,isti,ita,ite,iti,ito,iva,ivamo,ivano,ivate,ivi,ivo
 a,ano,de,dero,di,e,emmo,endo,ente,esse,essero,essi,essimo,este,esti,ete,eva,evamo,evano,evate,evi,evo,i,iamo,iate,o,ono,ra,rai,ranno,rebbe,rebbero,rei,remmo,remo,reste,resti,rete,ro,uta,ute,uti,uto
@@ -348,7 +348,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 334|aerei:
 336|gentili:
 337|animali:
-338|rispo=63
+338|rispo=64
 342|car=1
 343|capi:
 345|saperi:
@@ -760,7 +760,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 973|pazienti:
 974|sce=40
 975|ment=5
-978|pre=64
+978|pre=65
 979|pezzi:
 980|preoccup=31
 981|e:|er=13|essendo:|fos=14|fu=15|sar=16|sei:|si=17|sono:|stat=11
@@ -790,7 +790,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 1025|campi:
 1026|schiene:
 1027|perfett=1
-1028|nasco=63
+1028|nasco=64
 1029|nasco:nda,ndano,nde,ndemmo,ndendo,ndendomi,ndendosi,ndendoti,ndente,ndera,nderai,nderanno,nderci,ndere,nderebbe,nderebbero,nderei,nderemmo,nderemo,ndereste,nderesti,nderete,ndermi,ndero,nderti,ndervi,ndesse,ndessero,ndessi,ndessimo,ndeste,ndesti,ndete,ndeva,ndevamo,ndevano,ndevate,ndevi,ndevo,ndi,ndiamo,ndiate,ndo,ndono,se,sero,si,sta,ste,sti,sto
 1031|posti:
 1032|and=20|va=19
@@ -834,7 +834,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 1092|per=101
 1093|dollari:
 1097|errori:
-1098|pre=64
+1098|pre=65
 1101|and=20|va=19
 1102|tocc=12
 1104|divert=115
@@ -1126,7 +1126,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 1540|festegg=10
 1542|ufficiali:
 1544|incredibili:
-1545|pre=64
+1545|pre=65
 1546|fa=33|fec=3
 1548|onest=1
 1549|arriv=0
@@ -1158,7 +1158,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 1588|appre=18
 1589|te=116|tien:e,i
 1591|sorpres=1
-1592|rispo=63
+1592|rispo=64
 1595|por=35
 1596|pass=2
 1597|re=18
@@ -1295,7 +1295,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 1765|pere:
 1766|petti:
 1767|confini:
-1768|cond=65
+1768|cond=61
 1770|firm=0
 1771|spalle:
 15081|prepar=7
@@ -1373,7 +1373,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 1874|colpevoli:
 1875|piante:
 1878|ratti:
-1879|arre=64
+1879|arre=65
 1882|cancri:
 1885|desideri:
 1887|lasc=10
@@ -1749,6 +1749,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 2335|giustizie:
 2336|sconosciuti:
 2339|dita:
+19271|calori:
 2340|fa=8|fec=3
 2341|nipoti:
 2342|ascensori:
@@ -1845,7 +1846,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 2412|traffici:
 2413|nazionali:|parchi:
 2414|prefer=5
-2415|pre=64
+2415|pre=65
 2417|per=30
 2418|gabbie:
 2419|turni:
@@ -1875,7 +1876,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 2451|lasc=10
 2452|zone:
 2453|intenzioni:
-2454|re=64
+2454|re=65
 2455|sabbie:
 2456|vittorie:
 2458|dett=11|di=66
@@ -1971,7 +1972,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 2572|prudenti:
 2573|assu=85
 2574|partor=5
-2575|dife=64
+2575|dife=65
 2576|guanti:
 2577|recit=0
 2578|cavi:
@@ -2006,7 +2007,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 2617|bugiardi:
 2618|richieste:
 2619|esatt=1
-2620|rispo=63
+2620|rispo=64
 2623|compiti:
 2625|orrend=1
 2627|momenti:|precisi:
@@ -2107,6 +2108,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 2739|geni:
 2741|american=1
 2742|avvicin=7
+19272|diminu=5
 2743|me=23|mis=3
 2744|demoni:
 2746|esamin=0
@@ -2339,6 +2341,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 2944|assistenti:
 2945|conserv=2
 2947|regole:
+19274|regol=0
 2949|profum=0
 2952|reti:
 2954|coincidenze:
@@ -2440,7 +2443,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 3073|politic=6
 3074|pecore:
 3075|proposte:
-3077|marc=61
+3077|marc=62
 3079|giun=35
 3081|aghi:
 3083|ragni:
@@ -2513,7 +2516,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 3159|esplo=32
 3160|abbi=26|av=29|ebb=3|ha=27|ho:
 3161|incarichi:
-3162|sagg=61
+3162|sagg=62
 3163|elefanti:
 3164|adott=0
 3165|piume:
@@ -2781,7 +2784,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 3449|mischi=9
 3450|centrali:
 3454|turni:
-3456|prod=65
+3456|prod=61
 3457|ministeri:|pubblici:
 3459|comandanti:
 3460|disperat=1
@@ -3011,7 +3014,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 3732|biblioteche:
 3734|fa=8|fec=3
 3736|conti:
-3737|cond=65
+3737|cond=61
 3738|marine:|stelle:
 3739|giurie:
 3740|camere:|singole:
@@ -3148,7 +3151,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 3816|cose:|principali:
 3817|pacifichi:
 3818|abitudini:
-3819|trad=62
+3819|trad=63
 3820|interessati:
 3821|gest=5
 3823|collegamenti:
@@ -3282,6 +3285,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 8060|trapani:
 8250|tirocinanti:
 3993|protezioni:
+19275|gruppi:
 3994|tir=2
 3996|sorprendenti:
 3998|impressionat=1
@@ -3478,7 +3482,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 4229|testi:
 4230|ap=46
 4233|rivoluzioni:
-4234|nasco=63
+4234|nasco=64
 4235|impegnat=1
 4237|seni:
 4238|comunicazioni:
@@ -3694,6 +3698,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 4422|gatti:|maschi:
 4424|cartoline:
 4425|pianoforti:
+19278|fenomeni:
 4427|sbatt=38
 4428|sudori:
 4431|formiche:
@@ -3726,7 +3731,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 4464|svel=0
 4466|avvelen=0
 4467|consapevoli:
-4468|corrispo=63
+4468|corrispo=64
 4470|sorveglianze:
 4471|nipoti:
 4472|vicin=1
@@ -3861,6 +3866,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 4626|liste:
 4628|scottature:
 4629|celebrazioni:
+19279|diapositive:
 4630|fond=2
 4631|prosegu=36
 4632|sentieri:
@@ -4077,7 +4083,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 4774|affid=0
 4775|fidanz=7
 4777|gomme:
-4778|rid=65
+4778|rid=61
 4779|abbi=26|av=29|ebb=3|ha=27|ho:
 4780|trasfer=5
 4783|bandiere:
@@ -4115,6 +4121,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 4811|passioni:
 4812|interrogatori:
 4813|buss=0
+19281|calcoli:
 4815|becchi:
 4818|esib=50
 4819|diretti:|voli:
@@ -4199,6 +4206,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 4916|allergie:
 4917|e:|er=13|essendo:|fos=14|fu=15|sar=16|sei:|si=17|sono:|stat=11
 4918|spugne:
+19282|pubblicazioni:
 4920|pigiami:
 4921|istruzioni:
 4922|popolazioni:
@@ -4425,7 +4433,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 15268|strapp=0
 5185|insulti:
 5186|afferr=0
-5187|corrispo=63
+5187|corrispo=64
 5188|limiti:
 5190|nutr=50
 5192|sacchi:
@@ -4700,7 +4708,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 5461|lune:
 5462|centrali:|sedi:
 5463|anziane:|persone:
-5464|rispo=63
+5464|rispo=64
 15292|sfondi:
 5469|allatt=0
 5470|ingenu=1
@@ -5206,7 +5214,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 6002|patrie:
 6003|rapin=0
 6004|evidenzi=9
-6005|lisc=61
+6005|lisc=62
 15325|accuse:
 6006|incidenti:
 6007|defin=41
@@ -5369,6 +5377,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 6168|attiv=0
 6170|rimanenti:
 6171|regie:
+19283|figure:
 6172|disd=77
 6173|equipaggiamenti:
 6175|pagine:|prime:
@@ -5767,7 +5776,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 2946|mortali:
 2953|custodie:
 3078|vol=2
-3128|rispo=63
+3128|rispo=64
 3193|gentiluomi:
 3268|trucchi:
 3288|bened=77
@@ -5798,6 +5807,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 14470|in:fluenze,testinali
 17717|bianchi:
 17772|fette:
+19284|elettriche:|tensioni:
 14566|addebiti:|diretti:
 18058|detersivi:
 14821|adattatori:
@@ -5871,7 +5881,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 6691|respirazioni:
 6692|fragili:
 6693|segreterie:|telefoniche:
-6694|introd=62
+6694|introd=63
 6695|waffli:
 6696|candid=7
 6697|aumenti:
@@ -5879,7 +5889,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 6699|fa=8|fec=3
 6700|discoteche:
 6701|pun=47
-6703|add=62
+6703|add=63
 6704|entusiasmi:
 6705|shampoi:
 6706|ministri:
@@ -5979,7 +5989,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 6814|omosessuali:
 6815|cofani:
 6819|port=2
-6820|sed=65
+6820|sed=61
 6822|contee:
 6823|assistenze:
 6824|gioielli:
@@ -6114,7 +6124,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 6978|uniformi:
 6981|indici:
 6982|bas=7
-6983|riprod=62
+6983|riprod=63
 6985|procioni:
 6986|grane:
 6987|inform=7
@@ -6663,6 +6673,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 3223|ritorni:
 3304|guardie:
 3335|segni:
+19286|raffreddamenti:
 3360|cambi:
 3545|autopsie:
 3663|diritti:
@@ -6914,6 +6925,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 7873|affascin=2
 7874|galassie:|nostre:
 7875|spietat=1
+19287|insiemi:
 7876|cartelle:
 7877|pun=5
 7878|scor=73
@@ -7187,7 +7199,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 8175|piazze:
 8176|grid=0
 8177|battute:
-8178|pre=64
+8178|pre=65
 14537|confut=0
 8179|ambizioni:
 8180|guadagni:
@@ -7369,7 +7381,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 8385|schiume:
 8386|contratt=0
 15447|espr=107
-8387|ricc=61
+8387|ricc=62
 8390|ossessioni:
 8391|cicli:
 8392|localizz=0
@@ -7406,7 +7418,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 8429|liberali:
 8430|amministr=0
 8431|mutui:
-8432|rid=65
+8432|rid=61
 8433|razzisti:
 8435|rifiuti:
 8436|utenti:
@@ -7523,6 +7535,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 18781|tin=69
 18783|casi:
 18846|gocce:
+19288|alimentatori:
 19134|oncologici:
 19151|porte:
 19162|elettrici:|rasoi:
@@ -7609,7 +7622,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 8632|ciucci:
 8633|lettere:
 8635|paragrafi:
-8636|este=64
+8636|este=65
 8638|suonerie:
 8639|riassunti:
 8640|sequenze:
@@ -7750,7 +7763,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 8804|vizi:
 8805|istanze:
 8806|saune:
-8807|rid=65
+8807|rid=61
 8808|rifle:ssa,sse,ssero,ssi,sso,tta,ttano,tte,ttemmo,ttendo,ttendomi,ttendosi,ttendoti,ttera,tterai,tteranno,tterci,ttere,tterebbe,tterebbero,tterei,tteremmo,tteremo,ttereste,tteresti,tterete,ttermi,ttero,tterti,ttervi,ttesse,ttessero,ttessi,ttessimo,tteste,ttesti,ttete,tteva,ttevamo,ttevano,ttevate,ttevi,ttevo,tti,ttiamo,ttiate,tto,ttono
 8809|brigate:
 8810|rallegr=0
@@ -8383,6 +8396,8 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 15571|femmine:
 9504|cavallerie:
 9505|interventi:|militari:
+19289|alte:|tensioni:
+19290|luminose:|sorgenti:
 9506|apocalissi:
 9507|pieg=4
 9509|dissua=32
@@ -8763,7 +8778,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 9918|librerie:
 9919|acque:|ghiacciate:
 9920|netti:|stipendi:
-9922|ded=62
+9922|ded=63
 9923|conti:|renderi:
 9924|arterie:
 9925|castori:
@@ -8955,10 +8970,10 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 10134|verbi:
 10135|musicali:
 10136|negozi:
-10138|inconsc=61
+10138|inconsc=62
 10140|chirurgic=6
 10141|obsolet=1
-10142|massicc=61
+10142|massicc=62
 10143|simulazioni:
 10145|campi:
 10146|zanzare:
@@ -9434,7 +9449,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 10642|figliocci:
 10644|condizionali:
 15741|nere:|pecore:
-10646|introd=62
+10646|introd=63
 15742|stanc=75
 10647|immani:
 10648|ruote:
@@ -9988,7 +10003,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 15870|crociate:
 15871|celle:
 11197|gocciol=2
-11199|pre=64
+11199|pre=65
 11200|medit=0
 11201|poltroni:
 11202|disinnesc=4
@@ -10030,7 +10045,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 11239|fili:
 11240|immens=1
 11242|ereditiere:
-11243|riprod=62
+11243|riprod=63
 11244|disgust=0
 11245|lasciti:
 11246|incomplet=1
@@ -10255,7 +10270,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 11453|insignificanti:
 11454|irripetibili:
 11455|cattedre:
-11457|marc=61
+11457|marc=62
 11458|pianisti:
 11459|modell=0
 11460|affitt=0
@@ -10659,7 +10674,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 11836|platini:
 11837|accessibili:
 11838|consum=0
-11839|rid=65
+11839|rid=61
 11841|determinat=1
 11842|arricch=41
 11843|pre=18
@@ -10732,7 +10747,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 11907|druidi:
 11908|impertinenti:
 11909|incentivi:
-11910|riprod=62
+11910|riprod=63
 11911|perfezion=0
 11912|papaveri:
 11913|guardoni:
@@ -11087,7 +11102,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 12256|grugn=5
 12257|insolenti:
 12259|impr:essa,esse,essero,essi,esso,ima,imano,ime,imemmo,imendo,imendomi,imendosi,imendoti,imera,imerai,imeranno,imerci,imere,imerebbe,imerebbero,imerei,imeremmo,imeremo,imereste,imeresti,imerete,imermi,imero,imerti,imervi,imesse,imessero,imessi,imessimo,imeste,imesti,imete,imeva,imevamo,imevano,imevate,imevi,imevo,imi,imiamo,imiate,imo,imono
-12260|ded=62
+12260|ded=63
 12261|fittizi:,a,e
 12262|raccapezz=7
 12263|riprod:otta,otte,otti,otto,uca,ucano,uce,ucemmo,ucendo,ucendomi,ucendosi,ucendoti,ucesse,ucessero,ucessi,ucessimo,uceste,ucesti,ucete,uceva,ucevamo,ucevano,ucevate,ucevi,ucevo,uci,uciamo,uciate,uco,ucono,umi,urra,urrai,urranno,urre,urrebbe,urrebbero,urrei,urremmo,urremo,urreste,urresti,urrete,urro,usi,usse,ussero,ussi,uti,uvi
@@ -11356,7 +11371,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 16227|attentati:|terroristici:
 12491|risplend=58
 12492|inchin=7
-12493|rispo=63
+12493|rispo=64
 16228|combatt=38
 16229|acque:|salate:
 12494|tronfi:,a,e
@@ -12155,7 +12170,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 13179|chiarimenti:
 13180|emarginati:
 13181|staffette:
-13182|ind=62
+13182|ind=63
 13184|ferment=0
 16529|gelati:
 13185|eterosessuali:
@@ -12304,7 +12319,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 13301|punitive:|spedizioni:
 13302|comand=0
 13303|punibili:
-13304|rid=65
+13304|rid=61
 16584|avversari:|giocatori:
 16585|statuti:
 13305|meticci:
@@ -12983,7 +12998,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 16893|maschere:
 16894|attaccature:
 13819|disuguaglianze:
-16895|reintrod=62
+16895|reintrod=63
 13820|sgranocchi=9
 13821|pistoni:
 16896|insalate:
@@ -13004,7 +13019,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 16903|scio=40
 13832|longitudini:
 13833|dolos=1
-13834|flosc=61
+13834|flosc=62
 13835|insopportabili:
 13836|incorreggibili:
 13837|inimic=37
@@ -13574,7 +13589,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 14199|riluttanti:
 17236|ballottaggi:
 14200|lungometraggi:
-14201|rid=65
+14201|rid=61
 14202|liriche:
 14203|cavallucci:|marini:
 17237|assistenti:
@@ -13868,7 +13883,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 17448|orbite:|terrestri:
 17449|danzanti:|serate:
 14344|pettegol=1
-17452|mollicc=61
+17452|mollicc=62
 14345|mordaci:
 14347|predestinat=1
 14348|plac=4
@@ -14169,7 +14184,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 17690|lavori:
 17691|strutture:
 17692|buddismi:
-17693|massicc=61
+17693|massicc=62
 14468|resistenti:
 14469|parafras=0
 17695|alloggi:
@@ -15163,7 +15178,7 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 14970|colloquiali:|lingue:
 14971|decimali:|numeri:
 14972|abbell=5
-14973|spilorc=61
+14973|spilorc=62
 14974|tacit=1
 14975|carp=5
 14976|cad=68
@@ -15866,4 +15881,58 @@ ga,gano,ge,gemmo,gendo,gendomi,gendosi,gendoti,gente,gera,gerai,geranno,gerci,ge
 19266|diagonali:
 19267|preistoric=6
 19269|corrosiv=1
+19291|misurati:|valori:
+19292|strumenti:
+19293|errori:
+19294|incertezze:
+19296|apparati:|sperimentali:
+19297|fisiche:
+19298|dottorande:
+19299|relatori:
+19300|riviste:|scientifiche:
+19301|quaderni:
+19302|radioprotezioni:
+19304|cariche:|elettriche:
+19305|campi:|elettrici:
+19306|conduttori:
+19307|cond=61
+19308|superconduttori:
+19309|oscilloscopi:
+19310|rumori:
+19311|lenti:
+19312|raggi:
+19313|fibre:|ottiche:
+19314|riflessioni:
+19315|oscillazioni:
+19316|suoni:
+19317|calori:
+19318|ambienti:|temperature:
+19319|azoti:|liquidi:
+19320|gassos=1
+19321|potenze:
+19323|angolari:|momenti:
+19324|interazioni:
+19325|fisiche:|grandezze:
+19326|leggi:
+19327|variabili:
+19328|costanti:
+19329|approssimazioni:
+19330|derivate:
+19331|integrali:
+19332|vettori:
+19333|assi:
+19334|punti:
+19335|istogrammi:
+19336|deviazioni:
+19338|proporzionali:
+19340|tempi:
+19341|fusioni:|nucleari:
+19342|acceleratori:
+19343|neutrini:
+19344|meccaniche:|quantistiche:
+19345|termodinamiche:
+19346|fisiche:
+19347|fisiche:|nucleari:
+19348|fisiche:
+19349|astrofisiche:
 ` };

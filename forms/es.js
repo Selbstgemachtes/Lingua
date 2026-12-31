@@ -29,9 +29,9 @@ ais,amos,as,e,ed,eis,emos,era,eran,eras,ere,ereis,eremos,eria,eriais,eriamos,eri
 a,an,as,e,eis,emos,ia,iais,iamos,ian,ias
 ,dra,dran,dras,dre,dreis,dremos,dria,driais,driamos,drian,drias,e,ed,eis,emos,en,es,ga,gais,gamos,gan,gas,go,ia,iais,iamos,ian,ias,iendo
 a,ais,amos,an,as,e,en,es,iendo,iera,ierais,ieramos,ieran,ieras,ieron,iese,ieseis,iesemos,iesen,ieses,io,o
+i,ia,iais,iamos,ian,ias,id,ida,idas,ido,idos,imos,ira,iran,iras,ire,ireis,iremos,iria,iriais,iriamos,irian,irias,is,iste,isteis,ya,yais,yamos,yan,yas,ye,yen,yendo,yera,yerais,yeramos,yeran,yeras,yeron,yes,yese,yeseis,yesemos,yesen,yeses,yo
 ,dra,dran,dras,dre,dreis,dremos,dria,driais,driamos,drian,drias,e,en,es,ga,gais,gamos,gan,gas,go,i,ia,iais,iamos,ian,ias,id,ida,idas,ido,idos,iendo,iera,ierais,ieramos,ieran,ieras,ieron,iese,ieseis,iesemos,iesen,ieses,imos,io,is,iste,isteis
 en,endra,endran,endras,endre,endreis,endremos,endria,endriais,endriamos,endrian,endrias,ene,ened,eneis,enemos,enes,enga,engais,engamos,engan,engas,engo,enia,eniais,eniamos,enian,enias,enida,enidas,enido,enidos,eniendo,iene,ienen,ienes,uve,uviera,uvierais,uvieramos,uvieran,uvieras,uvieron,uviese,uvieseis,uviesemos,uviesen,uvieses,uvimos,uviste,uvisteis,uvo
-i,ia,iais,iamos,ian,ias,id,ida,idas,ido,idos,imos,ira,iran,iras,ire,ireis,iremos,iria,iriais,iriamos,irian,irias,is,iste,isteis,ya,yais,yamos,yan,yas,ye,yen,yendo,yera,yerais,yeramos,yeran,yeras,yeron,yes,yese,yeseis,yesemos,yesen,yeses,yo
 ca,caba,cabais,cabamos,caban,cabas,cad,cada,cadas,cado,cados,cais,camos,can,cando,candome,candose,candote,car,cara,carais,caramos,caran,caras,care,careis,caremos,caria,cariais,cariamos,carian,carias,carme,carnos,caron,caros,carte,cas,case,caseis,casemos,casen,cases,caste,casteis,cate,co,que,queis,quemos,quen,ques
 ce,cen,ces,ci,cia,ciais,ciamos,cian,cias,cid,cida,cidas,cido,cidos,ciendo,cimos,cira,ciran,ciras,cire,cireis,ciremos,ciria,ciriais,ciriamos,cirian,cirias,cis,je,jera,jerais,jeramos,jeran,jeras,jeron,jese,jeseis,jesemos,jesen,jeses,jimos,jiste,jisteis,jo,zca,zcais,zcamos,zcan,zcas,zco
 ,dra,dran,dras,dre,dreis,dremos,dria,driais,driamos,drian,drias,e,ed,eis,emos,en,er,erme,ernos,eros,erte,es,ga,gais,gamos,gan,gas,go,ia,iais,iamos,ian,ias,iendo,iendome,iendose,iendote
@@ -381,7 +381,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 371|vestidos:
 373|clientes:
 374|dedos:
-375|sal=29
+375|sal=30
 376|pueblos:
 377|cervezas:
 378|qued=2
@@ -488,7 +488,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 504|pasteles:
 505|puentes:
 506|senores:
-15038|sal=29
+15038|sal=30
 507|sures:
 508|autobuses:
 509|mierdas:
@@ -534,7 +534,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 1551|visit=0
 563|deb=12
 565|plazas:
-566|sost=30
+566|sost=31
 567|ven=81|vi=82
 568|profesores:
 570|tercer=67
@@ -547,7 +547,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 582|cort=1
 584|direcciones:
 586|paradas:
-587|sal=29
+587|sal=30
 588|baj=1
 590|aeropuertos:
 591|escaleras:
@@ -766,7 +766,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 931|sentidos:
 932|averigu=0
 933|euros:
-934|constru=31
+934|constru=29
 935|desp=77
 938|amarill=1
 939|sent=88|sient=9
@@ -934,7 +934,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 1194|luch=0
 1197|audio:|file:|quem=2
 1201|hogares:|propios:
-1204|destru=31
+1204|destru=29
 1205|quit=2
 1206|dias:
 1207|piedras:
@@ -955,7 +955,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 1230|ent=97
 1231|ordenes:
 1232|sencill=1
-1235|sal=29
+1235|sal=30
 1238|trajes:
 1239|gracios=1
 1240|generales:
@@ -967,7 +967,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 1250|acuerdos:
 1251|recuerdos:
 1253|sistemas:
-1255|det=30
+1255|det=31
 1256|suced=12
 1257|embarazadas:
 1259|segui=18|sig=47
@@ -1041,7 +1041,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 1365|futuros:
 1366|sub=4
 1369|exist=4
-1372|sal=29
+1372|sal=30
 1374|carnes:
 1375|escri=86
 1378|asuntos:
@@ -1106,12 +1106,12 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 1458|lenguas:
 1459|dem:ostra,ostraba,ostrabais,ostrabamos,ostraban,ostrabas,ostrad,ostrada,ostradas,ostrado,ostrados,ostrais,ostramos,ostrando,ostrara,ostrarais,ostraramos,ostraran,ostraras,ostrare,ostrareis,ostraremos,ostraria,ostrariais,ostrariamos,ostrarian,ostrarias,ostraron,ostras,ostrase,ostraseis,ostrasemos,ostrasen,ostrases,ostraste,ostrasteis,ostre,ostreis,ostremos,ostres,ostro,uestra,uestran,uestras,uestre,uestren,uestres,uestro
 1461|soldados:
-1463|sal=29
+1463|sal=30
 1465|estaciones:
 1466|carreras:
 1467|emergencias:
 1469|cuid=0
-1470|obt=30
+1470|obt=31
 1473|honores:
 1474|huesos:
 1475|rusos:
@@ -1278,7 +1278,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 1689|votos:
 1690|ro=70
 1691|pref=79
-1692|det=30
+1692|det=31
 1693|universos:
 1694|ab=49
 1697|rot=1
@@ -1334,7 +1334,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 1753|bombas:
 1754|paces:
 1757|bienvenid=1
-1758|sal=29
+1758|sal=30
 1759|lav=0
 1760|lav=2
 1762|carreras:
@@ -1694,7 +1694,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 2199|alquileres:
 2200|audio:|file:|vol=17|vuel=9
 2201|ocup=2
-2202|sal=29
+2202|sal=30
 2203|investigaciones:|policiales:
 2204|qued=2
 2205|apare=19
@@ -1763,7 +1763,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4692|buzones:
 4708|limpi=0
 4862|formaciones:
-2282|hu=31
+2282|hu=29
 2283|invitaciones:
 2285|premios:
 2286|prensas:
@@ -1774,7 +1774,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 2295|venenos:
 2297|acciones:
 2298|mal=67
-15120|sal=29
+15120|sal=30
 2299|vehiculos:
 15122|avis=0
 2300|enter=2
@@ -1814,6 +1814,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 2336|desconocidos:
 2337|tranvias:
 2339|dedos:
+19271|calores:
 2340|duch=2
 2341|sobrinos:
 2342|ascensores:
@@ -1887,7 +1888,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 2379|permisos:
 2380|pag=11
 2381|vomit=0
-2382|sal=29
+2382|sal=30
 2384|conocidos:
 2385|complicad=1
 2388|olas:
@@ -2084,7 +2085,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 2631|blancos:|panes:
 2632|aprend=12
 2633|series:
-2634|sal=29
+2634|sal=30
 2635|templos:
 2636|arriesg=11
 2637|march=2
@@ -2179,6 +2180,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 2739|genios:
 2741|estadounidenses:
 2742|acer=32
+19272|disminu=29
 2743|colo=3
 2744|demonios:
 2746|estudi=0
@@ -2387,7 +2389,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 2908|callejones:
 2909|pulsos:
 2910|da=16|de=5|di=13|doy:
-2912|mant=30
+2912|mant=31
 2913|volv=120|vuel=56
 2914|ridicul=1
 2915|extran=2
@@ -2402,7 +2404,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 2927|amena=10
 2928|masculin=1
 2929|apoyos:
-2930|mant=30
+2930|mant=31
 2931|ech=0
 2932|salsas:
 2933|sord=1
@@ -2421,6 +2423,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 2944|asistentes:
 2945|guard=0
 2947|reglas:
+19274|ajust=0
 2949|huel=9|ol=25
 2952|redes:
 2954|conexiones:
@@ -2452,7 +2455,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 2989|celdas:
 2990|piensos:
 2991|voluntades:
-2992|det=30
+2992|det=31
 2993|revistas:
 2994|fin=43
 2995|cicatrices:
@@ -2672,7 +2675,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 3262|imbeciles:
 3263|papeles:
 3265|presas:
-3266|cont=30
+3266|cont=31
 3267|pilas:
 3269|rabias:
 3270|esclavos:
@@ -2814,7 +2817,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 3379|rescat=0
 3381|pes=3
 3383|tomas:
-3384|mant=30
+3384|mant=31
 3387|decepcion=0
 3388|unas:
 15172|frias:|guerras:
@@ -2833,7 +2836,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 3402|permisos:
 3403|lecciones:
 3404|visiones:
-3405|sost=30
+3405|sost=31
 3406|panicos:
 3408|puntas:
 3410|desaparecid=1
@@ -3021,7 +3024,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 3635|enamor=2
 3636|minas:
 3637|audio:|file:|mori=116|mu=117
-3638|sal=29
+3638|sal=30
 3639|cazadores:
 3640|est=20
 3641|atmosferas:
@@ -3067,7 +3070,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 3694|ensayos:
 3695|sopl=0
 3696|reflexion=0
-3698|mant=30
+3698|mant=31
 3699|traidores:
 3700|repost=0
 3701|inyecciones:
@@ -3266,9 +3269,9 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 3845|apest=0
 3846|razas:
 3847|centrales:|puntos:
-3848|inclu=31
+3848|inclu=29
 3849|vecindarios:
-3850|mant=30
+3850|mant=31
 3852|abra=55
 3853|directores:
 3855|tenderos:
@@ -3292,7 +3295,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 3879|electric=1
 3880|carbones:
 3881|influencias:
-3882|obt=30
+3882|obt=31
 3883|tir=0
 3885|chin=1
 3886|arran=3
@@ -3307,7 +3310,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 3898|crud=1
 3899|interrog=11
 3900|aterrizajes:
-3901|sustitu=31
+3901|sustitu=29
 3902|pulseras:
 3903|desempen=0
 3905|pantallas:
@@ -3330,7 +3333,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 3922|actitudes:
 3923|bigotes:
 3925|tonterias:
-3926|mant=30
+3926|mant=31
 3927|tir=0
 3929|despertadores:
 3930|pele=2
@@ -3381,6 +3384,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 8060|taladros:
 8250|becarios:
 3993|protecciones:
+19275|grupos:
 3994|sa=3
 3996|asombros=1
 3998|impresionad=1
@@ -3390,7 +3394,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4003|comprend=12
 4004|den=59
 4005|ejercitos:
-15209|mant=30
+15209|mant=31
 4006|garanti=10
 4007|setas:
 4009|particip=0
@@ -3589,7 +3593,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4234|ocult=0
 4235|comprometid=1
 4238|comunicaciones:
-4240|flu=31
+4240|flu=29
 4241|viaj=0
 4242|dolores:
 4243|hamburguesas:
@@ -3786,7 +3790,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4393|ventas:
 4394|matrimonios:
 4395|obede=19
-4396|inclu=31
+4396|inclu=29
 4397|abuelitos:
 15226|cancelad=1
 4400|clasic=1
@@ -3813,6 +3817,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4423|directivos:
 4424|postales:
 4425|pianos:
+19278|fenomenos:
 4427|cerr=17|cierr=9
 4428|sudores:
 4431|hormigas:
@@ -3823,7 +3828,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4439|embajadores:
 4440|empleados:
 4441|productores:
-15231|mant=30
+15231|mant=31
 4443|extrem=1
 4444|pedi=18|pid=28
 4445|episodios:
@@ -3910,7 +3915,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4544|guitarras:
 4545|qued=0
 4548|gansos:
-15235|sal=29
+15235|sal=30
 15236|separad=1
 4550|son=88|suen=9
 4551|religios=1
@@ -3982,6 +3987,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4626|listas:
 4628|quemaduras:
 4629|celebraciones:
+19279|diapositivas:
 4630|fund=0
 4631|segui=18|sig=47
 4632|senderos:
@@ -4036,7 +4042,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4685|locali=10
 4687|ha=8|hech=6|hi=7
 4689|emit=4
-15238|sal=29
+15238|sal=30
 4690|adversarios:
 4691|posesiones:
 15239|futuros:|proximos:
@@ -4049,7 +4055,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4698|tom=0
 4699|excepciones:
 4700|positiv=1
-4701|inclu=31
+4701|inclu=29
 4703|mayorias:
 4707|satelites:
 4709|ganadores:
@@ -4242,6 +4248,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4811|pasiones:
 4812|interrogatorios:
 4813|llam=0
+19281|calculos:
 4815|picos:
 4818|actu=0
 4819|directos:|vuelos:
@@ -4326,6 +4333,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 4916|alergias:
 4917|est=20
 4918|esponjas:
+19282|publicaciones:
 4920|pijamas:
 4921|instrucciones:
 4922|poblaciones:
@@ -4784,7 +4792,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 5379|pinguinos:
 5381|indi=1
 5383|proyect=0
-15284|mant=30
+15284|mant=31
 5384|fabulos=1
 5385|envios:
 5386|donativos:
@@ -4814,7 +4822,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 5415|cruces:
 5417|pon=27|pu=21
 5418|gaseosas:
-5419|influ=31
+5419|influ=29
 5420|misterios=1
 15289|companeras:
 5422|levant=0
@@ -4858,12 +4866,12 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 5466|trenes:
 5469|da=16|de=5|di=13|doy:
 5470|ingenu=1
-15293|sal=29
+15293|sal=30
 5473|platos:
 5474|ataques:|terroristas:
 5475|pistas:
 5476|teclas:
-5477|constru=31
+5477|constru=29
 5478|voluntari=1
 5479|compras:
 5480|hormonas:
@@ -4980,7 +4988,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 5609|primas:
 5610|operas:
 5611|yernos:
-5612|ret=30
+5612|ret=31
 5613|escalas:
 5614|entradas:
 5615|rizos:
@@ -5175,7 +5183,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 5756|disp=52
 5757|aguas:
 5758|criticas:
-5759|cont=30
+5759|cont=31
 5761|ministros:
 5762|famosos:
 5763|litros:
@@ -5197,7 +5205,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 5779|chantajes:
 5780|grasient=1
 5781|espaciales:|naves:
-5782|det=30
+5782|det=31
 5783|arriesgad=1
 5785|nucleares:
 5787|desastres:
@@ -5320,7 +5328,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 5933|sobresalientes:
 5934|mentales:
 5935|camareras:
-5936|sal=29
+5936|sal=30
 5938|cafeteras:
 5939|letras:
 5940|pajas:
@@ -5553,6 +5561,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 6168|activ=0
 6170|sobrantes:
 6171|direcciones:
+19283|figuras:
 6172|da=16|de=78|di=13|doy:
 6173|equipos:
 6175|portadas:
@@ -5635,7 +5644,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 6261|anim=0
 6262|comunistas:
 6263|vacios:
-6264|obt=30
+6264|obt=31
 6265|conacs:
 6266|obsesionad=1
 6267|preparaciones:
@@ -5917,7 +5926,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 6580|paradas:|ultimas:
 6581|care=19
 6582|distantes:
-6583|sal=29
+6583|sal=30
 6584|qu=107
 6585|softwares:
 6586|cal=132
@@ -6000,6 +6009,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 14461|senderos:
 17717|naturales:|yogures:
 17772|rebanadas:
+19284|voltajes:
 14566|bancarias:|domiciliaciones:
 18058|detergentes:
 14821|adaptadores:
@@ -6358,7 +6368,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 7007|acuarios:
 7008|competencias:
 7011|manifestaciones:
-7012|entret=30
+7012|entret=31
 7013|globos:
 7014|dias:
 7015|cerebrales:|conmociones:
@@ -6855,7 +6865,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 7554|cubitos:
 7555|ilumin=2
 7556|cobr=0
-7557|intu=31
+7557|intu=29
 7558|sillas:
 7559|reservas:
 7560|boniatos:
@@ -6892,12 +6902,13 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 7598|tom=0
 2764|lleg=11
 3008|sargentos:
-3021|obt=30
+3021|obt=31
 3061|companias:
 3171|cajas:|negras:
 3223|retornos:
 3304|guardias:
 3335|senales:
+19286|refrigeraciones:
 3360|cambios:
 3545|autopsias:
 3663|derechos:
@@ -7161,6 +7172,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 7873|fascin=0
 7874|galaxias:
 7875|despiadad=1
+19287|conjuntos:
 7876|carpetas:
 7877|castig=11
 7878|repas=0
@@ -7793,6 +7805,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 18781|teni=66|tin=122
 18783|neceseres:
 18846|gotas:
+19288|fuentes:
 19134|cribados:
 19151|puertos:|usbs:
 19162|afeitadoras:|electricas:
@@ -8059,7 +8072,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 8832|polac=1
 8834|rescatadores:
 8835|conmocion=0
-8836|contribu=31
+8836|contribu=29
 8837|estrellas:|fugaces:
 8838|anclas:
 8839|respetables:
@@ -8311,7 +8324,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 9118|alocuciones:
 9120|tacan=1
 9121|reclut=0
-9122|sal=29
+9122|sal=30
 9123|reflexiones:
 9124|ciguenas:
 9125|accionistas:
@@ -8686,6 +8699,8 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 15571|hembras:
 9504|caballerias:
 9505|intervenciones:
+19289|altas:|tensiones:
+19290|fuentes:
 9507|tor:ce,ced,ceis,cemos,cera,ceran,ceras,cere,cereis,ceremos,ceria,ceriais,ceriamos,cerian,cerias,ces,ci,cia,ciais,ciamos,cian,cias,cida,cidas,cido,cidos,ciendo,ciera,cierais,cieramos,cieran,cieras,cieron,ciese,cieseis,ciesemos,ciesen,cieses,cimos,cio,ciste,cisteis,zais,zamos,zas|tuer=103
 9508|allas:|mases:
 9509|quit=50
@@ -9219,7 +9234,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 10066|seguidores:
 10067|agricultores:
 10068|invencibles:
-15642|sal=29
+15642|sal=30
 10069|pel=0
 10071|lombardas:
 10073|desenmascar=0
@@ -9445,7 +9460,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 10297|administr=0
 10298|exilios:
 10300|antenas:
-15677|sustitu=31
+15677|sustitu=29
 10301|canciones:|populares:
 10302|grillos:
 10303|cort=0
@@ -9514,7 +9529,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 10355|balisticas:
 10356|ahuyent=0
 10357|improvisad=1
-10358|rehu=31
+10358|rehu=29
 10359|torcid=1
 10360|egipcios:
 10361|tirantes:
@@ -9549,7 +9564,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 10391|despla=55
 10392|acosadores:
 10393|consorcios:
-10394|sost=30
+10394|sost=31
 10395|parali=10
 10396|troles:
 10397|embudos:
@@ -9783,7 +9798,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 10631|ascensos:
 10632|reconstrucciones:
 10633|agasaj=0
-10634|reconstru=31
+10634|reconstru=29
 10635|neumaticos:
 10636|diabolic=1
 10637|astillas:
@@ -9921,7 +9936,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 10760|ha=8|hech=6|hi=7
 10761|asesores:|fiscales:
 15782|fundad=1
-10762|sal=29
+10762|sal=30
 10763|discret=1
 10765|inclinad=1
 10766|frenos:
@@ -10379,7 +10394,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 11206|dominos:
 11208|deport=0
 11210|tornillos:
-11211|atribu=31
+11211|atribu=29
 11212|literas:
 11213|auras:
 11215|pesimistas:
@@ -10506,7 +10521,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 11329|anim=0
 11331|compr=62
 11332|candidatas:
-11333|instru=31
+11333|instru=29
 11334|modificaciones:
 11335|cadenas:
 11336|ha=8|hech=6|hi=7
@@ -10558,7 +10573,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 11383|olfatos:
 11384|combates:
 11385|restricciones:
-15907|sal=29
+15907|sal=30
 15908|rachas:
 11387|alcantarillas:
 11388|secretarias:
@@ -11051,7 +11066,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 11840|flamantes:
 11842|enrique=19
 11843|tor:ce,ced,ceis,cemos,cer,cera,ceran,ceras,cere,cereis,ceremos,ceria,ceriais,ceriamos,cerian,cerias,cerme,cernos,ceros,certe,ces,ci,cia,ciais,ciamos,cian,cias,cida,cidas,cido,cidos,ciendo,ciendome,ciendose,ciendote,ciera,cierais,cieramos,cieran,cieras,cieron,ciese,cieseis,ciesemos,ciesen,cieses,cimos,cio,ciste,cisteis,zais,zamos,zas|tuer=103
-11845|sustitu=31
+11845|sustitu=29
 11846|leches:|maternas:
 11847|cintas:
 11848|esceptic=1
@@ -11489,7 +11504,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 12244|castr=0
 12245|perplej=1
 12247|galones:
-12248|sobresal=29
+12248|sobresal=30
 12249|osos:|pardos:
 12250|esquemas:
 12251|despistad=1
@@ -11869,7 +11884,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 12553|extractos:
 12554|facilidades:
 16263|camas:
-12555|sobresal=29
+12555|sobresal=30
 16264|dolores:
 12557|tapas:
 12558|tirit=0
@@ -11926,7 +11941,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 12602|jarras:
 12603|hectareas:
 12604|grapadoras:
-12605|atribu=31
+12605|atribu=29
 16280|juegos:
 16281|temporales:
 12606|guillotinas:
@@ -12831,7 +12846,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 16601|dej=0
 13355|tenores:
 13356|inalcanzables:
-13357|intu=31
+13357|intu=29
 13358|anchoas:
 16602|escolares:|intercambios:
 13360|ucranian=1
@@ -12914,7 +12929,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 13416|fanfarrias:
 16635|combatientes:
 16636|entradas:
-16637|sobresal=29
+16637|sobresal=30
 13418|lucrativ=1
 13419|bridas:
 16638|peliculas:|romanticas:
@@ -14122,7 +14137,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 17256|alumnos:|modelos:
 14214|ladrones:
 17257|advertencias:
-17258|atribu=31
+17258|atribu=29
 14216|gravitaciones:
 14217|musculares:|tirones:
 17259|cloros:
@@ -14576,7 +14591,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 17589|lenguados:
 17590|tiendas:
 17592|chocantes:
-17593|instru=31
+17593|instru=29
 17594|ocasionales:|trabajos:
 14414|cremalleras:|trenes:
 17595|tapicerias:
@@ -15313,7 +15328,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 18165|bebidas:|energeticas:
 18166|paisajes:
 14696|tendederos:
-18167|instru=31
+18167|instru=29
 18168|establos:
 18169|carbones:
 18172|germanos:
@@ -15385,7 +15400,7 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 18223|conmemorativos:|monumentos:
 14722|levadizos:|puentes:
 14723|presup=52
-14724|dilu=31
+14724|dilu=29
 14725|cipreses:
 14726|desfavorables:
 18225|recargos:
@@ -16514,4 +16529,62 @@ era,eran,eras,ere,eren,eres,ero,rais,ramos,ras,ri,ria,riais,riamos,rian,rias,rid
 19266|diagonales:
 19267|prehistoric=1
 19269|corrosiv=1
+19291|medidos:|valores:
+19292|aparatos:
+19293|errores:
+19294|incertidumbres:
+19295|series:
+19296|experimentales:|montajes:
+19297|fisicas:
+19298|doctorandas:
+19299|directores:
+19300|cientificas:|revistas:
+19301|cuadernos:
+19302|protecciones:|radiologicas:
+19303|intensidades:
+19304|cargas:|electricas:
+19305|campos:|electricos:
+19306|conductores:
+19307|condu=33
+19308|superconductores:
+19309|osciloscopios:
+19310|ruidos:
+19311|lentes:
+19312|laseres:|rayos:
+19313|fibras:|opticas:
+19314|reflexiones:
+19315|oscilaciones:
+19316|sonidos:
+19317|calores:
+19318|ambientes:|temperaturas:
+19319|liquidos:|nitrogenos:
+19320|gaseos=1
+19321|potencias:
+19322|cantidades:
+19323|angulares:|momentos:
+19324|interacciones:
+19325|fisicas:|magnitudes:
+19326|leyes:
+19327|variables:
+19328|constantes:
+19329|aproximaciones:
+19330|derivadas:
+19331|integrales:
+19332|vectores:
+19333|ejes:
+19334|puntos:
+19335|histogramas:
+19336|desviaciones:|tipicas:
+19338|proporcionales:
+19339|scripts:
+19340|periodos:
+19341|fusiones:|nucleares:
+19342|aceleradores:
+19343|neutrinos:
+19344|cuanticas:|mecanicas:
+19345|termodinamicas:
+19346|fisicas:
+19347|fisicas:|nucleares:
+19348|fisicas:
+19349|astrofisicas:
 ` };
