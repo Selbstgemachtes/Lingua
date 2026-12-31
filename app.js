@@ -1564,9 +1564,9 @@
     return languages.includes(siteLanguage()) ? siteLanguage() : languages.includes("en") ? "en" : null;
   }
   // The same on both main pages, so that nothing jumps when switching between them
-  function mainHeader(heading = "") {
+  function mainHeader(nameTag = "span") {
     const x = T();
-    return `<header class="header">${ICONS.logo}${heading}${INSTALL?.top() || ""}<div>${iconButton("statistics", "statistics", x.progress)}<button class="pair" data-action="swap" aria-label="${languageName(direction().from)} → ${languageName(direction().to)}. ${x.reverse}" title="${x.reverse}">${direction().from.toUpperCase()}<i>→</i>${direction().to.toUpperCase()}</button>${iconButton("settings", "sliders", x.settings)}</div></header>`;
+    return `<header class="header">${ICONS.logo}<${nameTag} class="siteName">${x.title}</${nameTag}>${INSTALL?.top() || ""}<div>${iconButton("statistics", "statistics", x.progress)}<button class="pair" data-action="swap" aria-label="${languageName(direction().from)} → ${languageName(direction().to)}. ${x.reverse}" title="${x.reverse}">${direction().from.toUpperCase()}<i>→</i>${direction().to.toUpperCase()}</button>${iconButton("settings", "sliders", x.settings)}</div></header>`;
   }
   function areaTabs(active) {
     if (!explainedIn()) return "";
@@ -1699,7 +1699,7 @@
           ...(z ? [[z, topicName(z), counts(z), `${picture(z)}<i class="diceMark">${ICONS.dice}</i>`]] : []),
           [REQUEST_CARD, x.add, null, ICONS.plus],
         ];
-      return `${mainHeader(`<h1 class="visuallyHidden">${x.title}</h1>`)}
+      return `${mainHeader("h1")}
     ${areaTabs("words")}
     <ul class="carousel">${carousel.map(z => topicCard(...z)).join("")}</ul>
     <div class="score">${carousel.map(([id]) => `${id === REQUEST_CARD ? "" : "<i></i>"}`).join("")}<button data-action="add" aria-label="${x.add}" title="${x.add}"></button><button class="dice" data-action="rollDice" aria-label="${x.dice}" title="${x.dice}">${ICONS.dice}</button></div>

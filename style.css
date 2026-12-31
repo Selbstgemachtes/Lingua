@@ -42,6 +42,8 @@ button.text { padding-inline: .5rem; background: none; color: inherit; font-weig
 .header > svg { width: 2.5rem; } .header > div { display: flex; align-items: center; gap: .35rem; margin-right: -.4rem; } .header > i { width: 2.75rem; }
 .header > .round:first-child { margin-inline: -.5rem .5rem; }
 .header h1 { font-size: 1.35rem; text-align: center; }
+/* The name beside the logo */
+.header .siteName { flex: none; color: var(--heading); font-size: min(1.3rem, 5.6vw); font-weight: 800; letter-spacing: -.02em; line-height: 1.2; } .siteName ~ div { margin-left: auto; }
 
 /* Start: the row of cards */
 .carousel { flex: 1; display: flex; align-items: center; min-height: 12rem; margin: 0 calc(50% - 50vw) -1.5rem; padding: .75rem calc(50vw - min(9rem, 36vw)) 2.5rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; position: relative; overscroll-behavior-x: contain; }
@@ -257,7 +259,8 @@ summary { padding: 1rem 0; border-top: 1px solid var(--rule); font-size: 1.1rem;
 /* Start page in landscape: words and grammar move into the header, the card puts picture and text side by side */
 @media (max-height: 30rem) and (orientation: landscape) {
   #app.full:has(.carousel) { position: relative; min-height: 0; padding-block: calc(.4rem + env(safe-area-inset-top)) calc(.4rem + env(safe-area-inset-bottom)); }
-  #app.full > .areaTabs { position: absolute; top: calc(.4rem + env(safe-area-inset-top)); left: 6rem; width: 13.5rem; margin: 0; }
+  #app.full > .areaTabs { position: absolute; top: calc(.4rem + env(safe-area-inset-top)); left: 8.4rem; width: 13.5rem; margin: 0; }
+  #app.full > .header:has(+ .areaTabs) .installButton { display: none; }
   .carousel { min-height: 7rem; margin-bottom: -.8rem; padding-block: .4rem 1.2rem; } .carousel li { width: 23rem; } .carousel { padding-inline: calc(50vw - 11.5rem); }
   .carousel .topiccard { display: grid; grid-template: 1fr auto auto 1fr / auto 1fr; column-gap: .9rem; row-gap: .5rem; align-items: center; justify-items: start; padding: .7rem 4rem .7rem 3.2rem; text-align: left; }
   .carousel .topiccard .disc { grid-area: 1 / 1 / -1 / 2; display: grid; width: min(6.5rem, 62cqh); } .carousel .topiccard strong { grid-area: 2 / 2; font-size: 1.15rem; } .carousel .topiccard .lower { grid-area: 3 / 2; }
@@ -287,6 +290,11 @@ html:has(.carousel) { font-size: min(100%, max(16px, 5.6vw)); }
 @media (max-height: 30rem) and (orientation: landscape) { html:has(#app.full) { font-size: min(100%, max(16px, min(4.6vh, 2.7vw))); } }
 /* The site as an app */
 .installButton { min-width: 0; min-height: 2.2rem; margin-right: auto; padding: 0 .85rem; border-radius: 2rem; background: var(--surface); color: var(--accent); font-size: min(.95rem, 4vw); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Beside the name it shows only its sign on a phone; on the smallest ones the name gives way until the button has been used, with very large text always */
+.header:has(.siteName) { container-type: inline-size; }
+@container (max-width: 28rem) { .siteName + .installButton { flex: none; display: grid; place-items: center; width: 2.2rem; padding: 0; } .siteName + .installButton span { display: none; } .siteName + .installButton svg { display: block; } .installButton + div { gap: 0; } }
+@container (max-width: 20rem) { .siteName:has(+ .installButton) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+@container (max-width: 15rem) { .siteName { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 .steps { margin: 1.2rem 0; padding: 0; list-style: none; counter-reset: step; } .steps li { display: flex; align-items: center; gap: .8rem; padding: .8rem 0; counter-increment: step; }
 .steps li::before { content: counter(step); flex: none; width: 2rem; height: 2rem; border-radius: 50%; background: var(--field); font-weight: 800; line-height: 2rem; text-align: center; } .steps span { flex: 1; } .steps svg { flex: none; width: 1.8rem; color: var(--accent); }
-.installButton svg { display: none; width: 1.4rem; } @media (max-width: 374px) { .installButton { padding: 0 .4rem; } .installButton svg { display: block; } .installButton span { display: none; } }
+.installButton svg { display: none; width: 1.4rem; }
