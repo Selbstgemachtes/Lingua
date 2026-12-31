@@ -8,13 +8,13 @@
    grammar-<language>      { done: { "<station>": day it was finished for the first time, null = day unknown } }. The id of a station never changes.
    position                Place on the word list: { pairs: { "de-ru": [place, length of the list at that time] }, directions: { "ru-de": the same } }. pairs steers the choice of new words, directions the estimated vocabulary.
    levels                  { start: { "de-ru": 1 to 3, chosen at the beginning }, latin: show Russian in Latin letters too }
-   cards                   { topics: [topic ids on the start page] }
+   cards                   { topics: [topic ids on the start page, in the order of the cards] }
    direction               { from, to }
    siteLanguage            { code }
    themeMode               { mode: "light" or "dark", null follows the device }
    scope                   { mine: 1 = the first card means "my topics" (also without this document), 0 = all words }
    topic                   { id: the topic chosen last }
-   priority                { topic }, whose new words come first everywhere
+   priority                { topic: starred last, topics: [up to 3 starred topics, the oldest star first] }, whose new words come first everywhere. Without "topics", or if "topic" isn't in it, an older version wrote last and only "topic" counts
    setSize                 { size: 5, 10 or 20 }, how many words are learned at a time (without this document 10)
    challenge               { best: { "<from>-<to>-<seconds>": best score } }
    reset                   { at: { "<pair>", "grammar-<language>" or "all": ms } }, when progress was reset. Other devices drop what is older, except what was learned on a later day than the reset
@@ -171,12 +171,23 @@ window.STORAGE = (() => {
     return combine(id, local, remote, false, device);
   }
 
-  // Topic cards changed on two devices: what was added or removed here since "before" (the list both had) also happens to the other list
+  /* Topic cards changed on two devices: what was added or removed here since "before" (the list both had) also happens to the other list.
+     The order comes from the side that moved cards, from the later one if both did. A card only the other side has stays at the front or the end if it is there, otherwise it goes behind its neighbour. */
   function combineCards(local, remote, before) {
     if (!local || !remote) return remote || local;
     const here = local.topics || [], there = remote.topics || [], both = before || here.filter(t => there.includes(t));
     if (equal(both, there)) return local;
-    return { ...remote, ...local, topics: [...there.filter(t => here.includes(t) || !both.includes(t)), ...here.filter(t => !both.includes(t) && !there.includes(t))] };
+    const stays = t => (here.includes(t) && there.includes(t)) || !both.includes(t);
+    const shared = both.filter(t => here.includes(t) && there.includes(t)), moved = list => !before || !equal(list.filter(t => shared.includes(t)), shared);
+    const hereLeads = moved(here) && (!moved(there) || (local.changed || 0) > (remote.changed || 0));
+    const [lead, other] = (hereLeads ? [here, there] : [there, here]).map(list => list.filter(stays));
+    const topics = [...lead];
+    other.forEach((t, i) => {
+      if (lead.includes(t)) return;
+      if (other.slice(i).some(x => lead.includes(x))) topics.splice(i ? topics.indexOf(other[i - 1]) + 1 : 0, 0, t);
+      else topics.push(t);
+    });
+    return { ...remote, ...local, topics, changed: Math.max(local.changed || 0, remote.changed || 0) };
   }
 
   // Only what has changed, so that one device does not overwrite what another one has learned in the meantime
@@ -218,7 +229,7 @@ window.STORAGE = (() => {
       [/^themeMode$/, doc => ["light", "dark"].includes(doc.mode) && { mode: doc.mode }],
       [/^scope$/, doc => ({ mine: doc.mine ? 1 : 0 })],
       [/^topic$/, doc => isTopic(doc.id) && { id: doc.id }],
-      [/^priority$/, doc => isTopic(doc.topic) && { topic: doc.topic }],
+      [/^priority$/, doc => isTopic(doc.topic) && { topic: doc.topic, ...(Array.isArray(doc.topics) ? { topics: doc.topics.filter(isTopic).slice(-3) } : {}) }],
       [/^setSize$/, doc => [5, 10, 20].includes(doc.size) && { size: doc.size }],
       [/^(format|reset)$/, () => null], // only valid where they were made
       [/^(words|days|history|grammar)-/, () => null], // wrong shape

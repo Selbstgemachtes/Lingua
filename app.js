@@ -601,25 +601,23 @@
     if (!id || id === MINE) applyPriority(out);
     return out;
   }
-  // A topic can have priority: its new words then come first under "All words" and "My topics" too, four times out of five, until none is new
-  const priority = () => {
-    const id = S.docs.priority?.topic;
-    return id && collection().topics.has(id) ? id : null;
+  // Up to three topics can have priority: their new words then come first under "All words" and "My topics" too, four times out of five, until none is new.
+  // The oldest star comes first in the list
+  const MAX_STARS = 3;
+  const priorities = () => {
+    const { topic: last, topics } = S.docs.priority || {},
+      list = Array.isArray(topics) && topics.includes(last) ? topics : [last]; // an older version of the site only knows "topic"
+    return [...new Set(list)].filter(id => collection().topics.has(id)).slice(-MAX_STARS);
   };
+  // k.v: how well the word fits each of the starred topics it belongs to
   function applyPriority(out) {
-    const v = priority();
-    if (!v) return;
-    const g = new Map(
-      candidates(v)
-        .filter(k => !k.s)
-        .map(k => [k.w.k, k.g]),
-    );
-    if (!g.size) return;
-    for (const k of out)
-      if (!k.s && g.has(k.w.k)) {
-        k.g = g.get(k.w.k);
-        k.v = true;
+    const fresh = new Map(out.filter(k => !k.s).map(k => [k.w.k, k]));
+    for (const id of priorities())
+      for (const { w, s, g } of candidates(id)) {
+        const k = !s && fresh.get(w.k);
+        if (k) (k.v ??= {})[id] = g;
       }
+    for (const k of fresh.values()) if (k.v) k.g = Math.max(...Object.values(k.v));
   }
   /* ---------- The set: the few words being learned right now ---------- */
   const setSize = () => (SET_SIZES.includes(S.docs.setSize?.size) ? S.docs.setSize.size : 10);
@@ -657,11 +655,17 @@
     let z = Math.random() * cards.reduce((n, k) => n + weight(k), 0);
     return cards.find(k => (z -= weight(k)) <= 0) || cards.at(-1);
   }
-  // One new word. Those of the topic with priority come first, four times out of five
+  // One new word. Those of the topics with priority come first, four times out of five, and each of these topics gets the same share
   function drawNew(fresh) {
     const urgent = fresh.filter(k => k.v),
       others = fresh.filter(k => !k.v);
-    return draw(urgent.length && others.length ? (Math.random() < 0.8 ? urgent : others) : fresh);
+    if (!urgent.length || (others.length && Math.random() >= 0.8)) return draw(others);
+    const starred = [...new Set(urgent.flatMap(k => Object.keys(k.v)))],
+      id = starred[Math.floor(Math.random() * starred.length)];
+    return draw(
+      urgent.filter(k => id in k.v),
+      k => k.v[id],
+    );
   }
   const PAUSE = 7; // so many other cards come before a word of the set returns
   // The next card, after an answer and after a swipe: first what is due from earlier days, in between the words of the set, and a new word only while the set has a free place.
@@ -775,7 +779,7 @@
     // The answer was already seen while swiping or in the list: then a tick doesn't mean "known at first sight" and says nothing about the place on the word list
     const seenBefore = !previous && metHere()[k] === 1,
       isNewWord = !previous && !seenBefore && WORD_BY_KEY.has(k),
-      learnedAs = (!round.topic || round.topic === MINE) && priority() && keySet(topic(priority())).has(k) ? priority() : round.topic,
+      learnedAs = ((!round.topic || round.topic === MINE) && priorities().find(id => keySet(topic(id)).has(k))) || round.topic,
       expectedKnown = isNewWord && probablyKnown(WORD_BY_KEY.get(k), topicPosition(learnedAs)),
       overrated = !known && WORD_BY_KEY.has(k) && previous?.[4] === 1 && !previous[3],
       learnedBefore = learnedIn(dirId),
@@ -1663,7 +1667,7 @@
           ? `<span class="amounts">${v ? `<span class="first" title="${x.priority}">${ICONS.star}</span>` : ""}${l.learned ? `<span><i class="learneddot"></i>${formatNumber(l.learned)}</span>` : ""}${l.learn ? `<span><i class="learningdot"></i>${formatNumber(l.learn)}</span>` : ""}</span>`
           : "";
       const topicCard = (id, name, l, inner, add) =>
-        `<li data-id="${esc(id)}"><button class="topiccard" data-action="choose" data-id="${esc(id)}" aria-label="${esc(name)}${add ? `, ${progressText(l)}` : l ? `, ${progressText(l)}` : ""}"><span class="disc">${inner}</span>${add && cards().length ? "" : `<strong${longClass(name)}>${esc(name)}</strong>`}<span class="lower">${add || (l ? numbers(l, id === priority()) : "")}</span></button>${id && l ? `<button class="corner" data-action="topic" data-id="${esc(id)}" aria-label="${esc(name)}${x.colon}${x.viewWords}" title="${x.viewWords}">${ICONS.list}</button><button class="corner removecard" data-action="dropCard" data-id="${esc(id)}" aria-label="${esc(name)}${x.colon}${x.dropCard}" title="${x.dropCard}">${ICONS.no}</button>` : ""}${id && id === randomCard() ? `<button class="keepCard" data-action="keepCard" data-id="${esc(id)}" aria-label="${x.keep}${x.colon}${esc(name)}">${ICONS.plus}${x.keep}</button>` : ""}${
+        `<li data-id="${esc(id)}"><button class="topiccard" data-action="choose" data-id="${esc(id)}" aria-label="${esc(name)}${add ? `, ${progressText(l)}` : l ? `, ${progressText(l)}` : ""}"><span class="disc">${inner}</span>${add && cards().length ? "" : `<strong${longClass(name)}>${esc(name)}</strong>`}<span class="lower">${add || (l ? numbers(l, priorities().includes(id)) : "")}</span></button>${id && l ? `<button class="corner" data-action="topic" data-id="${esc(id)}" aria-label="${esc(name)}${x.colon}${x.viewWords}" title="${x.viewWords}">${ICONS.list}</button><button class="corner removecard" data-action="dropCard" data-id="${esc(id)}" aria-label="${esc(name)}${x.colon}${x.dropCard}" title="${x.dropCard}">${ICONS.no}</button>` : ""}${id && id === randomCard() ? `<button class="keepCard" data-action="keepCard" data-id="${esc(id)}" aria-label="${x.keep}${x.colon}${esc(name)}">${ICONS.plus}${x.keep}</button>` : ""}${
           add && cards().length
             ? `<div class="scopeSwitch" role="group">${[
                 [1, x.myTopics],
@@ -1726,7 +1730,7 @@
       return `${header("", view.cameFrom || "start", ACCOUNT && !ACCOUNT.canRequest() ? "" : iconButton("more", "plus", y.more, ` data-id="${esc(t.id)}"`))}
     <div class="big">${ring(0, picture(t.id))}<h1>${esc(topicName(t.id))}</h1><p>${view.fresh ? esc(view.fresh) : progressText(counts(t.id))}</p></div>
     <div class="next"><button class="full" data-action="learn" data-id="${esc(t.id)}">${ICONS.play}${y.learn}</button></div>
-    <button class="text priority" data-action="priority" data-id="${esc(t.id)}" aria-pressed="${priority() === t.id}">${ICONS.star}${y.priority}</button>
+    <button class="text priority" data-action="priority" data-id="${esc(t.id)}" aria-pressed="${priorities().includes(t.id)}">${ICONS.star}${y.priority}</button>
     <section class="sheet">${listhead()}<div id="wordbooklist">${wordbooklist()}</div>
     <div class="away">${isMine ? `<button class="text" data-action="dropCard">${y.dropCard}</button>` : `<button class="text" data-action="putCard" data-id="${esc(t.id)}">${y.putCard}</button>`}
 </div></section>`;
@@ -1905,7 +1909,7 @@
   }
   function highlight() {
     const r = $(".carousel");
-    if (!r) return;
+    if (!r || moving) return;
     const m = r.scrollLeft + r.clientWidth / 2,
       a = [...r.children];
     const n = a.reduce((b, l, i) => (Math.abs(l.offsetLeft + l.offsetWidth / 2 - m) < Math.abs(a[b].offsetLeft + a[b].offsetWidth / 2 - m) ? i : b), 0);
@@ -1931,6 +1935,75 @@
       if (unsaved) play.setAttribute("aria-label", `${x.learn}, ${x.asked(unsaved)}`);
       else play.removeAttribute("aria-label");
     }
+  }
+  // Hold a card (with the mouse: just drag it) and the row shrinks, so that the card can be moved to another place. The first card and the plus stay where they are
+  let held = null, // the finger is on a card: { id, x, timer }
+    moving = null, // the card is being moved: { row, li, items, step, from, to, x, frame }
+    droppedAt = 0;
+  app.addEventListener("pointerdown", e => {
+    const li = view.name === "start" && e.isPrimary && !e.button && !e.target.closest(".corner") && e.target.closest(".carousel li");
+    if (!li || !cards().includes(li.dataset.id) || cards().length < 2) return;
+    held = { id: li.dataset.id, x: e.clientX, y: e.clientY, mouse: e.pointerType === "mouse", timer: setTimeout(liftCard, 400) };
+  });
+  addEventListener("pointermove", e => {
+    if (!held) return;
+    if (moving) moving.x = e.clientX;
+    else if (Math.hypot(e.clientX - held.x, e.clientY - held.y) > 8) {
+      if (!held.mouse) return dropCard();
+      liftCard();
+      if (moving) moving.x = e.clientX;
+    }
+  });
+  addEventListener("pointerup", () => dropCard(true));
+  addEventListener("pointercancel", () => dropCard());
+  app.addEventListener("contextmenu", e => held && e.preventDefault());
+  function liftCard() {
+    const row = $(".carousel"),
+      li = row && [...row.children].find(l => l.dataset.id === held.id);
+    clearTimeout(held.timer);
+    if (!li) return (held = null);
+    const items = [...row.children].filter(l => cards().includes(l.dataset.id));
+    row.classList.add("sorting");
+    li.classList.add("lifted");
+    const from = items.indexOf(li);
+    moving = { row, li, items, from, to: from, step: items[1].offsetLeft - items[0].offsetLeft, x: held.x };
+    row.scrollLeft = li.offsetLeft + li.offsetWidth / 2 - (held.x - row.getBoundingClientRect().left);
+    followFinger();
+  }
+  // Runs with every frame: near the edges the row scrolls on by itself
+  function followFinger() {
+    const { row, li, items, from, step, x } = moving;
+    if (!li.isConnected) return dropCard();
+    const box = row.getBoundingClientRect(),
+      edge = Math.min(70, box.width / 5),
+      beyond = Math.max(0, x - box.right + edge) - Math.max(0, box.left + edge - x);
+    if (beyond) row.scrollLeft += (Math.max(-edge, Math.min(edge, beyond)) / edge) * 9;
+    const shift = x - box.left + row.scrollLeft - li.offsetLeft - li.offsetWidth / 2,
+      to = Math.max(0, Math.min(items.length - 1, from + Math.round(shift / step)));
+    moving.to = to;
+    items.forEach((l, i) => {
+      l.style.transform = l === li ? `translateX(${shift}px) scale(1.08)` : `translateX(${i > from && i <= to ? -step : i < from && i >= to ? step : 0}px)`;
+    });
+    moving.frame = requestAnimationFrame(followFinger);
+  }
+  function dropCard(keep) {
+    if (!held) return;
+    clearTimeout(held.timer);
+    const m = moving,
+      { id } = held;
+    held = moving = null;
+    if (!m) return;
+    cancelAnimationFrame(m.frame);
+    droppedAt = Date.now();
+    if (!m.li.isConnected) return;
+    if (keep && m.to !== m.from) placeCard(id, m.to);
+    frontCard = id;
+    show();
+  }
+  function placeCard(id, to) {
+    const l = cards().filter(t => t !== id);
+    l.splice(to, 0, id);
+    store("cards", { topics: l });
   }
   let ready = false,
     openedAt = 0; // when the current screen appeared
@@ -2003,6 +2076,8 @@
         },
         { passive: true },
       );
+      // While a card is being moved the row must not scroll along with the finger
+      $(".carousel").addEventListener("touchmove", e => moving && e.preventDefault(), { passive: false });
     }
     if (fresh) scrollTo(0, 0);
   }
@@ -2011,7 +2086,7 @@
   function redraw() {
     if (refreshGrammar()) return;
     clearTimeout(redrawLater);
-    const wait = 700 - (Date.now() - scrolledAt);
+    const wait = held ? 700 : 700 - (Date.now() - scrolledAt);
     if (wait > 0) redrawLater = setTimeout(redraw, wait);
     else if (
       ready &&
@@ -2275,7 +2350,7 @@
       show({ name: "start" });
     },
     priority(b) {
-      setPriority(priority() === b.dataset.id ? null : b.dataset.id);
+      setPriority(b.dataset.id, !priorities().includes(b.dataset.id));
       show();
       $(".priority").focus();
     },
@@ -2369,9 +2444,16 @@
       currentView: () => view,
     });
   INSTALL = window.INSTALL?.({ siteLanguage, header, VIEWS, ACTIONS, show, view: () => view.name, signedIn: () => !!ACCOUNT?.signedIn() });
-  function setPriority(t) {
-    store("priority", { topic: t });
-    notify(t ? T().priorityOn(topicName(t)) : T().priorityOff);
+  // One star more than allowed: the oldest one goes
+  function setPriority(id, on = true) {
+    readStore();
+    const x = T(),
+      before = priorities(),
+      others = before.filter(t => t !== id),
+      topics = on ? [...others, id].slice(-MAX_STARS) : others,
+      gone = on && before.find(t => !topics.includes(t));
+    store("priority", { topic: topics.at(-1) || null, topics });
+    notify(on ? x.priorityOn(topicName(id)) + (gone ? ` ${x.starGone(topicName(gone))}` : "") : topics.length ? x.starGone(topicName(id)) : x.priorityOff);
   }
   // The topics from one's own request have arrived: put them in front as cards
   function requestFulfilled(ids) {
@@ -2440,7 +2522,7 @@
     const now = Date.now(),
       again = e.detail && tapped.at <= openedAt && now - tapped.at < 400 && Math.hypot(e.clientX - tapped.x, e.clientY - tapped.y) < 40;
     if (e.detail) tapped = { x: e.clientX, y: e.clientY, at: now };
-    if (again) return;
+    if (again || (e.detail && now - droppedAt < 400)) return; // letting go of a moved card is no tap
     const b = e.target.closest("[data-action]");
     if (b && !b.disabled) ACTIONS[b.dataset.action](b);
   });
@@ -2466,7 +2548,7 @@
         );
   });
   addEventListener("keydown", e => {
-    if (e.key === "Escape") return goBack();
+    if (e.key === "Escape") return held ? dropCard() : goBack();
     if (e.key === "Enter" && e.target.id === "topicsearch") {
       e.preventDefault();
       return $("#topiclist button")?.click();
@@ -2474,6 +2556,16 @@
     if (view.name === "challenge" && /^[1-4]$/.test(e.key) && !e.repeat && run.answers[e.key - 1]) return pick(e.key - 1);
     if (view.name === "start" && $(".carousel") && /^Arrow(Left|Right)$/.test(e.key)) {
       e.preventDefault();
+      if (held) return;
+      const id = middle(),
+        to = cards().indexOf(id) + (e.key === "ArrowRight" ? 1 : -1);
+      // With Shift the card itself moves
+      if (e.shiftKey) {
+        if (!cards().includes(id) || to < 0 || to >= cards().length) return;
+        placeCard(id, to);
+        show();
+        return $(".carousel .active .topiccard").focus({ preventScroll: true });
+      }
       const li = $(".carousel .active"),
         z = e.key === "ArrowRight" ? li.nextElementSibling : li.previousElementSibling;
       return z && scrollToCard(z.dataset.id);
