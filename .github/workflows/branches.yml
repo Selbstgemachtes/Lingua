@@ -1,0 +1,25 @@
+# Deletes Claude's working branches once everything on them is in main. A branch with other commits stays.
+name: branches
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: branches
+jobs:
+  clean:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: |
+          git fetch --prune origin '+refs/heads/*:refs/remotes/origin/*'
+          git for-each-ref --merged origin/main --format='%(refname:lstrip=3) %(objectname)' refs/remotes/origin/claude |
+          while read -r branch commit; do
+            # Only if nobody has pushed to it in the meantime
+            git push --force-with-lease="refs/heads/$branch:$commit" origin ":refs/heads/$branch" || echo "Kept $branch"
+          done
