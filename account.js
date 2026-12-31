@@ -1179,7 +1179,7 @@
     const note = (k, b) =>
       A.store("requests", { list: { ...Object.fromEntries(requests().filter(([, b]) => !b?.opened || Date.now() - b.sent < 14 * 864e5)), [k]: b } }); // opened: only opened, not known to be sent
     addEventListener("message", e => {
-      if (e.origin !== "https://tally.so" || !requestCode || !/Tally\.FormSubmitted/.test(typeof e.data === "string" ? e.data : e.data?.event || "")) return;
+      if (e.origin !== "https://tally.so" || !requestCode || A.view() === "report" || !/Tally\.FormSubmitted/.test(typeof e.data === "string" ? e.data : e.data?.event || "")) return;
       note(requestCode, { sent: Date.now() });
       requestCode = "";
       if (A.view() === "request") A.show({ name: "requestSent" });

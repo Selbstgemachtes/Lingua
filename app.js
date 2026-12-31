@@ -45,6 +45,7 @@
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M18 7h2M4 17h2M11 17h9"/><circle cx="15.500" cy="7" r="2.500"/><circle cx="8.500" cy="17" r="2.500"/></svg>',
     wordbook:
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg>',
+    flag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4h12l-2.500 4.500L18 13H6"/></svg>',
     list: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01"/></svg>',
     dice: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="4.500"/><g fill="currentColor" stroke="none"><circle cx="8.300" cy="8.300" r="1.600"/><circle cx="15.700" cy="8.300" r="1.600"/><circle cx="12" cy="12" r="1.600"/><circle cx="8.300" cy="15.700" r="1.600"/><circle cx="15.700" cy="15.700" r="1.600"/></g></svg>',
     plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
@@ -1658,6 +1659,12 @@
     }
     return true;
   }
+  const REPORT_FORM = window.CONFIG?.reportForm;
+  addEventListener("message", e => {
+    if (e.origin !== "https://tally.so" || view.name !== "report" || !/Tally\.FormSubmitted/.test(typeof e.data === "string" ? e.data : e.data?.event || "")) return;
+    ACTIONS.reportBack();
+    notify(T().reportThanks);
+  });
   const VIEWS = {
     start() {
       if (!hasDirection() || !level()) return welcome();
@@ -1709,8 +1716,31 @@
       ${withRussian() ? `<button class="corner abc" data-action="latin" aria-pressed="${latin()}" aria-label="${x.latin}" title="${x.latin}">abc</button>` : ""}
       ${"speechSynthesis" in window ? `<button class="corner listen" data-action="listen" aria-label="${x.listen}">${ICONS.sound}</button>` : ""}
       ${Date.now() - answeredAt < UNDO_TIME ? `<button class="justNow" data-action="undoLast">${ICONS.undo}${x.undoLast}</button>` : ""}
-      ${round.finished ? "" : trail.length === 1 && !flipped ? `<button class="lookFirst" data-action="openSet" aria-label="${x.lookFirst}">${ICONS.wordbook}<span>${x.lookFirst}</span></button>` : `<button class="corner lookAgain" data-action="openSet" aria-label="${x.setTitle}" title="${x.setTitle}">${ICONS.wordbook}</button>`}</div>
+      ${round.finished ? "" : trail.length === 1 && !flipped ? `<button class="lookFirst" data-action="openSet" aria-label="${x.lookFirst}">${ICONS.wordbook}<span>${x.lookFirst}</span></button>` : `<button class="corner lookAgain" data-action="openSet" aria-label="${x.setTitle}" title="${x.setTitle}">${ICONS.wordbook}</button>`}
+      ${REPORT_FORM ? `<button class="corner report" data-action="report" aria-label="${x.report}" title="${x.report}">${ICONS.flag}</button>` : ""}</div>
     <div class="answer"><button class="miss" data-action="no" aria-label="${x.no}" title="${x.no}">${ICONS.no}</button><button class="hit" data-action="yes" aria-label="${x.yes}" title="${x.yes}">${ICONS.yes}</button></div>`;
+    },
+    // Something is wrong with a translation: a form that already knows the word. Counts nothing, the card waits
+    report() {
+      const x = T(),
+        w = direction(),
+        k = wordOf(round.card),
+        a = text(k, w.from),
+        b = text(k, w.to),
+        q = new URLSearchParams({
+          hideTitle: 1,
+          transparentBackground: 1,
+          alignLeft: 1,
+          question: x.reportQuestion,
+          number: k.k,
+          word: a,
+          translation: b,
+          pair: `${w.from}-${w.to}`,
+          language: siteLanguage(),
+          thanks: x.reportThanks, // shown by the form itself, in case this page doesn't hear that it was sent
+        });
+      return `${header(x.report, "reportBack")}<section class="sheet"><h2 class="reported"><span lang="${w.from}">${showHint(a)}</span> → <span lang="${w.to}">${showHint(b)}</span></h2>
+    ${navigator.onLine === false ? `<p role="status">${x.reportOffline}</p>` : `<iframe class="form" title="${esc(x.reportQuestion)}" src="${esc(`${REPORT_FORM}?${q}`)}"></iframe>`}</section>`;
     },
     // The words of the set side by side: read, cover, then on to the cards. Counts nothing
     set() {
@@ -2026,6 +2056,7 @@
     if (view.name === "start") return;
     if (view.name === "learn") ACTIONS.finish();
     else if (view.name === "set") ACTIONS.toCards();
+    else if (view.name === "report") ACTIONS.reportBack();
     else if (["challenge", "result"].includes(view.name)) ACTIONS.challengeMenu();
     else if (view.name === "request") ACTIONS.requestBack();
     else if (view.name === "grammar" && grammarBack()) return;
@@ -2377,6 +2408,11 @@
     no: () => (flipped ? answers(false) : wave()),
     listen: readAloud,
     undoLast: undoAnswer,
+    // Not right after the flip: a double tap on the card must not open the form
+    report: () => {
+      if (flipped && Date.now() - flippedAt > 600) show({ name: "report" });
+    },
+    reportBack: () => show({ name: "learn" }), // the same card, still flipped
     openSet() {
       leaveCard();
       wordbookView.covered = false; // first read, then cover

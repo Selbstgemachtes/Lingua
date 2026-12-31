@@ -18,7 +18,7 @@ publishes it at https://selbstgemachtes.github.io/Lingua/.
 | `account.js` | account, backup, topic requests |
 | `install.js` | the site as an app on the home screen: button, and the steps for each browser |
 | `grammar/` | the grammar guide: engine, one file per language, one per explanation language |
-| `config.js` | details of the Firebase project, without them the site runs without accounts |
+| `config.js` | details of the Firebase project, without them the site runs without accounts; address of the form for reporting mistakes |
 | `firestore.rules` | who may do what in the database, takes effect only once pasted into the Firebase console |
 | `firebase.js` | built from `tools/firebase` (`npm i && npm run firebase`), do not edit by hand |
 
