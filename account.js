@@ -48,6 +48,8 @@
       },
       backup: "Sicherung",
       backupText: "Ohne Konto liegt dein Fortschritt nur auf diesem Gerät. Eine Datei hebt ihn auf, auch für ein neues Telefon.",
+      onlyHere: "Dein Fortschritt ist nur auf diesem Gerät. Löschst du die Browserdaten, ist er weg.",
+      hide: "Ausblenden",
       store: "Datei speichern",
       openFile: "Datei öffnen",
       loaded: "Die Sicherung ist übernommen.",
@@ -121,6 +123,8 @@
       },
       backup: "Backup",
       backupText: "Without an account your progress is only on this device. A file keeps it safe, also for a new phone.",
+      onlyHere: "Your progress is only on this device. If you clear your browser data, it's gone.",
+      hide: "Hide",
       store: "Save file",
       openFile: "Open file",
       loaded: "The backup has been restored.",
@@ -195,6 +199,8 @@
       },
       backup: "Copia de seguridad",
       backupText: "Sin cuenta, tu progreso solo está en este dispositivo. Un archivo lo conserva, también para un teléfono nuevo.",
+      onlyHere: "Tu progreso solo está en este dispositivo. Si borras los datos del navegador, se pierde.",
+      hide: "Ocultar",
       store: "Guardar archivo",
       openFile: "Abrir archivo",
       loaded: "La copia se ha restaurado.",
@@ -267,6 +273,8 @@
       },
       backup: "Резервная копия",
       backupText: "Без аккаунта прогресс хранится только на этом устройстве. Файл сохранит его, в том числе для нового телефона.",
+      onlyHere: "Твой прогресс хранится только на этом устройстве. Если удалить данные браузера, он пропадёт.",
+      hide: "Скрыть",
       store: "Сохранить файл",
       openFile: "Открыть файл",
       loaded: "Копия восстановлена.",
@@ -341,6 +349,8 @@
       },
       backup: "Sauvegarde",
       backupText: "Sans compte, ta progression n'est que sur cet appareil. Un fichier la conserve, aussi pour un nouveau téléphone.",
+      onlyHere: "Ta progression n'est que sur cet appareil. Si tu effaces les données du navigateur, elle est perdue.",
+      hide: "Masquer",
       store: "Enregistrer",
       openFile: "Ouvrir",
       loaded: "La sauvegarde est restaurée.",
@@ -415,6 +425,8 @@
       },
       backup: "Copia di sicurezza",
       backupText: "Senza account i tuoi progressi sono solo su questo dispositivo. Un file li conserva, anche per un nuovo telefono.",
+      onlyHere: "I tuoi progressi sono solo su questo dispositivo. Se cancelli i dati del browser, vanno persi.",
+      hide: "Nascondi",
       store: "Salva file",
       openFile: "Apri file",
       loaded: "La copia è stata ripristinata.",
@@ -1301,6 +1313,17 @@
     if ("serviceWorker" in navigator && !CONFIG.noOffline) navigator.serviceWorker.register("sw.js").catch(() => {});
     const FILE_INPUT = '<input type="file" id="file" accept=".json,application/json" hidden>';
     let persistAsked = false;
+    // Without an account: said once per device, after a round, as soon as there is something to lose
+    const HINT_KEY = "lingua-hint";
+    let hinted = false;
+    try {
+      hinted = !!localStorage.getItem(HINT_KEY);
+    } catch {}
+    const wordsMet = () => Object.entries(S.docs).reduce((n, [id, doc]) => n + (/^words-/.test(id) ? Object.keys(doc.words || {}).length : 0), 0);
+    A.ACTIONS.hideHint = () => {
+      A.currentView().hint = false;
+      A.show();
+    };
     return {
       logIn: () =>
         `<div class="links">` +
@@ -1313,6 +1336,19 @@
       release,
       takenOver,
       signedIn,
+      hint() {
+        const x = X(),
+          view = A.currentView(); // remembers it, so that it stays when the page is drawn again
+        if (signedIn() || waiting) return "";
+        if (!view.hint) {
+          if (hinted || wordsMet() < 30) return "";
+          view.hint = hinted = true;
+          try {
+            localStorage.setItem(HINT_KEY, "1");
+          } catch {}
+        }
+        return `<section class="sheet safety"><p>${x.onlyHere}</p>${A.iconButton("hideHint", "no", x.hide)}<div class="two">${CONFIG.firebase ? `<button data-action="newAccount">${x.fresh}</button>` : ""}<button data-action="save">${x.store}</button></div></section>`;
+      },
       canRequest: () => !!CONFIG.firebase,
       keep() {
         if (!persistAsked) {

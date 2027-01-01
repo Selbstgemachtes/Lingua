@@ -1752,7 +1752,7 @@
       const x = T(),
         all = round.correct + round.wrong;
       return `<div class="big">${ring(round.correct / all, `<b>${round.correct}</b>`)}<h1>${round.finished && !round.free ? x.finished : round.correct * 2 >= all ? x.wellDone : x.keepGoing}</h1><p>${x.ofCards(all, round.correct)} · ${duration(round.time)}</p></div>
-    <div class="next"><button class="full" data-action="next">${ICONS.play}${x.learnOn}</button>${iconButton("start", "house", x.done)}</div>${missedList(round.missedWords)}`;
+    <div class="next"><button class="full" data-action="next">${ICONS.play}${x.learnOn}</button>${iconButton("start", "house", x.done)}</div>${ACCOUNT?.hint() || ""}${missedList(round.missedWords)}`;
     },
     topic() {
       const t = topic(view.id);
